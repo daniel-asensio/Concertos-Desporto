@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-11-28T13:15:00+00:00",
- "total": 3000,
+ "actualizado": "2026-11-28T21:02:45+00:00",
+ "total": 3015,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
-  "2026-11": 744
+  "2026-11": 759
  },
  "atletas": {
-  "Tadej Pogačar": 256,
+  "Tadej Pogačar": 258,
   "Iúri Leitão": 122,
   "João Almeida": 53,
-  "Remco Evenepoel": 49,
+  "Remco Evenepoel": 51,
   "Max Verstappen": 33,
+  "Wout van Aert": 31,
   "Demi Vollering": 30,
-  "Wout van Aert": 30,
-  "Jonas Vingegaard": 27,
+  "Jonas Vingegaard": 28,
   "Miguel Oliveira": 20,
   "Lewis Hamilton": 19,
   "Mathieu van der Poel": 17,
@@ -35,11 +35,11 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 247,
+  "Sporting CP": 250,
   "Portugal (selecções)": 205
  },
  "competicoes": {
-  "Campeonato do Mundo": 376,
+  "Campeonato do Mundo": 378,
   "Vuelta a España": 162,
   "Liga dos Campeões": 132,
   "Tour de France": 83,
@@ -68,9 +68,9 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1044,
-  "geral": 750,
-  "futebol": 698,
+  "ciclismo": 1051,
+  "geral": 754,
+  "futebol": 702,
   "automobilismo": 76,
   "atletismo": 51,
   "hóquei": 45,
@@ -100,10 +100,10 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1449,
-  "Cyclingnews": 620,
-  "BBC Sport": 497,
-  "Ciclismo watchlist": 363,
+  "RTP Desporto": 1456,
+  "Cyclingnews": 624,
+  "BBC Sport": 498,
+  "Ciclismo watchlist": 366,
   "Portugal olímpico": 41,
   "Atletismo watchlist": 17,
   "Sporting — todas as modalidades": 13
