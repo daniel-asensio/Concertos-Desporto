@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-11-29T10:39:05+00:00",
- "total": 3026,
+ "actualizado": "2026-11-29T19:24:46+00:00",
+ "total": 3032,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
-  "2026-11": 770
+  "2026-11": 776
  },
  "atletas": {
   "Tadej Pogačar": 261,
@@ -35,8 +35,8 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 250,
-  "Portugal (selecções)": 205
+  "Sporting CP": 251,
+  "Portugal (selecções)": 207
  },
  "competicoes": {
   "Campeonato do Mundo": 378,
@@ -53,7 +53,7 @@
   "Fórmula 1": 26,
   "Giro d'Italia": 19,
   "NBA": 14,
-  "MotoGP": 12,
+  "MotoGP": 13,
   "Paris-Roubaix": 6,
   "WNBA": 5,
   "WRC": 4,
@@ -70,14 +70,14 @@
  "modalidades": {
   "ciclismo": 1054,
   "geral": 756,
-  "futebol": 708,
+  "futebol": 711,
   "automobilismo": 76,
   "atletismo": 51,
   "hóquei": 45,
-  "portugal": 41,
+  "portugal": 43,
   "rugby": 40,
   "basquetebol": 33,
-  "motociclismo": 29,
+  "motociclismo": 30,
   "judo": 26,
   "triatlo": 24,
   "surf": 22,
@@ -100,11 +100,11 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1462,
+  "RTP Desporto": 1465,
   "Cyclingnews": 624,
-  "BBC Sport": 500,
+  "BBC Sport": 501,
   "Ciclismo watchlist": 369,
-  "Portugal olímpico": 41,
+  "Portugal olímpico": 43,
   "Atletismo watchlist": 17,
   "Sporting — todas as modalidades": 13
  },
