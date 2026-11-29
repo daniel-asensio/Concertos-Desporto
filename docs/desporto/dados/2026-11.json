@@ -19955,30 +19955,6 @@
   "arquivado_em": "2026-11-28T21:02:45+00:00"
  },
  {
-  "title": "Work in progress but Liverpool find belief again with Iraola",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "published": "2026-11-28T12:36:26+00:00",
-  "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-  "sport": "geral",
-  "kind": "news",
-  "start": null,
-  "end": null,
-  "location": "",
-  "score": 7,
-  "reasons": [
-   "Grandes eventos: final"
-  ],
-  "where_to_watch": [],
-  "id": "d1c9e2cc528d02462381",
-  "atletas": [],
-  "clubes": [],
-  "competicoes": [],
-  "modalidade": "geral",
-  "local": "",
-  "arquivado_em": "2026-11-28T21:02:45+00:00"
- },
- {
   "title": "Equipe de Jonas Vingegaard passará a se chamar somente \"Lease a Bike\", equipe confirma que nome pode mudar em 2027 - Giro do ciclismo",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd1MzT0VnbWE4X19JOW9lLWtOTllUUUE4Yzc2RXFWMXlWLXREcFlvd0V1cGhwN0w2YW0tM3d0Qk9YQktrMjJ4ZkwwTjV0MjNtbkxDUklpWTROWjk5eDRpNTRSZlc3Y2o0dS1vR1VBVjZPQmRwLUJnZnkybmo0cXRpUExlNjZsQzlLcmdhMW9KSjl5LTRETUNfakYwS0wtekdZVFUxQmwtVEN1ZVhNZGlSSGhWWFA3NnBLT2NmUGY2ZG1LUUNJa2IzMnpWeS0xdlpzdTNjOThPSXNTMmdrS3hUcWpB?oc=5",
   "source": "Ciclismo watchlist",
@@ -20430,6 +20406,35 @@
   "arquivado_em": "2026-11-29T02:17:03+00:00"
  },
  {
+  "title": "Pogacar conquista Vélo d'Or pela quarta vez e iguala recorde de Contador - Notícias ao Minuto",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDBmNDd4d3ZUd0dFVVhfa2l4Z0p6dExqNjl3eGplNF9lZWZFYU9TRFJVUVNIVmNXMDdRcnhYYmMwT0syc25yM0xVT0RMdTBVc08wM2lNeEZOcnhlaElpT0dKZlFfQ2w1NFRRYXJQT2NIMklvZlU0QWNiUThlem9Ia3Y0RWJtbmJudHhpVEkxcHVUSjM2OWxVT1NfQWpBRGg1eTVTTVVsTk5TZjZWVTltdzF2NzVSTllETnlKVTFn?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-11-28T21:42:00+00:00",
+  "summary": " Pogacar conquista Vélo d'Or pela quarta vez e iguala recorde de Contador    Notícias ao Minuto ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Pogacar"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "0e4fcf9c2cd274ea0b40",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-11-29T10:39:05+00:00"
+ },
+ {
   "title": "Inter goleia na receção ao Génova e sobe à vice-liderança da Serie A",
   "url": "https://www.rtp.pt/noticias/futebol-internacional/inter-goleia-na-rececao-ao-genova-e-sobe-a-vice-lideranca-da-serie-a_d1782296",
   "source": "RTP Desporto",
@@ -20554,5 +20559,29 @@
   "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-11-29T02:17:03+00:00"
+ },
+ {
+  "title": "Derby day arrives as Liverpool find belief again with Iraola",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-11-29T06:08:23+00:00",
+  "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "8adee60b7ecea3335b1b",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-11-28T21:02:45+00:00"
  }
 ]
