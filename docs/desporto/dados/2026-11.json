@@ -21000,10 +21000,10 @@
  },
  {
   "title": "FC Porto vence Sporting e segue imparável",
-  "url": "https://www.rtp.pt/noticias/desporto/fc-porto-vence-sporting-e-continua-invicto-na-i-liga_e1782400",
+  "url": "https://www.rtp.pt/noticias/desporto/fc-porto-vence-sporting-e-segue-imparavel_e1782400",
   "source": "RTP Desporto",
   "published": "2026-11-29T18:20:13+00:00",
-  "summary": "  \n      O FC Porto venceu este domingo o Sporting no Estádio do Dragão, por 3-0, com golos de Gabri Veiga e Samu, em jogo da jornada 12 da I Liga e mantém o registo 100 por cento vitorioso no campeonato. ",
+  "summary": "  \n      O FC Porto venceu este domingo o Sporting no Estádio do Dragão, por 2-0, com golos de Gabri Veiga e Samu, em jogo da jornada 12 da I Liga e mantém o registo 100 por cento vitorioso no campeonato. ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -21246,5 +21246,59 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-11-30T02:01:07+00:00"
+ },
+ {
+  "title": "Schindler beats Doets for Players Championship win",
+  "url": "https://www.bbc.co.uk/sport/darts/articles/c8wy5k10dkldo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-11-29T23:27:00+00:00",
+  "summary": "Martin Schindler produces a brilliant comeback from 4-0 down to beat Kevin Doets in the Players Championship Finals in Minehead.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "b99ed7ae7ac524b0d9ee",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-11-30T11:52:13+00:00"
+ },
+ {
+  "title": "Demi Vollering and Michael Matthews celebrate at BEKING Monaco criteriums as Tadej Pogačar pins on a number to take second",
+  "url": "https://www.cyclingnews.com/pro-cycling/racing/demi-vollering-and-michael-matthews-celebrate-at-beking-monaco-criteriums-as-tadej-pogacar-pins-on-a-number-to-take-second/",
+  "source": "Cyclingnews",
+  "published": "2026-11-30T01:35:57+00:00",
+  "summary": "\n                             Retiring rider Tiffany Cromwell claims women's criterium runner-up spot \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar, Demi Vollering"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "1b2eb3c41933048b19c1",
+  "atletas": [
+   "Tadej Pogačar",
+   "Demi Vollering"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-11-30T11:52:13+00:00"
  }
 ]

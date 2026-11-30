@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-11-30T02:01:07+00:00",
- "total": 3051,
+ "actualizado": "2026-11-30T11:52:13+00:00",
+ "total": 3053,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
-  "2026-11": 795
+  "2026-11": 797
  },
  "atletas": {
-  "Tadej Pogačar": 266,
+  "Tadej Pogačar": 267,
   "Iúri Leitão": 122,
   "João Almeida": 53,
   "Remco Evenepoel": 51,
+  "Demi Vollering": 33,
   "Max Verstappen": 33,
-  "Demi Vollering": 32,
   "Wout van Aert": 31,
   "Jonas Vingegaard": 28,
   "Miguel Oliveira": 20,
@@ -68,8 +68,8 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1059,
-  "geral": 764,
+  "ciclismo": 1060,
+  "geral": 765,
   "futebol": 716,
   "automobilismo": 76,
   "atletismo": 51,
@@ -101,8 +101,8 @@
  },
  "fontes": {
   "RTP Desporto": 1473,
-  "Cyclingnews": 627,
-  "BBC Sport": 507,
+  "Cyclingnews": 628,
+  "BBC Sport": 508,
   "Ciclismo watchlist": 371,
   "Portugal olímpico": 43,
   "Atletismo watchlist": 17,
