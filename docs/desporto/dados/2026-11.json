@@ -20759,7 +20759,7 @@
   "url": "https://www.rtp.pt/noticias/futebol-internacional/liverpool-empata-com-everton-e-marca-passo-na-corrida-pelo-titulo-em-inglaterra_d1782388",
   "source": "RTP Desporto",
   "published": "2026-11-29T16:13:03+00:00",
-  "summary": "  \n      O Liverpool marcou passo na Liga inglesa de futebol, ao empatar 1-1 na visita ao Everton, e já não aproveitará na plenitude o confronto da 12.ª jornada entre o líder Arsenal e o rival Manchester City. ",
+  "summary": "  \n       ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -20767,14 +20767,14 @@
   "location": "",
   "score": 2,
   "reasons": [
-   "Modalidade olímpica: arco, futebol"
+   "Modalidade olímpica: futebol"
   ],
   "where_to_watch": [],
   "id": "f524ab41a981d0033d6c",
   "atletas": [],
   "clubes": [],
   "competicoes": [],
-  "modalidade": "futebol",
+  "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-11-29T19:24:46+00:00"
  },
@@ -20906,6 +20906,36 @@
   "modalidade": "ciclismo",
   "local": "",
   "arquivado_em": "2026-11-30T02:01:07+00:00"
+ },
+ {
+  "title": "Michael Matthews derrota Tadej Pogacar e vence o BeKing Monaco 2026, confira os resultados e a chegada - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWTN2bTJIZG10c3RtZFl2bzU2MV9GQWhycWVsdzh2MzZPZ0w0V3NYdDJncFVoSy1lNmthX0U5WGg4RWtPV3N6OHlndkNiaDk3SXJRSHNLcVJmNmxjZWg3R3hFbEQ2RzVnM3dveDR6NWx5dnZIWTNadzFnbk54WFIwQ09LRjdzM19BUjZyTGJKXzdkNUpPb3JNcU9FOFRRWlBuMmNYYUpRWWROUC1zamhHMmVkNGRRWDF2MS1odDR3andkZXpNcUw3czRrOTU?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-11-29T17:09:00+00:00",
+  "summary": " Michael Matthews derrota Tadej Pogacar e vence o BeKing Monaco 2026, confira os resultados e a chegada    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "b443cc155914bbfc7415",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
  },
  {
   "title": "As we head into Cyber Monday, Tadej Pogačar's cycling helmet of choice has up to 49% off – Get the MET Trenta 3K Carbon helmet at a bargain price",
@@ -21204,7 +21234,7 @@
   "url": "https://www.rtp.pt/noticias/futebol-internacional/dortmund-averba-primeira-derrota-e-falha-chance-de-distanciar-se-lideranca_d1782426",
   "source": "RTP Desporto",
   "published": "2026-11-29T22:14:55+00:00",
-  "summary": "  \n      O Borussia Dortmund averbou hoje a primeira derrota na Liga alemã de futebol, na receção ao Bayer Leverkusen (2-1), após reviravolta, e desperdiçou a oportunidade de distanciar-se na liderança à 11.ª jornada. ",
+  "summary": "  \n      O Borussia Dortmund averbou a primeira derrota na Liga alemã de futebol, na receção ao Bayer Leverkusen (2-1), após reviravolta, e desperdiçou a oportunidade de distanciar-se na liderança à 11.ª jornada.\n ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -21300,5 +21330,402 @@
   "modalidade": "ciclismo",
   "local": "",
   "arquivado_em": "2026-11-30T11:52:13+00:00"
+ },
+ {
+  "title": "FC Porto bate Sporting e afasta rival da luta pelo título",
+  "url": "https://www.rtp.pt/noticias/desporto/fc-porto-bate-sporting-e-afasta-rival-da-luta-pelo-titulo_v1782469",
+  "source": "RTP Desporto",
+  "published": "2026-11-30T07:13:47+00:00",
+  "summary": "  \n      O FC Porto venceu o Sporting no clássico por dois-zero e deixou os leões a 12 pontos da liderança. \n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting, Leões",
+   "Modalidade olímpica: luta"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "9693f85842bf3e04580e",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Flop or fly? How did Nations Championship fare in debut year?",
+  "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-11-30T07:52:13+00:00",
+  "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "02c5db4defe854da0fd0",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Sawe's sub-two-hour marathon wins moment of year",
+  "url": "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-11-30T08:44:51+00:00",
+  "summary": "Sabastian Sawe's extraordinary sub-two-hour world record time at the London Marathon in April is named World Athletics' Moment of the Year.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Corrida — grandes provas: London Marathon"
+  ],
+  "where_to_watch": [],
+  "id": "e40b1369d76689715393",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Maratona de Londres"
+  ],
+  "modalidade": "atletismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Wout van Aert reveals nine-race cyclo-cross calendar leading up to bid for fourth World Championships title",
+  "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-reveals-nine-race-cyclo-cross-calendar-leading-up-to-bid-for-fourth-world-championships-title/",
+  "source": "Cyclingnews",
+  "published": "2026-11-30T09:24:59+00:00",
+  "summary": "\n                             Belgian star set to kick-off return to mud at UCI World Cup double-header in Antwerp and Koksijde on December 19 \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 13,
+  "reasons": [
+   "Ciclismo — referências: Wout van Aert",
+   "Grandes eventos: world championships"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "2babd2e21da83369bdc1",
+  "atletas": [
+   "Wout van Aert"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Campeonato do Mundo",
+   "Taça do Mundo"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Cyber Monday Bike Deals 2026 LIVE: Fresh finds from the final day of the sale weekend",
+  "url": "https://www.cyclingnews.com/cycling-tech-components/live/cyber-monday-bike-deals-live/",
+  "source": "Cyclingnews",
+  "published": "2026-11-30T09:26:09+00:00",
+  "summary": "\n                             Tech, hardware, clothing and hacks; it's all here \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "826892770c394c9e7018",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Cyber Monday Garmin deals: A recap of the best of the deals from the final day of the sale",
+  "url": "https://www.cyclingnews.com/cycling-tech-components/cyber-monday-garmin-2026/",
+  "source": "Cyclingnews",
+  "published": "2026-11-30T10:56:17+00:00",
+  "summary": "\n                             All the deals on Garmin tech from the Black Friday and Cyber Monday sales \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "fb21003a366e76d2f1f9",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "'I don't train just to be part of the bunch' – Lotte Kopecky opens up about confidence, winning Monuments, and dealing with pressure",
+  "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-dont-train-just-to-be-part-of-the-bunch-lotte-kopecky-opens-up-about-confidence-winning-monuments-and-dealing-with-pressure/",
+  "source": "Cyclingnews",
+  "published": "2026-11-30T11:53:11+00:00",
+  "summary": "\n                             After two sub-par seasons Belgian star hopes to be back to previous best winning ways in 2027 \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Lotte Kopecky"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "b0abae14b37518ec8a53",
+  "atletas": [
+   "Lotte Kopecky"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Erin Boothman nominated for BBC's Young Sports Personality of the Year after breakthrough year",
+  "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/erin-boothman-nominated-for-bbcs-young-sports-personality-of-the-year-after-breakthrough-year/",
+  "source": "Cyclingnews",
+  "published": "2026-11-30T11:59:54+00:00",
+  "summary": "\n                             The awards ceremony will take place on December 13 \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: remo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "abc342af118114e4cf01",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "\"Tadej Pogacar é um Eddy Merckx diferente, eu queria ser tão forte quanto ele\" lenda do ciclismo não esconde sua admiração pelo esloveno - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZ2JwM1BjSGVldEZiZi1TREpQTW5Vd0xWR0lCZHhGVnlaZ2kya2o1QnVybUN5MWREQ2ZCRkNsNkpqN2VIRXhSLXBrNklUTFd3X0I1aFdxeTR4Y01QME45Si1adUlZc0Z3eDAxemdJMnZCbHhoVGVuQWFBNWRpeFRxWTZfQWVHMU5fc1F0bkpoTXNJU1l4MmdkcWFXUDZsMEtrZndYdlBoUm5pM29SanRoNW9CWGNWWThxUm5wbVVzT2JTSXpUYTVUMEtZbFY2VjVKME92d3pwMktGa1YyTFYtVE5DRTY?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-11-30T12:05:19+00:00",
+  "summary": " \"Tadej Pogacar é um Eddy Merckx diferente, eu queria ser tão forte quanto ele\" lenda do ciclismo não esconde sua admiração pelo esloveno    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "20d1f53d7ecbf6cb5637",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Wahoo Cyber Monday 2026: Final chance to get Kickr Core 2 and Zwift Ride v2 at best-ever prices",
+  "url": "https://www.cyclingnews.com/cycling-tech-components/wahoo-cyber-monday-2026-final-chance-to-get-kickr-core-2-and-zwift-ride-v2-at-best-ever-prices/",
+  "source": "Cyclingnews",
+  "published": "2026-11-30T12:31:46+00:00",
+  "summary": "\n                             Black Friday is behind us, but Cyber Monday is the last day of the Wahoo sale \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "4191fec0c33f1fe3eb70",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "12h30 Milagres? \"Sporting vendeu meia equipa\"",
+  "url": "https://www.rtp.pt/noticias/noticiario-desporto/12h30-milagres-sporting-vendeu-meia-equipa_a1_1782524",
+  "source": "RTP Desporto",
+  "published": "2026-11-30T12:54:02+00:00",
+  "summary": "  \n       ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "22dd2889d46682d91578",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Tadej Pogacar leiloa bicicleta para homenagear ciclista falecido na Volta a Portugal, esloveno coloca 4 bicicletas à venda - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMkJXbnc5QUpBNjR4Tjd1NGtwcVZRdTJrT25RY3lwdnZ0eVIzZWpNeHlxQ2prYkNqdnZyTVAtOHVreWNGekxKNXk2M0h3SV9qQ2Z2aE9RSUtnbi1TRmxKRGNhbFpLbUtQX0FwNXdyZkVVSXlJbVNlVm5rTWhjdjBveVJHZkNwY29qajBFdW02WGEtU1ZXcTdEdG5uLWJySUtiS08zYTMtcU9OYWh3ZG1WQnVJTWpiekR3NDkzRGY5MUtldHhuWGJFOGtQZkstanFKNXRUR0tkTUp2WTVnR201cUdkWGNjTmc?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-11-30T13:05:35+00:00",
+  "summary": " Tadej Pogacar leiloa bicicleta para homenagear ciclista falecido na Volta a Portugal, esloveno coloca 4 bicicletas à venda    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 15,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar",
+   "Ciclismo — grandes provas: Volta a Portugal",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "ccd4fe36108231257d0b",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Volta a Portugal"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "\"Tadej Pogacar é talento, Primoz Roglic é sacrifício\" gregário que trabalhou com os eslovenos faz comparação sincera - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON01RM19QR05ZN2lqMkU2cmM4NUxtTkxqc2FLT3FKakVEa3BsS1dnRmZIekZOcTVLeV9hQUs3X0JDUjk1QWZDQlJNRVJndzMtZS16VWZLbWdEbEVnV1JCd3Q4YkhMa0RtaWFoN2tHSVhmUjJrM2pCZVN3T0F3bEpXblFNWmRCSEhESUoxVXFFTDhkLW4zOG9ycmZkMUtvREx3TzhsVGpDcWdpUXpfdFNCQjBGcHV1TXFWeDh5Q19UeFV5ZkZXZjhwc0FzWmdaNUNDbHdOdlJjaEo2Tndp?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-11-30T14:48:53+00:00",
+  "summary": " \"Tadej Pogacar é talento, Primoz Roglic é sacrifício\" gregário que trabalhou com os eslovenos faz comparação sincera    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "35e71d218a674fea7b89",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
+ },
+ {
+  "title": "Cyber Monday Rapha 2026: An extra 20% off sale items now available",
+  "url": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/cyber-monday-rapha-2026-an-extra-20-percent-off-sale-items-now-available/",
+  "source": "Cyclingnews",
+  "published": "2026-11-30T14:58:11+00:00",
+  "summary": "\n                             Dozens of deals get better on the final day of the sale \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "ccc0df321a5a1351c374",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-01T02:36:05+00:00"
  }
 ]
