@@ -1,30 +1,30 @@
 {
- "actualizado": "2026-12-02T17:34:58+00:00",
- "total": 3093,
+ "actualizado": "2026-12-03T19:39:57+00:00",
+ "total": 3115,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 19
+  "2026-12": 41
  },
  "atletas": {
-  "Tadej Pogačar": 275,
+  "Tadej Pogačar": 277,
   "Iúri Leitão": 122,
   "João Almeida": 53,
   "Remco Evenepoel": 51,
   "Demi Vollering": 34,
-  "Max Verstappen": 33,
+  "Max Verstappen": 34,
   "Wout van Aert": 32,
-  "Jonas Vingegaard": 28,
+  "Jonas Vingegaard": 29,
   "Miguel Oliveira": 20,
   "Lewis Hamilton": 19,
-  "Mathieu van der Poel": 17,
+  "Mathieu van der Poel": 18,
   "Lando Norris": 15,
+  "Rui Costa": 11,
   "Charles Leclerc": 10,
   "Mondo Duplantis": 10,
   "Neemias Queta": 10,
-  "Rui Costa": 8,
   "Isaac Nader": 5,
   "Jakob Ingebrigtsen": 5,
   "Lotte Kopecky": 5,
@@ -36,13 +36,13 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 257,
+  "Sporting CP": 260,
   "Portugal (selecções)": 210
  },
  "competicoes": {
   "Campeonato do Mundo": 382,
   "Vuelta a España": 162,
-  "Liga dos Campeões": 133,
+  "Liga dos Campeões": 134,
   "Tour de France": 84,
   "Campeonato da Europa": 80,
   "Taça do Mundo": 70,
@@ -50,8 +50,8 @@
   "Taça de Portugal": 48,
   "Liga Europa": 46,
   "Il Lombardia": 40,
+  "Fórmula 1": 27,
   "Jogos Olímpicos": 27,
-  "Fórmula 1": 26,
   "Giro d'Italia": 19,
   "NBA": 14,
   "MotoGP": 13,
@@ -69,10 +69,10 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1080,
-  "geral": 780,
-  "futebol": 720,
-  "automobilismo": 76,
+  "ciclismo": 1087,
+  "geral": 787,
+  "futebol": 727,
+  "automobilismo": 77,
   "atletismo": 52,
   "hóquei": 45,
   "portugal": 43,
@@ -101,10 +101,10 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1484,
-  "Cyclingnews": 641,
-  "BBC Sport": 518,
-  "Ciclismo watchlist": 377,
+  "RTP Desporto": 1497,
+  "Cyclingnews": 642,
+  "BBC Sport": 523,
+  "Ciclismo watchlist": 380,
   "Portugal olímpico": 43,
   "Atletismo watchlist": 17,
   "Sporting — todas as modalidades": 13
