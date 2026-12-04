@@ -1502,7 +1502,7 @@
  },
  {
   "title": "Râguebi. Benfica representa Portugal na final da Taça Ibérica",
-  "url": "https://www.rtp.pt/noticias/raguebi/raguebi-benfica-representa-portugal-na-final-da-taca-iberica_d1783173",
+  "url": "https://www.rtp.pt/noticias/benfica/raguebi-benfica-representa-portugal-na-final-da-taca-iberica_d1783173",
   "source": "RTP Desporto",
   "published": "2026-12-03T14:31:32+00:00",
   "summary": "  \n      A equipa masculina de râguebi do Sport Lisboa e Benfica disputa no próximo domingo, 6 de dezembro, a final da Taça Ibérica 2026, frente ao VRAC Quesos Entrepinares, campeão de Espanha. O encontro está marcado para as 11h00 (hora de Portugal Continental), no Estádio Pepe Rojo, em Valladolid. ",
@@ -1584,6 +1584,36 @@
   "arquivado_em": "2026-12-04T10:20:34+00:00"
  },
  {
+  "title": "Tadej Pogacar é um dos 6 indicados ao principal prêmio do esporte britânico, confira os rivais na premiação inédita - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdEF2OTZGVmFVd3M5SVJwbDhyTzN2Q3hQRk1aRG1zQ1NBZFUwU1g2TGdEZ0xCOWJEa05mdjRYa203M2hjYzJNbFZDRU5NREpDazNWcm4xcXlLS0p6ejdiR0twMHlKUzZneFM1ajYxcnRUWHMzSWpUVVNvcnR5Q3QwN25Yb28yV1c5MUhWdUVXVHk4MXNUa0Z6TE1kTFhCdjBrcjVTSUwyYTNPcXBhMy1FNUZXNkwtTFJWOG9qdUtCZmRwTlBqbjZoTVBleFd0RzdJXzFSYXpxREY0RDFuZ0ZPR0IydE16cFF1cndyaVZvUXlYVHM?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-03T16:33:21+00:00",
+  "summary": " Tadej Pogacar é um dos 6 indicados ao principal prêmio do esporte britânico, confira os rivais na premiação inédita    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "a867290741ebe4d1674b",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
   "title": "'You get to meet the real humans behind the avatars' - US climber Kristen Kulchinsky makes sixth appearance at UCI Esports World Championships",
   "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/you-get-to-meet-the-real-humans-behind-the-avatars-us-climber-kristen-kulchinsky-makes-sixth-appearance-at-uci-esports-world-championships/",
   "source": "Cyclingnews",
@@ -1635,6 +1665,34 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-04T10:20:34+00:00"
+ },
+ {
+  "title": "Henrique Silva estreou-se por Portugal no Mundial de Pequim - OvarNews",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZHl0Y1pwUkVtdXhBdEJCZHJ2ZmpFSFUwakRaNUcyaG5MSUQ4eVNxbl9kMFZrZFhFRUpwMXJ2RUxfcHFndE90aV9xUkdsYklxSklUVW1TcVVYemp6SFFRMlkxYnZVdkl0Y0dfcnFEU2Z2NXhmOGZ0a0M0Rk9DNFljUnVVZnY1aE5CeUV3Qw?oc=5",
+  "source": "Portugal olímpico",
+  "published": "2026-12-03T18:22:14+00:00",
+  "summary": " Henrique Silva estreou-se por Portugal no Mundial de Pequim    OvarNews ",
+  "sport": "Portugal",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Portugal: por Portugal"
+  ],
+  "where_to_watch": [],
+  "id": "8f109809eea0a407f633",
+  "atletas": [],
+  "clubes": [
+   "Portugal (selecções)"
+  ],
+  "competicoes": [
+   "Campeonato do Mundo"
+  ],
+  "modalidade": "portugal",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
  },
  {
   "title": "Tadej Pogacar foi dos primeiros a experimentar o novo Toyota Celica de ralis - O Jogo",
@@ -1702,7 +1760,7 @@
   "url": "https://www.rtp.pt/noticias/desporto/sporting-prepara-rececao-ao-maritimo_v1783234",
   "source": "RTP Desporto",
   "published": "2026-12-03T21:32:47+00:00",
-  "summary": "  \n      O Sporting vai receber o Marítimo na abertura da jornada 13 da Liga. Na antevisão, Paulo Fonseca confirmou que Luís Suárez é o novo capitão dos leões. ",
+  "summary": "  \n      O Sporting vai receber o Marítimo na abertura da jornada 13 da Liga. Na antevisão, Paulo Fonseca confirmou que Luís Suárez é o novo capitão dos leões.\n ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -1758,7 +1816,7 @@
  },
  {
   "title": "Judoca olímpico João Fernando anuncia final da carreira aos 27 anos",
-  "url": "https://www.rtp.pt/noticias/judo/judoca-olimpico-joao-fernando-anuncia-final-da-carreira-aos-27-anos_d1783239",
+  "url": "https://www.rtp.pt/noticias/modalidades/judoca-olimpico-joao-fernando-anuncia-final-da-carreira-aos-27-anos_d1783239",
   "source": "RTP Desporto",
   "published": "2026-12-03T21:50:19+00:00",
   "summary": "  \n      O judoca olímpico João Fernando anunciou hoje o final da carreira, despedindo-se numa fase da vida na qual admite que a \"vontade já não é a mesma\", seguindo agora o caminho de piloto de aviação comercial. ",
@@ -1857,5 +1915,354 @@
   "modalidade": "ciclismo",
   "local": "",
   "arquivado_em": "2026-12-04T10:20:34+00:00"
+ },
+ {
+  "title": "I Liga. Marítimo procura pontos em Alvalade na luta pela permanência",
+  "url": "https://www.rtp.pt/noticias/desporto/i-liga-maritimo-procura-pontos-em-alvalade-na-luta-pela-permanencia_v1783294",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T07:38:47+00:00",
+  "summary": "  \n      O Marítimo visita Alvalade à procura de pontos preciosos na luta pela permanência. \n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: luta"
+  ],
+  "where_to_watch": [],
+  "id": "d434930528c3fdee630c",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Tadej Pogacar vive momento de adrenalina com campeão mundial de rali \"oportunidade única, não senti medo\", assista os vídeos - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTjhtSnl6d0hpaGtYMlNOdnJhODZDNHE3T1lYbVRESDh4NGozUmFuNWp5Z2swYS16R19pcjJfeXVQMzBid2VZTjBjZjFYZkFoMkItTlNndDZwMFN3YjkxTk5GNHBZaEVrZTM5U3FPb2hTOHNTQlVzaVpVVHBvQmk5YzNacmZpWW5LU1o1WVNubkFfMlkyTkd4VU4zWVFjQnF5aE5LZzRzdExGbGF5SDYzRGI0MVVEN1NFWGFmRmoxWElLanc2cTBsTWpRczNrbkRPZVpCY1JtdlZRa0FwRkIyTVk5Vm5hUQ?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-04T08:30:00+00:00",
+  "summary": " Tadej Pogacar vive momento de adrenalina com campeão mundial de rali \"oportunidade única, não senti medo\", assista os vídeos    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "9a5f3f01258f129a9636",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Campeonato do Mundo"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Rosa Mota volta a marcar presença na maratona de Macau",
+  "url": "https://www.rtp.pt/noticias/atletismo/rosa-mota-volta-a-marcar-presenca-na-maratona-de-macau_d1783313",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T08:43:05+00:00",
+  "summary": "  \n      A portuguesa Rosa Mota vai voltar a estar presente na Maratona Internacional de Macau, no domingo, disse à Lusa a tutela do Desporto, sem confirmar se a ex-campeã olímpica irá participar em alguma prova. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: atletismo"
+  ],
+  "where_to_watch": [],
+  "id": "dfe595414597831515fe",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "atletismo",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Sporting procura regressar às vitórias na receção ao Marítimo",
+  "url": "https://www.rtp.pt/noticias/sporting/sporting-procura-regressar-as-vitorias-na-rececao-ao-maritimo_d1783314",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T08:46:54+00:00",
+  "summary": "  \n      O Sporting procura esta sexta-feira regressar às vitórias na I Liga portuguesa de futebol, depois da derrota em casa do líder FC Porto, recebendo o Marítimo, no encontro de abertura da 13.ª jornada. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "9b56b8023f730a4a2734",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Euro2028. Portugal conhece possíveis adversários da fase de qualificação",
+  "url": "https://www.rtp.pt/noticias/selecao-nacional/euro2028-portugal-conhece-possiveis-adversarios-da-fase-de-qualificacao_d1783317",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T09:04:21+00:00",
+  "summary": "  \n      A seleção portuguesa conhece no domingo os dois caminhos possíveis na fase de qualificação para o Euro2028 de futebol, estando ainda dependente do possível apuramento para as meias-finais da Liga das Nações. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Portugal: seleção portuguesa",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "313a1db48ab525bf5d00",
+  "atletas": [],
+  "clubes": [
+   "Portugal (selecções)"
+  ],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "'I'm confident it will give us more options to challenge them' – Kasper Asgreen hopes strength in depth at NSN can challenge Van der Poel and Pogačar in the Classics",
+  "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/im-confident-it-will-give-us-more-options-to-challenge-them-kasper-asgreen-hopes-strength-in-depth-at-nsn-can-challenge-van-der-poel-and-pogacar-in-the-classics/",
+  "source": "Cyclingnews",
+  "published": "2026-12-04T10:47:13+00:00",
+  "summary": "\n                             Former Tour of Flanders winner will link up with Biniam Girmay at new team while also setting sights on time trials \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 13,
+  "reasons": [
+   "Ciclismo — referências: Pogacar",
+   "Ciclismo — grandes provas: Tour of Flanders"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "3cf4767394ddfcef65da",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Tour of Flanders"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Klay Thompson torna-se o terceiro jogador com mais triplos na NBA",
+  "url": "https://www.rtp.pt/noticias/andebol/klay-thompson-torna-se-o-terceiro-jogador-com-mais-triplos-na-nba_d1783342",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T11:49:13+00:00",
+  "summary": "  \n      Klay Thompson tornou-se na quinta-feira o terceiro jogador com mais triplos convertidos na história da liga norte-americana de basquetebol (NBA), com o extremo dos Miami Heat a ultrapassar o retirado Ray Allen. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: remo, basquetebol, andebol"
+  ],
+  "where_to_watch": [
+   "NBA League Pass",
+   "Sport TV — jogos seleccionados"
+  ],
+  "id": "89773877de29d927e182",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "NBA"
+  ],
+  "modalidade": "basquetebol",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Madeira volta a receber em 2027 a Taça do Mundo de canoagem de mar",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/madeira-volta-a-receber-em-2027-a-taca-do-mundo-de-canoagem-de-mar_d1783343",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T11:53:38+00:00",
+  "summary": "  \n      A Madeira vai receber em 2027 uma das cinco etapas da Taça do Mundo de canoagem de mar, com o evento a decorrer entre 28 de outubro e 01 de novembro, anuncia a Paddle Wordwide. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: Taça do Mundo",
+   "Modalidade olímpica: canoagem"
+  ],
+  "where_to_watch": [],
+  "id": "401709ea73c5693970b5",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Taça do Mundo"
+  ],
+  "modalidade": "canoagem",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Artur Jorge é eleito o melhor treinador do Brasileirão",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/artur-jorge-e-eleito-o-melhor-treinador-do-brasileirao_d1783344",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T11:56:38+00:00",
+  "summary": "  \n      O português Artur Jorge foi eleito o melhor treinador da Série A brasileira de futebol, após ter levado o Cruzeiro ao terceiro lugar no campeonato, com uma recuperação desde a 20.ª e última posição. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "ccaac0c2b7bd89f50e22",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Ciclista francês Aurélien Paret-Peintre diagnosticado com linfoma",
+  "url": "https://www.rtp.pt/noticias/ciclismo/ciclista-frances-aurelien-paret-peintre-diagnosticado-com-linfoma_d1783357",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T13:02:20+00:00",
+  "summary": "  \n      O ciclista francês Aurélien Paret-Peintre (Decathlon) foi diagnosticado com um linfoma e já iniciou os tratamentos, anunciou hoje a equipa gaulesa. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [],
+  "id": "9dcd7386e90f49561887",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Ex-organizador de Sydney2000 lidera Jogos Olímpicos Brisbane2032",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/ex-organizador-de-sydney2000-lidera-jogos-olimpicos-brisbane2032_d1783358",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T13:04:47+00:00",
+  "summary": "  \n      O antigo dirigente da Tourism Australia John O'Sullivan, que integrou a organização dos Jogos Olímpicos Sydney2000, foi hoje nomeado diretor-executivo do comité organizador de Brisbane2032, sucedendo a Cindy Hook. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: Jogos Olímpicos"
+  ],
+  "where_to_watch": [
+   "RTP",
+   "Eurosport / Max"
+  ],
+  "id": "c588ce9d5d8eb2151f16",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Jogos Olímpicos"
+  ],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Uruguaio Fede Valverde prolonga contrato com o Real Madrid até 2031",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/uruguaio-fede-valverde-prolonga-contrato-com-o-real-madrid-ate-2031_d1783360",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T13:06:57+00:00",
+  "summary": "  \n      O médio internacional uruguaio Fede Valverde prolongou o contrato com o Real Madrid por duas épocas, até 30 de junho de 2031, anunciou hoje o segundo classificado da Liga espanhola de futebol, treinado pelo português José Mourinho. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "eee60e2b3220c2ff4c0b",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
+ },
+ {
+  "title": "Morreu o ginasta cinco vezes campeão olímpico Mitsuo Tsukahara",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/morreu-o-ginasta-cinco-vezes-campeao-olimpico-mitsuo-tsukahara_d1783379",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T14:02:57+00:00",
+  "summary": "  \n      O ginasta japonês Mitsuo Tsukahara, cinco vezes campeão olímpico e que deu o seu nome a um movimento, morreu aos 78 anos, anunciou a sua escola de ginástica. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: ginástica"
+  ],
+  "where_to_watch": [],
+  "id": "ec58e5378fab135f318c",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ginástica",
+  "local": "",
+  "arquivado_em": "2026-12-04T19:15:38+00:00"
  }
 ]
