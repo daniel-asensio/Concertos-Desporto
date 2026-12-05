@@ -2638,30 +2638,6 @@
   "arquivado_em": "2026-12-05T01:54:54+00:00"
  },
  {
-  "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
-  "url": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "published": "2026-12-04T17:39:13+00:00",
-  "summary": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.",
-  "sport": "geral",
-  "kind": "news",
-  "start": null,
-  "end": null,
-  "location": "",
-  "score": 7,
-  "reasons": [
-   "Grandes eventos: final"
-  ],
-  "where_to_watch": [],
-  "id": "5ec92bc44b75277425cb",
-  "atletas": [],
-  "clubes": [],
-  "competicoes": [],
-  "modalidade": "geral",
-  "local": "",
-  "arquivado_em": "2026-12-05T01:54:54+00:00"
- },
- {
   "title": "'Doping has not disappeared from the peloton' - MPCC counter Tadej Pogačar's claims",
   "url": "https://www.cyclingnews.com/pro-cycling/doping/doping-has-not-disappeared-from-the-peloton-mpcc-counter-tadej-pogacars-claims/",
   "source": "Cyclingnews",
@@ -2718,6 +2694,34 @@
   "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-12-05T01:54:54+00:00"
+ },
+ {
+  "title": "Reduzido a 10. Sporting vence Marítimo com reviravolta",
+  "url": "https://www.rtp.pt/noticias/desporto/reduzido-a-10-sporting-vence-maritimo-com-reviravolta_e1783429",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T17:56:58+00:00",
+  "summary": "  \n      O Sporting venceu o Marítimo por 3-2 esta sexta-feira, no Estádio José Alvalade, numa reviravolta conseguida na segunda parte mesmo após jogar toda a etapa complementar em inferioridade numérica. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "330ea5122def2e232fea",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-05T10:54:17+00:00"
  },
  {
   "title": "Jorge Viegas reeleito presidente da FIM com 97% dos votos para terceiro mandato",
@@ -2886,5 +2890,108 @@
   "modalidade": "rugby",
   "local": "",
   "arquivado_em": "2026-12-05T01:54:54+00:00"
+ },
+ {
+  "title": "Benfica afasta lituanos do Kaunas e garante 'quartos' da 'Champions' de futsal",
+  "url": "https://www.rtp.pt/noticias/benfica/benfica-afasta-lituanos-do-kaunas-e-garante-quartos-da-champions-de-futsal_d1783479",
+  "source": "RTP Desporto",
+  "published": "2026-12-04T22:09:36+00:00",
+  "summary": "  \n      O Benfica assegurou hoje a passagem aos quartos de final da Liga dos Campeões de futsal, após golear os lituanos do Zalgiris Kaunas por 6-1, na segunda mão dos 'oitavos' da prova, realizado no pavilhão da Luz. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "3a7d4be36c7a06bc1ddf",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Liga dos Campeões"
+  ],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-05T10:54:17+00:00"
+ },
+ {
+  "title": "Tadej Pogacar regressa à competição no UAE Tour - Record",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWVCNVNHOURSakpZZGg0UWJFaFlzS1hiZmRNTGNlUlh5OE9jVmlsbVdraVJYaTExamVZbUJaVlZQVVQxMFE5R2QwS09Vc2RBRXdrN2VqdWVsZWhVN2VaV2JtOWg3UGN0bTFySnBfei11QmtiVWZMY1RVV0RiX3ZraU5oX09hNEtwOEpWWlJ3Y1FqdXh4bzJGZ3p3U3A2LVHSAZoBQVVfeXFMT29Qa0FzUFQ5bWFVZkpfYnh4eFpvSVM1d2NmTTBSWHM4M3czVjl3Q2RnWV8wbHYtZ1ZKTFFtSlkzTVhya3BySG1FZTJnWmdCTm1EdkUzWC1YZHRMWjNoWVI1WG56T0RCVWlSQTBPODN5LUFtMVVjZHpLVUR6RU5HT3RQaEx0QjNBV3Bza0NReDNMRHF2UVFYUjRTUQ?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-04T22:38:39+00:00",
+  "summary": " Tadej Pogacar regressa à competição no UAE Tour    Record ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "9931e2bc088a0b891aa5",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-05T10:54:17+00:00"
+ },
+ {
+  "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
+  "url": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-05T00:05:29+00:00",
+  "summary": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "c6194bb0eff35796fd00",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-05T01:54:54+00:00"
+ },
+ {
+  "title": "Murphy calls foul on himself in classy display of sportsmanship",
+  "url": "https://www.bbc.co.uk/sport/snooker/videos/cw33gjemp461o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-05T00:51:24+00:00",
+  "summary": "Shaun Murphy shows his sportsmanship by calling a foul on himself during his UK Championship quarter-final against China's Wu Yize, despite the infringement appearing to go unnoticed by the referee. Yize went on to win the frame and complete a 6-2 victory to reach the semi-finals.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "afce53a2f8e0a05a1bd6",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-05T10:54:17+00:00"
  }
 ]
