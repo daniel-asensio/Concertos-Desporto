@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-05T10:54:17+00:00",
- "total": 3186,
+ "actualizado": "2026-12-05T19:23:14+00:00",
+ "total": 3188,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 112
+  "2026-12": 114
  },
  "atletas": {
   "Tadej Pogačar": 286,
@@ -71,8 +71,8 @@
  },
  "modalidades": {
   "ciclismo": 1104,
-  "geral": 806,
-  "futebol": 747,
+  "geral": 807,
+  "futebol": 748,
   "automobilismo": 79,
   "atletismo": 53,
   "hóquei": 45,
@@ -102,9 +102,9 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1542,
+  "RTP Desporto": 1543,
   "Cyclingnews": 652,
-  "BBC Sport": 532,
+  "BBC Sport": 533,
   "Ciclismo watchlist": 385,
   "Portugal olímpico": 44,
   "Atletismo watchlist": 17,
