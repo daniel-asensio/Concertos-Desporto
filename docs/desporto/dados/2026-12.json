@@ -3043,7 +3043,7 @@
   "arquivado_em": "2026-12-05T19:23:14+00:00"
  },
  {
-  "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
+  "title": "Barcola nightmare and Caicedo runs show - Chelsea v Liverpool player ratings",
   "url": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
   "source": "BBC Sport",
   "published": "2026-12-05T14:34:01+00:00",
@@ -3058,7 +3058,7 @@
    "Modalidade olímpica: arco"
   ],
   "where_to_watch": [],
-  "id": "3f9d5b2dcb7aa6b2e3e6",
+  "id": "230ec6cb2656cbc42ade",
   "atletas": [],
   "clubes": [],
   "competicoes": [],
@@ -3446,30 +3446,6 @@
   "arquivado_em": "2026-12-06T01:46:05+00:00"
  },
  {
-  "title": "Trump beats Chang to reach third UK final in a row",
-  "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "published": "2026-12-05T17:58:03+00:00",
-  "summary": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
-  "sport": "geral",
-  "kind": "news",
-  "start": null,
-  "end": null,
-  "location": "",
-  "score": 7,
-  "reasons": [
-   "Grandes eventos: final"
-  ],
-  "where_to_watch": [],
-  "id": "ec46e8307d6cd757e236",
-  "atletas": [],
-  "clubes": [],
-  "competicoes": [],
-  "modalidade": "geral",
-  "local": "",
-  "arquivado_em": "2026-12-06T01:46:05+00:00"
- },
- {
   "title": "Tadej Pogačar’s season debut ‘should be UAE Tour’ confirms Mauro Gianetti",
   "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacars-season-debut-should-be-uae-tour-confirms-mauro-gianetti/",
   "source": "Cyclingnews",
@@ -3589,6 +3565,104 @@
   ],
   "where_to_watch": [],
   "id": "f352c2912288172c2dd1",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-06T01:46:05+00:00"
+ },
+ {
+  "title": "Portugal falha qualificação para o Mundial de Futebol Feminino",
+  "url": "https://www.rtp.pt/noticias/desporto/portugal-falha-qualificacao-para-o-mundial-de-futebol-feminino_v1783658",
+  "source": "RTP Desporto",
+  "published": "2026-12-05T22:44:47+00:00",
+  "summary": "  \n      Portugal falhou a qualificação para o mundial de futebol. As \"navegadoras\" perderam esta tarde na Islândia por 3-1. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "2d0771c464a8875d5ceb",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Campeonato do Mundo"
+  ],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-06T10:33:18+00:00"
+ },
+ {
+  "title": "Barcelona alarga vantagem em Espanha",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/barcelona-alarga-vantagem-em-espanha_d1783662",
+  "source": "RTP Desporto",
+  "published": "2026-12-05T23:25:36+00:00",
+  "summary": "  \n      O FC Barcelona goleou o Celta de Vigo por 4-1, em jogo da 15.ª jornada da Liga espanhola, deixando provisoriamente o Real Madrid, de José Mourinho, a nove pontos.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "3e0e51dbb1fa822e8fbb",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-06T10:33:18+00:00"
+ },
+ {
+  "title": "Manchester City empata em Brentford",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/manchester-city-empata-em-brentford_d1783665",
+  "source": "RTP Desporto",
+  "published": "2026-12-05T23:36:01+00:00",
+  "summary": "  \n      O Brentford ‘travou’ o ‘vice’ Manchester City na perseguição ao Arsenal, com um empate 1-1, na 14.ª jornada da Liga inglesa, depois de na jornada anterior ter obtido resultado igual com os ‘gunners’.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "0e568b4b213bc84a8687",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-06T10:33:18+00:00"
+ },
+ {
+  "title": "Trump to face world champion Wu in UK final",
+  "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-05T23:43:37+00:00",
+  "summary": "Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "db9f276f8eb1ce9d8662",
   "atletas": [],
   "clubes": [],
   "competicoes": [],
