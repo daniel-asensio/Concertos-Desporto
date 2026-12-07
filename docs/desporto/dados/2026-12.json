@@ -4234,6 +4234,31 @@
   "arquivado_em": "2026-12-06T19:22:27+00:00"
  },
  {
+  "title": "Portugal com dois caminhos para chegar à fase final do Europeu2028",
+  "url": "https://www.rtp.pt/noticias/selecao-nacional/portugal-com-dois-caminhos-para-chegar-a-fase-final-do-europeu2028_d1783772",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T18:23:03+00:00",
+  "summary": "  \n      O caminho de Portugal para chegar ao Euro2028 pode passar por Eslovénia e Islândia, caso tenha sucesso na Liga das Nações, ou então por um grupo de cinco equipas, se for derrotado pelos Países Baixos nos quartos de final da competição, em março do próximo ano.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: final",
+   "Modalidade olímpica: arco"
+  ],
+  "where_to_watch": [],
+  "id": "4c1794beaae029f1c8d2",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
   "title": "Portugal enfrenta Eslovénia ou Irlanda do Norte na qualificação para o Europeu2028",
   "url": "https://www.rtp.pt/noticias/selecao-nacional/portugal-enfrenta-eslovenia-ou-irlanda-do-norte-na-qualificacao-para-o-europeu2028_d1783772",
   "source": "RTP Desporto",
@@ -4356,10 +4381,211 @@
   "arquivado_em": "2026-12-06T19:22:27+00:00"
  },
  {
+  "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+  "url": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-06T19:27:42+00:00",
+  "summary": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 5,
+  "reasons": [
+   "Automobilismo — referências: Max Verstappen"
+  ],
+  "where_to_watch": [],
+  "id": "21d8f3943d88d912ae68",
+  "atletas": [
+   "Max Verstappen"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Fórmula 1"
+  ],
+  "modalidade": "automobilismo",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Penalização a Norris custa à McLaren terceiro lugar no Mundial de construtores",
+  "url": "https://www.rtp.pt/noticias/motores/penalizacao-a-norris-custa-a-mclaren-terceiro-lugar-no-mundial-de-construtores_d1783780",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T19:51:31+00:00",
+  "summary": "  \n      A McLaren perdeu para a Red Bull o terceiro lugar no Mundial de construtores, depois de o britânico Lando Norris ter sido penalizado no Grande Prémio de Abu Dhabi, 23.ª e última etapa do campeonato de Fórmula 1.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 5,
+  "reasons": [
+   "Automobilismo — referências: Lando Norris"
+  ],
+  "where_to_watch": [],
+  "id": "6ab893d49f5b2aa8a7b5",
+  "atletas": [
+   "Lando Norris"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Campeonato do Mundo",
+   "Fórmula 1"
+  ],
+  "modalidade": "automobilismo",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Jorge Jesus: Primeiro a final four da Liga das Nações e depois a qualificação para o Euro2028",
+  "url": "https://www.rtp.pt/noticias/selecao-nacional/jorge-jesus-primeiro-a-final-four-da-liga-das-nacoes-e-depois-a-qualificacao-para-o-euro2028_d1783784",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T19:59:57+00:00",
+  "summary": "  \n      O Selecionador Nacional afirmou que Portugal será sempre o favorito em qualquer grupo da fase de qualificação para o Euro2028 e assumiu que, para já, o objetivo é a ‘final four’ da Liga das Nações.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "dc96642f6b0c65c5fbda",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Hibs & Rangers ready for dry run before Hampden final",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-06T20:19:00+00:00",
+  "summary": "Hibernian and Rangers meet at Ibrox in the Scottish Premiership on Monday in a dress rehearsal for Sunday's Premier Sports Cup final.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "8f35dfd2d4a1533b1de4",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Farense bate Vizela",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/farense-bate-vizela_d1783788",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T20:31:38+00:00",
+  "summary": "  \n      O Farense venceu o Vizela por 1-0, em jogo da 13.ª jornada da II Liga, graças a um golo de André Candeias, aos 55 minutos.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "e6bdd43080c2dc308731",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Jorge Silas deixa AVS após seis jogos",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/jorge-silas-deixa-avs-apos-seis-jogos_d1783790",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T20:33:48+00:00",
+  "summary": "  \n      Jorge Silas deixou o comando técnico do AVS, após seis jogos à frente da equipa que milita na II Liga portuguesa de futebol, anunciou o clube, indicando que Nenê será o treinador interino.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "a61ebc87622d26dc34ac",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Benfica B e Lusitânia de Lourosa empatam no Seixal",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/benfica-b-e-lusitania-de-lourosa-empatam-no-seixal_d1783792",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T20:44:29+00:00",
+  "summary": "  \n      Benfica B e Lusitânia de Lourosa empataram 2-2 no Seixal, em partida da 13.ª jornada da II Liga, prova na qual ocupam a terceira e segunda posição da classificação, com 25 e 26 pontos, respetivamente.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "976d2b0d4d3a0b8f98e0",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Trump hits two incredible flukes in snooker final",
+  "url": "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-06T20:52:19+00:00",
+  "summary": "Judd Trump gets lucky twice in the same frame as he makes two flukes in his UK Championship final against Wu Yize.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "48d325791a1a62aa5ce9",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
   "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
   "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
   "source": "BBC Sport",
-  "published": "2026-12-06T19:01:03+00:00",
+  "published": "2026-12-06T21:05:30+00:00",
   "summary": "Co-hosts Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Euro 2028 qualifying.",
   "sport": "geral",
   "kind": "news",
@@ -4378,5 +4604,262 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-06T19:22:27+00:00"
+ },
+ {
+  "title": "Torreense arreda Sporting B do comando isolado da II Liga",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/torreense-arreda-sporting-b-do-comando-isolado-da-ii-liga_d1783796",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T21:06:18+00:00",
+  "summary": "  \n      O Torreense operou uma reviravolta épica diante do Sporting B, por 3-2, com duas grandes penalidades a serem convertidas por Javi Vázquez já na compensação do embate relativo à 13.ª jornada da II Liga.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "41993c12ed343683fe93",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Abel Ferreira leva Palmeiras à conquista da Taça de Brasil",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/abel-ferreira-leva-palmeiras-a-conquista-da-taca-de-brasil_d1783799",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T21:14:04+00:00",
+  "summary": "  \n      O Palmeiras conquistou a Taça do Brasil ao vencer o Grêmio por 2-1 na final disputada em Brasília, permitindo ao português Abel Ferreira reforçar o estatuto de treinador mais titulado da história do clube.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "4b0d3a33429c7f5d1e07",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "AC Milan na senda das vitórias",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/ac-milan-na-senda-das-vitorias_d1783807",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T22:27:43+00:00",
+  "summary": "  \n      O AC Milan, do treinador Ruben Amorim e Gonçalo Ramos, venceu por 1-0 o Parma, para a 14.ª jornada da liga italiana, liderada pela Lazio, e encostou, com os mesmos pontos, a Roma e Inter Milão.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "2622bf71401da6d195da",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Susana Godinho bateu recorde de Rosa Mota",
+  "url": "https://www.rtp.pt/noticias/desporto/susana-godinho-bateu-recorde-de-rosa-mota_v1783814",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T22:33:47+00:00",
+  "summary": "  \n      Caiu um dos recordes mais antigos do atletismo português. Susana Godinho Santos bateu, em Valência, o recorde nacional da maratona, que pertencia a Rosa Mota há 41 anos. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: atletismo"
+  ],
+  "where_to_watch": [],
+  "id": "989ad0e30ccaace168f4",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "atletismo",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Marselha sobe ao segundo lugar em França",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/marselha-sobe-ao-segundo-lugar-em-franca_d1783816",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T22:48:04+00:00",
+  "summary": "  \n      Com um golo aos 90+4, o Marselha venceu o Nice e subiu ao segundo lugar da Liga francesa, numa 13.ª jornada aproveitada pelo Lyon para ascender a quarto.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "80d98be8f4c2a28dabc6",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Who stands between Northern Ireland and Euro 2028?",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cq8e0jl5r6ejo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-06T22:48:49+00:00",
+  "summary": "The qualifying draw for Euro 2028 has been made in Belfast and Northern Ireland now know what stands between them and a place in the finals.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "9de24b91adb840e17e47",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Atl. Madrid derrotado pelo Bétis em jogo com 11 golos",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/atl-madrid-derrotado-pelo-betis-em-jogo-com-11-golos_d1783818",
+  "source": "RTP Desporto",
+  "published": "2026-12-06T23:01:35+00:00",
+  "summary": "  \n      O Betis venceu por 6-5 em casa do Atlético de Madrid, em jogo de reviravoltas da 15.ª jornada da liga espanhola, liderada por FC Barcelona, com o golo decisivo arrancado por Abde, aos 90+9 minutos.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "ddcc072d12ce7eef8902",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Iúri Leitão estreia-se a vencer nos Seis Dias de Roterdão - Record",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnVNZ3pESE11alRscm9LcnlPdFh6a1FLTVNPY0hRT1JWbjU3cEFJb3NQUy1DTktEeTJkY09HRFVROFY1aXZOU2dwTnNUU3FQQl8wRGdTMkFRdzZ4U3JwZXZjcGVVa29VZkNWTHZ6RE5iaFBDenFZZi1wa0JiU3FWZW9Ed2RHdll3aVllS3lyVGVDU0FOYTZLUmRmQzAwMnZwVFpMUlhYSdIBpwFBVV95cUxOTnVNZ3pESE11alRscm9LcnlPdFh6a1FLTVNPY0hRT1JWbjU3cEFJb3NQUy1DTktEeTJkY09HRFVROFY1aXZOU2dwTnNUU3FQQl8wRGdTMkFRdzZ4U3JwZXZjcGVVa29VZkNWTHZ6RE5iaFBDenFZZi1wa0JiU3FWZW9Ed2RHdll3aVllS3lyVGVDU0FOYTZLUmRmQzAwMnZwVFpMUlhYSQ?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-07T00:08:46+00:00",
+  "summary": " Iúri Leitão estreia-se a vencer nos Seis Dias de Roterdão    Record ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Iúri Leitão"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "f5af355aebb09d945eb1",
+  "atletas": [
+   "Iúri Leitão"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Iúri Leitão ganha Seis Dias de Roterdão em ciclismo pela primeira vez - O Jogo",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmEtY2hUOWxfY3dFV0dmVWgtZWtlZVhsSzBWbmhUVUJleUxPVll3SVEzSkF2cGx3ekd1YXRhcDYzMXdmZnNBcHFYSDJTMmpadGw5U1A2OFJwVFYzTUM3QS1OQzQtRW5ROUhjdVI3SHJtNkRrb0ZMMldkVE8tSTUtbnpJbmhNbDBVTWpwUDA5MXJaajNOSVlHMzVLdGF3dGF4eXRSV3NObEtFM2NZSkNMY3dXRlBfNHpoMUE?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-07T00:16:00+00:00",
+  "summary": " Iúri Leitão ganha Seis Dias de Roterdão em ciclismo pela primeira vez    O Jogo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Iúri Leitão",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "fd8b960ee5d3f13c2ad4",
+  "atletas": [
+   "Iúri Leitão"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
+ },
+ {
+  "title": "Trump wins third UK Championship title",
+  "url": "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-07T00:17:33+00:00",
+  "summary": "Judd Trump sweeps to a 10-6 victory over China's Wu Yize in the final of the UK Championships at the York Barbican. The 37-year-old Englishman has now won three UK titles and will rise to third in the rankings. \n\n\n",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "296e1ff50757161d3386",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-07T01:55:42+00:00"
  }
 ]
