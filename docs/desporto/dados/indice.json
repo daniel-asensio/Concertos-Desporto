@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-07T11:45:20+00:00",
- "total": 3267,
+ "actualizado": "2026-12-08T02:17:46+00:00",
+ "total": 3292,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 193
+  "2026-12": 218
  },
  "atletas": {
   "Tadej Pogačar": 286,
-  "Iúri Leitão": 126,
+  "Iúri Leitão": 127,
   "João Almeida": 54,
   "Remco Evenepoel": 51,
   "Max Verstappen": 38,
@@ -18,7 +18,7 @@
   "Wout van Aert": 32,
   "Jonas Vingegaard": 29,
   "Lewis Hamilton": 22,
-  "Miguel Oliveira": 20,
+  "Miguel Oliveira": 21,
   "Mathieu van der Poel": 18,
   "Lando Norris": 17,
   "Charles Leclerc": 12,
@@ -37,15 +37,15 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 273,
+  "Sporting CP": 277,
   "Portugal (selecções)": 213
  },
  "competicoes": {
-  "Campeonato do Mundo": 394,
+  "Campeonato do Mundo": 396,
   "Vuelta a España": 162,
-  "Liga dos Campeões": 140,
+  "Liga dos Campeões": 142,
   "Tour de France": 87,
-  "Campeonato da Europa": 80,
+  "Campeonato da Europa": 81,
   "Taça do Mundo": 73,
   "WorldTour": 58,
   "Taça de Portugal": 48,
@@ -55,7 +55,7 @@
   "Jogos Olímpicos": 28,
   "Giro d'Italia": 19,
   "NBA": 17,
-  "MotoGP": 13,
+  "MotoGP": 14,
   "Paris-Roubaix": 9,
   "WNBA": 5,
   "Tour of Flanders": 4,
@@ -70,22 +70,22 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1116,
-  "geral": 845,
-  "futebol": 763,
+  "ciclismo": 1119,
+  "geral": 851,
+  "futebol": 775,
   "automobilismo": 86,
   "atletismo": 56,
   "hóquei": 45,
   "portugal": 44,
-  "rugby": 42,
+  "rugby": 43,
   "basquetebol": 38,
-  "motociclismo": 33,
+  "motociclismo": 34,
   "judo": 27,
   "triatlo": 24,
   "surf": 22,
   "andebol": 20,
   "voleibol": 19,
-  "sporting": 14,
+  "sporting": 15,
   "ginástica": 13,
   "golfe": 13,
   "boxe": 10,
@@ -96,19 +96,20 @@
   "remo": 4,
   "skate": 4,
   "natação": 2,
+  "basebol": 1,
   "halterofilismo": 1,
   "patinagem": 1,
   "taekwondo": 1,
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1593,
-  "Cyclingnews": 659,
-  "BBC Sport": 551,
-  "Ciclismo watchlist": 389,
+  "RTP Desporto": 1608,
+  "Cyclingnews": 661,
+  "BBC Sport": 557,
+  "Ciclismo watchlist": 390,
   "Portugal olímpico": 44,
   "Atletismo watchlist": 17,
-  "Sporting — todas as modalidades": 14
+  "Sporting — todas as modalidades": 15
  },
  "locais": {}
 }
