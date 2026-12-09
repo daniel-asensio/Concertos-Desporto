@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-08T13:25:52+00:00",
- "total": 3293,
+ "actualizado": "2026-12-09T00:49:43+00:00",
+ "total": 3320,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 219
+  "2026-12": 246
  },
  "atletas": {
   "Tadej Pogačar": 286,
@@ -15,12 +15,12 @@
   "Remco Evenepoel": 51,
   "Max Verstappen": 38,
   "Demi Vollering": 34,
-  "Wout van Aert": 32,
+  "Wout van Aert": 33,
   "Jonas Vingegaard": 29,
   "Lewis Hamilton": 22,
   "Miguel Oliveira": 21,
+  "Lando Norris": 18,
   "Mathieu van der Poel": 18,
-  "Lando Norris": 17,
   "Charles Leclerc": 12,
   "Rui Costa": 12,
   "Neemias Queta": 11,
@@ -37,19 +37,19 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 277,
+  "Sporting CP": 285,
   "Portugal (selecções)": 213
  },
  "competicoes": {
-  "Campeonato do Mundo": 396,
+  "Campeonato do Mundo": 397,
   "Vuelta a España": 162,
-  "Liga dos Campeões": 142,
+  "Liga dos Campeões": 150,
   "Tour de France": 87,
   "Campeonato da Europa": 81,
   "Taça do Mundo": 73,
-  "WorldTour": 58,
+  "WorldTour": 60,
   "Taça de Portugal": 48,
-  "Liga Europa": 46,
+  "Liga Europa": 47,
   "Il Lombardia": 40,
   "Fórmula 1": 32,
   "Jogos Olímpicos": 28,
@@ -70,22 +70,22 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1120,
-  "geral": 851,
-  "futebol": 775,
-  "automobilismo": 86,
+  "ciclismo": 1125,
+  "geral": 853,
+  "futebol": 791,
+  "automobilismo": 87,
   "atletismo": 56,
   "hóquei": 45,
   "portugal": 44,
   "rugby": 43,
-  "basquetebol": 38,
+  "basquetebol": 39,
   "motociclismo": 34,
   "judo": 27,
   "triatlo": 24,
   "surf": 22,
   "andebol": 20,
-  "voleibol": 19,
-  "sporting": 15,
+  "voleibol": 20,
+  "sporting": 16,
   "ginástica": 13,
   "golfe": 13,
   "boxe": 10,
@@ -103,13 +103,13 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1608,
-  "Cyclingnews": 661,
-  "BBC Sport": 557,
+  "RTP Desporto": 1628,
+  "Cyclingnews": 666,
+  "BBC Sport": 558,
   "Ciclismo watchlist": 391,
   "Portugal olímpico": 44,
   "Atletismo watchlist": 17,
-  "Sporting — todas as modalidades": 15
+  "Sporting — todas as modalidades": 16
  },
  "locais": {}
 }
