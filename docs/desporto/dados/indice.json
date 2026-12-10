@@ -1,22 +1,22 @@
 {
- "actualizado": "2026-12-10T04:17:46+00:00",
- "total": 3363,
+ "actualizado": "2026-12-10T19:53:09+00:00",
+ "total": 3375,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 289
+  "2026-12": 301
  },
  "atletas": {
-  "Tadej Pogačar": 292,
+  "Tadej Pogačar": 296,
   "Iúri Leitão": 127,
   "João Almeida": 55,
   "Remco Evenepoel": 51,
   "Max Verstappen": 38,
-  "Demi Vollering": 34,
+  "Demi Vollering": 35,
   "Wout van Aert": 34,
-  "Jonas Vingegaard": 30,
+  "Jonas Vingegaard": 31,
   "Lewis Hamilton": 23,
   "Miguel Oliveira": 21,
   "Lando Norris": 18,
@@ -25,9 +25,9 @@
   "Neemias Queta": 12,
   "Rui Costa": 12,
   "Mondo Duplantis": 10,
+  "Lotte Kopecky": 6,
   "Isaac Nader": 5,
   "Jakob Ingebrigtsen": 5,
-  "Lotte Kopecky": 5,
   "Pedro Pichardo": 5,
   "António Morgado": 3,
   "Victor Wembanyama": 2,
@@ -37,7 +37,7 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 289,
+  "Sporting CP": 290,
   "Portugal (selecções)": 215
  },
  "competicoes": {
@@ -48,7 +48,7 @@
   "Campeonato da Europa": 81,
   "Taça do Mundo": 74,
   "WorldTour": 60,
-  "Liga Europa": 51,
+  "Liga Europa": 52,
   "Taça de Portugal": 48,
   "Il Lombardia": 40,
   "Fórmula 1": 32,
@@ -71,9 +71,9 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1132,
-  "geral": 861,
-  "futebol": 814,
+  "ciclismo": 1138,
+  "geral": 864,
+  "futebol": 815,
   "automobilismo": 88,
   "atletismo": 57,
   "hóquei": 45,
@@ -84,12 +84,12 @@
   "judo": 27,
   "triatlo": 24,
   "surf": 22,
-  "voleibol": 21,
+  "voleibol": 22,
   "andebol": 20,
   "sporting": 16,
   "ginástica": 13,
   "golfe": 13,
-  "boxe": 10,
+  "boxe": 11,
   "canoagem": 10,
   "ténis de mesa": 5,
   "críquete": 4,
@@ -104,10 +104,10 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1659,
-  "Cyclingnews": 669,
-  "BBC Sport": 563,
-  "Ciclismo watchlist": 395,
+  "RTP Desporto": 1661,
+  "Cyclingnews": 670,
+  "BBC Sport": 567,
+  "Ciclismo watchlist": 400,
   "Portugal olímpico": 44,
   "Atletismo watchlist": 17,
   "Sporting — todas as modalidades": 16
