@@ -10393,34 +10393,6 @@
   "arquivado_em": "2026-12-13T08:43:16+00:00"
  },
  {
-  "title": "I Liga. Gil Vicente-Sporting CP - RTP",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmV0c3J6OTF4ak13OVI0RS0yQWp5YmVVdzl1dVVSdGJlbjRCU29jZUFZSUVDRDNzYXdydGhtMnJfVS1nRm8tNWlKWmVET3JsZ0NyNlJiVWhVd2NOZ3VwV2xrNHRENFk3LXkyeEJzZ3dfM2tybXE1Rl9yY1FhUlBBMEVn?oc=5",
-  "source": "Sporting — todas as modalidades",
-  "published": "2026-12-12T22:34:51+00:00",
-  "summary": " I Liga. Gil Vicente-Sporting CP    RTP ",
-  "sport": "Sporting",
-  "kind": "news",
-  "start": null,
-  "end": null,
-  "location": "",
-  "score": 10,
-  "reasons": [
-   "Sporting: Sporting CP, Sporting"
-  ],
-  "where_to_watch": [
-   "Sport TV — confirmar jornada"
-  ],
-  "id": "de01959779c67876134d",
-  "atletas": [],
-  "clubes": [
-   "Sporting CP"
-  ],
-  "competicoes": [],
-  "modalidade": "sporting",
-  "local": "",
-  "arquivado_em": "2026-12-13T08:43:16+00:00"
- },
- {
   "title": "Cinco recordes caem no terceiro dia dos Nacionais de piscina curta",
   "url": "https://www.rtp.pt/noticias/natacao/cinco-recordes-caem-no-terceiro-dia-dos-nacionais-de-piscina-curta_d1785134",
   "source": "RTP Desporto",
@@ -10469,7 +10441,7 @@
   "arquivado_em": "2026-12-13T08:43:16+00:00"
  },
  {
-  "title": "Carrington wins Shoot Out for first ranking title",
+  "title": "Carrington wins Shoot Out on blue-ball decider",
   "url": "https://www.bbc.co.uk/sport/snooker/articles/cjdx17kd956yo?at_medium=RSS&at_campaign=rss",
   "source": "BBC Sport",
   "published": "2026-12-12T23:40:56+00:00",
@@ -10484,11 +10456,425 @@
    "Grandes eventos: final"
   ],
   "where_to_watch": [],
-  "id": "04035099a2e156333653",
+  "id": "98baaeafe1c42962543c",
   "atletas": [],
   "clubes": [],
   "competicoes": [],
   "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-13T08:43:16+00:00"
+ },
+ {
+  "title": "'I will see Remco more than my girlfriend' - Maxim Van Gils outlines Classics focus for 2027",
+  "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-will-see-remco-more-than-my-girlfriend-maxim-van-gils-outlines-classics-focus-for-2027/",
+  "source": "Cyclingnews",
+  "published": "2026-12-13T11:32:03+00:00",
+  "summary": "\n                             Belgian will target the Tour de France with Remco Evenepoel after a run at the Ardennes Classics \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 13,
+  "reasons": [
+   "Ciclismo — referências: Remco Evenepoel",
+   "Ciclismo — grandes provas: Tour de France"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "04fddb08f3a82f7ceb74",
+  "atletas": [
+   "Remco Evenepoel"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Tour de France"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Mathieu van der Poel reveals seven-race cyclo-cross calendar culminating in bid for ninth world title",
+  "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/mathieu-van-der-poel-reveals-seven-race-cyclo-cross-calendar-culminating-in-bid-for-ninth-world-title/",
+  "source": "Cyclingnews",
+  "published": "2026-12-13T12:48:09+00:00",
+  "summary": "\n                             Dutch superstar set to return to the mud at UCI World Cup in Antwerp on December 19, ending uncertainty over winter schedule \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Mathieu van der Poel"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "3fead25583ddac7286ad",
+  "atletas": [
+   "Mathieu van der Poel"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Taça do Mundo"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "I Liga. Casa Pia-CD Nacional",
+  "url": "https://www.rtp.pt/noticias/desporto/i-liga-casa-pia-cd-nacional_e1785136",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:02:23+00:00",
+  "summary": "  \n      O Nacional voltou hoje aos triunfos na I Liga de futebol, ao impor-se por 1-0 na visita ao Casa Pia, que somou o quinto jogo consecutivo sem vencer, na 14.ª jornada da prova. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "76670ed76e0156533ad4",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "I Liga. Moreirense-Famalicão",
+  "url": "https://www.rtp.pt/noticias/desporto/i-liga-moreirense-famalicao_e1785138",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:02:48+00:00",
+  "summary": "  \n      O Moreirense e o Famalicão empataram hoje a dois golos, em encontro da 14.ª jornada da I Liga portuguesa de futebol, disputado em Moreira de Cónegos. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "555a471eeb4e367c269f",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Portuguesa Mariana Machado foi 10.ª nos Europeus de corta-mato",
+  "url": "https://www.rtp.pt/noticias/atletismo/portuguesa-mariana-machado-foi-10a-nos-europeus-de-corta-mato_d1785197",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:08:47+00:00",
+  "summary": "  \n      A atleta Mariana Machado fechou hoje o top 10 da prova feminina de elites dos Campeonatos da Europa de corta-mato, em que Portugal foi sexto coletivamente na vertente masculina após Miguel Moreira terminar no 16.º lugar. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: atletismo"
+  ],
+  "where_to_watch": [],
+  "id": "85625d24f0f73f11d6e1",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "FC Porto procura regressar às vitórias na I Liga frente ao Estrela da Amadora",
+  "url": "https://www.rtp.pt/noticias/1a-liga/fc-porto-procura-regressar-as-vitorias-na-i-liga-frente-ao-estrela-da-amadora_d1785198",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:11:47+00:00",
+  "summary": "  \n      O FC Porto procura hoje regressar às vitórias no campeonato frente ao Estrela da Amadora, na 14.ª jornada da I Liga de futebol, após ter cedido os primeiros pontos na visita ao Santa Clara. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "62d61016a7ef50352232",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Amarante alcança em Faro a primeira vitória fora",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/amarante-alcanca-em-faro-a-primeira-vitoria-fora_d1785199",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:16:27+00:00",
+  "summary": "  \n      O Amarante alcançou hoje a primeira vitória fora na II Liga portuguesa de futebol, ao bater o Farense por 2-0, numa partida da 14.ª jornada, disputada no Estádio São Luís, em Faro. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "96f0e20d8b95f12f368f",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Lazio vence dérbi 'capital' com Roma e reforça liderança da Serie A",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/lazio-vence-derbi-capital-com-roma-e-reforca-lideranca-da-serie-a_d1785200",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:18:57+00:00",
+  "summary": "  \n      A invicta Lazio venceu hoje a rival AS Roma por 2-1, no dérbi ‘capital’ da 15.ª jornada do campeonato italiano de futebol, reforçando a liderança da prova, num intenso e emotivo jogo no Estádio Olímpico de Roma. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "ff3f1168992874dd20b3",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Académica vence Sporting B em jogo com duas reviravoltas em Alcochete",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/academica-vence-sporting-b-em-jogo-com-duas-reviravoltas-em-alcochete_d1785201",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:19:52+00:00",
+  "summary": "  \n      A Académica venceu hoje o Sporting B por 3-2, num jogo da 14.ª jornada da II Liga portuguesa de futebol com duas reviravoltas no marcador, disputado em Alcochete, e aproximou-se do pódio. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting, Alcochete",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "b02ab1789b470fa14fd8",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "World Cup Glasgow: Michael Vanthourenhout gives masterful performance in the mud to win in his first elite men’s World Cup this season",
+  "url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-glasgow-2026/men-elite/results/",
+  "source": "Cyclingnews",
+  "published": "2026-12-13T15:28:06+00:00",
+  "summary": "\n                             Emiel Verstrynge is second as Cameron Mason surges on final lap to take third \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "f9e58a1035c129ba085a",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Taça do Mundo"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Treinadores portugueses fazem pleno em Moçambique com vitória do Costa do Sol na Taça",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/treinadores-portugueses-fazem-pleno-em-mocambique-com-vitoria-do-costa-do-sol-na-taca_d1785207",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:44:33+00:00",
+  "summary": "  \n      O Clube Desportivo Costa do Sol, treinado por Horácio Gonçalves, venceu hoje a 50.ª edição da Taça de Moçambique em futebol, batendo por 2-0 o Ferroviário de Lichinga, com dois treinadores portugueses a fazerem a ‘dobradinha’ em 2026. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "fa218a41a35968492ba0",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Atlético de Madrid continua sem vencer e mantém terceiro lugar na Liga espanhola",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/atletico-de-madrid-continua-sem-vencer-e-mantem-terceiro-lugar-na-liga-espanhola_d1785209",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T15:47:52+00:00",
+  "summary": "  \n      O Atlético de Madrid desperdiçou hoje a oportunidade de colar-se, provisoriamente, ao Real Madrid no segundo lugar da Liga espanhola de futebol, ao empatar 2-2 em casa com um Valência que acabou com 10, na 16.ª jornada. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "a810ce22220d77b68fa3",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "AFS regressa aos triunfos na receção ao Portimonense",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/afs-regressa-aos-triunfos-na-rececao-ao-portimonense_d1785218",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T16:52:12+00:00",
+  "summary": "  \n      O AFS venceu hoje o Portimonense por 1-0, em partida da 14.ª jornada da II Liga Portuguesa de futebol, colocando um ponto final numa série de seis jogos sem triunfos. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "4c5f78f08c21176b229e",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Arsenal goleia Bournemouth e garante que passa o natal na liderança",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/arsenal-goleia-bournemouth-e-garante-que-passa-o-natal-na-lideranca_d1785219",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T16:54:07+00:00",
+  "summary": "  \n      O Arsenal goleou hoje em casa o Bournemouth por 4-1, na 15.ª jornada da Liga inglesa de futebol, e, depois de interromper uma série de quatro empates, o campeão assegurou que vai passar o natal na liderança. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "41fce5850b5fe2727f54",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "Sarsfields beat McAllister-inspired Dunloy in All-Ireland final",
+  "url": "https://www.bbc.co.uk/sport/articles/c6eq48x0vdg8o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-13T17:51:38+00:00",
+  "summary": "Sarsfields claim their fifth All-Ireland Club Senior Camogie Championship title with a narrow 1-12 to 1-9 victory over Antrim's Dunloy in the final at Croke Park.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "6a155557ce0abf15fd50",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-14T01:06:09+00:00"
+ },
+ {
+  "title": "I Liga. Gil Vicente-Sporting CP - RTP",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmV0c3J6OTF4ak13OVI0RS0yQWp5YmVVdzl1dVVSdGJlbjRCU29jZUFZSUVDRDNzYXdydGhtMnJfVS1nRm8tNWlKWmVET3JsZ0NyNlJiVWhVd2NOZ3VwV2xrNHRENFk3LXkyeEJzZ3dfM2tybXE1Rl9yY1FhUlBBMEVn?oc=5",
+  "source": "Sporting — todas as modalidades",
+  "published": "2026-12-13T18:19:05+00:00",
+  "summary": " I Liga. Gil Vicente-Sporting CP    RTP ",
+  "sport": "Sporting",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting CP, Sporting"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "40521615a695c46ae7a0",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "sporting",
   "local": "",
   "arquivado_em": "2026-12-13T08:43:16+00:00"
  }
