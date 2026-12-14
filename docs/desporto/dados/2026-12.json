@@ -7775,30 +7775,6 @@
   "arquivado_em": "2026-12-10T19:53:09+00:00"
  },
  {
-  "title": "Taylor honoured with Lifetime Achievement award",
-  "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "published": "2026-12-10T07:30:49+00:00",
-  "summary": "Former boxer Katie Taylor will be honoured with the Lifetime Achievement award at BBC Sports Personality of the Year 2026.",
-  "sport": "geral",
-  "kind": "news",
-  "start": null,
-  "end": null,
-  "location": "",
-  "score": 2,
-  "reasons": [
-   "Modalidade olímpica: boxe"
-  ],
-  "where_to_watch": [],
-  "id": "1fb8d8b320b08115befa",
-  "atletas": [],
-  "clubes": [],
-  "competicoes": [],
-  "modalidade": "geral",
-  "local": "",
-  "arquivado_em": "2026-12-10T19:53:09+00:00"
- },
- {
   "title": "Tadej Pogacar dá pista sobre sua primeira competição em 2027 \"o UAE Tour talvez seja uma boa\", assista a entrevista - Giro do ciclismo",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVnBUNHdoQ3U2ZU9JOWtxVmQyU25iZjRLVFNGaDJaOGt6UFdZeS1oRXlVVTgzUDNmQ3dqbFpYM3g1QU0yWmpfRlAyd0JiSFBGQnItRndBTWhJbjFCXzRvU3ZpTFNUb21EcGcwU2pzRWkwN3hDbkZ2TTVFeDhhUjNOZjh1aWtRM09KNDV5VTFuNDR3NUhIOVl0SThnR1MxUHNhRGw2UHY5bW91aW9rZExwZkV2R3Q2Z2JrbF93bm5pZHFmUWhDMUs2aXloazF2cWpT?oc=5",
   "source": "Ciclismo watchlist",
@@ -10701,7 +10677,7 @@
   "arquivado_em": "2026-12-14T01:06:09+00:00"
  },
  {
-  "title": "World Cup Glasgow: Michael Vanthourenhout gives masterful performance in the mud to win in his first elite men’s World Cup this season",
+  "title": "World Cup Glasgow: Michael Vanthourenhout gives masterful performance in the mud to win his first elite men’s World Cup this season",
   "url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-glasgow-2026/men-elite/results/",
   "source": "Cyclingnews",
   "published": "2026-12-13T15:28:06+00:00",
@@ -10719,7 +10695,7 @@
    "Eurosport / Max",
    "RTP — algumas provas"
   ],
-  "id": "f9e58a1035c129ba085a",
+  "id": "d51890244123506c184f",
   "atletas": [],
   "clubes": [],
   "competicoes": [
@@ -10827,6 +10803,30 @@
   "arquivado_em": "2026-12-14T01:06:09+00:00"
  },
  {
+  "title": "I Liga. Vitória de Guimarães-Alverca",
+  "url": "https://www.rtp.pt/noticias/desporto/i-liga-vitoria-de-guimaraes-alverca_e1785221",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T17:36:58+00:00",
+  "summary": "  \n      O Vitória de Guimarães voltou hoje aos triunfos na I Liga de futebol, no regresso de Álvaro Pacheco ao comando técnico, ao bater em casa o Alverca por 2-1, em jogo da 14.ª jornada da prova. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "15343f7ec9e8a9b762bf",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
   "title": "Sarsfields beat McAllister-inspired Dunloy in All-Ireland final",
   "url": "https://www.bbc.co.uk/sport/articles/c6eq48x0vdg8o?at_medium=RSS&at_campaign=rss",
   "source": "BBC Sport",
@@ -10877,5 +10877,434 @@
   "modalidade": "sporting",
   "local": "",
   "arquivado_em": "2026-12-13T08:43:16+00:00"
+ },
+ {
+  "title": "I Liga. FC Porto-Estrela",
+  "url": "https://www.rtp.pt/noticias/desporto/i-liga-fc-porto-estrela_e1785233",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T18:52:15+00:00",
+  "summary": "  \n      Um ‘bis’ de Froholdt e um golo de Samu garantiram hoje o triunfo do FC Porto por 3-2 na receção ao Estrela da Amadora, em jogo da 14.ª jornada da I Liga de futebol, no qual ‘dragões’ estiveram em desvantagem. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "a2da527cd81de2fe4175",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Inter concede empate em casa, após estar a perder por três vezes",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/inter-concede-empate-em-casa-apos-estar-a-perder-por-tres-vezes_d1785234",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T18:56:34+00:00",
+  "summary": "  \n      Lautaro Martinez e Nicolo Barella, com exibições de grande classe, salvaram hoje o Inter de Milão da derrota em casa frente ao Torino, assegurando um empate a três golos, na 15.ª jornada do campeonato italiano de futebol. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "4da9d293d6c944b35633",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Taylor honoured with Lifetime Achievement award",
+  "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-13T18:56:38+00:00",
+  "summary": "Former boxer Katie Taylor is presented with the Lifetime Achievement award at BBC Sports Personality of the Year 2026.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: boxe"
+  ],
+  "where_to_watch": [],
+  "id": "120481d8598d82c5aaa2",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-10T19:53:09+00:00"
+ },
+ {
+  "title": "Taylor wins Lifetime Achievement Award",
+  "url": "https://www.bbc.co.uk/sport/boxing/videos/c6742kepeypqo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-13T18:58:11+00:00",
+  "summary": "Irish boxer Katie Taylor says she feels \"privileged\" to have played her part in the progress in women's boxing as she is awarded the Lifetime Achievement Award at BBC's Sports Personality of the Year 2026. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: boxe"
+  ],
+  "where_to_watch": [],
+  "id": "47a5a71b8b02774ffc00",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "boxe",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Mundial sub-17. Itália bate Espanha e junta Mundial ao Europeu",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/mundial-sub-17-italia-bate-espanha-e-junta-mundial-ao-europeu_d1785236",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T19:00:35+00:00",
+  "summary": "  \n      A Itália, campeã europeia em título, conquistou hoje o seu primeiro título mundial de futebol de sub-17, ao vencer a Espanha por 3-1, na final da 21.ª edição da prova, em Al Rayyan, no Qatar. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "bfdd7386da502827d399",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Campeonato do Mundo"
+  ],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Bayern perde com Hoffenheim e cai para terceiro na Liga alemã",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/bayern-perde-com-hoffenheim-e-cai-para-terceiro-na-liga-alema_d1785242",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T19:47:11+00:00",
+  "summary": "  \n      O campeão Bayern Munique caiu hoje para a terceira posição da Liga alemã de futebol, ao perder em casa do Hoffenheim, por 3-1, terminando a 13.ª jornada mais longe do líder Borussia Dortmund e atrás do Friburgo. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "a6d70823a25bd1150467",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Três recordes no último dia dos Nacionais de piscina curta",
+  "url": "https://www.rtp.pt/noticias/natacao/tres-recordes-no-ultimo-dia-dos-nacionais-de-piscina-curta_d1785244",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T19:51:38+00:00",
+  "summary": "  \n      A nadadora Camila Rebelo bateu hoje pela terceira vez um recorde nos Nacionais de piscina curta, durante as eliminatórias dos 200 metros estilos, com Francisca Martins (400 livres) e estafeta 4x50 estilos do Benfica a também conseguirem melhores marcas. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: natação"
+  ],
+  "where_to_watch": [],
+  "id": "ed0d6c70a0a18cebfcea",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Kane is crowned BBC's Sports Personality of the Year",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-13T20:11:30+00:00",
+  "summary": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: skeleton"
+  ],
+  "where_to_watch": [],
+  "id": "b8da37042584b4c8051e",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "bobsleigh",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Vonn has eyelid surgery to remove cancerous cells",
+  "url": "https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-13T20:17:33+00:00",
+  "summary": "American skiing great Lindsey Vonn has surgery on her eyelid after doctors discovered cancerous cells in a mole.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: remo"
+  ],
+  "where_to_watch": [],
+  "id": "17bf74dfed69c7441b2e",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "esqui",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Bayer Leverkusen vence Werder Bremen e sobe a segundo na Liga alemã",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/bayer-leverkusen-vence-werder-bremen-e-sobe-a-segundo-na-liga-alema_d1785257",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T21:08:21+00:00",
+  "summary": "  \n      O Bayer Leverkusen subiu hoje ao segundo lugar da Liga alemã de futebol, com um triunfo por 3-0 em casa do Werder Bremen, na 13.ª jornada, ‘atirando’ o campeão Bayern Munique para um raro quarto lugar. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "66baa78b37c1cf306c6d",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Manchester United derrotado pelo lanterna-vermelha Crystal Palace",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/manchester-united-derrotado-pelo-lanterna-vermelha-crystal-palace_d1785261",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T21:46:29+00:00",
+  "summary": "  \n      O Manchester United foi hoje derrotado em casa do lanterna-vermelha Crystal Palace, por 2-1, num encontro entre os dois últimos classificados na 15.ª jornada da Liga inglesa de futebol. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "ee2c70e6fb3dcca1f6c7",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "FC Porto assume liderança do nacional de hóquei ao vencer Sporting",
+  "url": "https://www.rtp.pt/noticias/sporting/fc-porto-assume-lideranca-do-nacional-de-hoquei-ao-vencer-sporting_d1785262",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T21:49:56+00:00",
+  "summary": "  \n      O FC Porto assumiu hoje a liderança da fase regular do campeonato nacional de hóquei em Patins ao vencer, no pavilhão João Rocha, o Sporting, por 4-2, em jogo da sétima jornada. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: hóquei"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "5d15fb7121f9ce7e8ab2",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "hóquei",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Real Madrid goleia Osasuna e Bernardo Silva estreia-se a marcar na La Liga",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/real-madrid-goleia-osasuna-e-bernardo-silva-estreia-se-a-marcar-na-la-liga_d1785264",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T22:31:44+00:00",
+  "summary": "  \n      O Real Madrid goleou hoje o Osasuna, por 5-0, em jogo da 16.ª jornada da Liga espanhola de futebol, regressando aos triunfos no campeonato, com Bernardo Silva a marcar pela primeira vez na prova. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "b50870f0402c088fe171",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Marselha ganha em Lyon e reforça segundo lugar em França",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/marselha-ganha-em-lyon-e-reforca-segundo-lugar-em-franca_d1785267",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T22:34:32+00:00",
+  "summary": "  \n      O Marselha manteve o hoje o segundo lugar na Liga francesa de futebol, depois de uma excelente vitória por 2-1 no terreno do Lyon, partida em que estava em jogo a vice-liderança do campeonato. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "178c68b78e46fe20e4d5",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Treinador Edo Bosch confirma saída do hóquei Sporting no final da época",
+  "url": "https://www.rtp.pt/noticias/hoquei/treinador-edo-bosch-confirma-saida-do-hoquei-sporting-no-final-da-epoca_d1785268",
+  "source": "RTP Desporto",
+  "published": "2026-12-13T22:37:40+00:00",
+  "summary": "  \n      O treinador de hóquei em patins do Sporting, Edo Bosch, confirmou hoje que deixará o emblema leonino no final da presente época, revelando que a decisão foi tomada na época passada. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 19,
+  "reasons": [
+   "Sporting: Sporting",
+   "Grandes eventos: final",
+   "Modalidade olímpica: vela, hóquei"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "a7687565e50b4e9aad98",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "hóquei",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "Flawless Van Veen lays down World Championship marker",
+  "url": "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-13T22:59:02+00:00",
+  "summary": "Last year's beaten finalist Gian van Veen looks imperious in his World Championship opener, as does Gary Anderson but 16th seed Chris Dobey loses in sudden death to Cor Dekker.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "fc8ac89d04810b054ad9",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Campeonato do Mundo"
+  ],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
+ },
+ {
+  "title": "'Some big ambitions' – Oscar Onley returns to the scene of his first WorldTour win with Tour Down Under season start in 2027",
+  "url": "https://www.cyclingnews.com/pro-cycling/racing/some-big-ambitions-oscar-onley-returns-to-the-scene-of-his-first-worldtour-win-with-tour-down-under-season-start-in-2027/",
+  "source": "Cyclingnews",
+  "published": "2026-12-14T05:56:30+00:00",
+  "summary": "\n                             Another contender with a record of January form throwing their hat into the ring at the Australian race \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Ciclismo — grandes provas: WorldTour"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "56ce8b1cea988cf966d7",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "WorldTour"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-14T15:49:08+00:00"
  }
 ]
