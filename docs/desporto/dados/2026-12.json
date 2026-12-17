@@ -13336,6 +13336,38 @@
   "arquivado_em": "2026-12-17T00:20:03+00:00"
  },
  {
+  "title": "Taça de Portugal. Sporting goleia Atlético por 7-1 e está nos quartos",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/taca-de-portugal-sporting-goleia-atletico-por-7-1-e-esta-nos-quartos_d1785955",
+  "source": "RTP Desporto",
+  "published": "2026-12-16T18:27:27+00:00",
+  "summary": "  \n      O Sporting, finalista vencido da última edição, garantiu presença nos quartos de final da Taça de Portugal de futebol, ao vencer em casa o Atlético, da Liga 3, por 7-1. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 19,
+  "reasons": [
+   "Sporting: Sporting",
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "1415048dc239194b32a5",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [
+   "Taça de Portugal"
+  ],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-17T06:11:56+00:00"
+ },
+ {
   "title": "Sporting CP - Atlético CP",
   "url": "https://www.rtp.pt/noticias/futebol-nacional/sporting-cp-atletico-cp_d1785955",
   "source": "RTP Desporto",
@@ -13519,5 +13551,56 @@
   "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-12-17T00:20:03+00:00"
+ },
+ {
+  "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+  "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-16T23:56:54+00:00",
+  "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "beaf21ee1c26f2f6a932",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-17T06:11:56+00:00"
+ },
+ {
+  "title": "Gift Mathieu van der Poel’s secret recovery weapon – Whoop 5.0 memberships are 15% off for Christmas",
+  "url": "https://www.cyclingnews.com/cycling-tech-components/gift-mathieu-van-der-poels-secret-recovery-weapon-whoop-5-0-memberships-are-15-percent-off-for-christmas/",
+  "source": "Cyclingnews",
+  "published": "2026-12-17T00:00:00+00:00",
+  "summary": "\n                             Track your strain, sleep, and recovery like a World Champion with a smaller design, two-week battery life, and zero smartwatch distractions with Whoop 5.0 \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Mathieu van der Poel"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "9d1841a7cea8efac2742",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-17T06:11:56+00:00"
  }
 ]
