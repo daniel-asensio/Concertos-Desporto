@@ -14591,7 +14591,7 @@
  },
  {
   "title": "FC Porto bate União de Leiria com bis de Samu e está nos quartos",
-  "url": "https://www.rtp.pt/noticias/taca-de-portugal/fc-porto-bate-uniao-de-leiria-com-bis-de-samu-e-esta-nos-quartos_d1786199",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/fc-porto-bate-uniao-de-leiria-com-bis-de-samu-e-esta-nos-quartos_d1786199",
   "source": "RTP Desporto",
   "published": "2026-12-17T17:29:22+00:00",
   "summary": "  \n      O FC Porto qualificou-se para os quartos de final da Taça de Portugal de futebol, ao vencer por 2-0, com um ‘bis’ de Samu, no terreno da União de Leiria, do segundo escalão. ",
@@ -14677,7 +14677,7 @@
  },
  {
   "title": "Reviravolta na Luz. Benfica vence Tondela e avança na Taça",
-  "url": "https://www.rtp.pt/noticias/taca-de-portugal/reviravolta-na-luz-benfica-vence-tondela-e-avanca-na-taca_d1786239",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/reviravolta-na-luz-benfica-vence-tondela-e-avanca-na-taca_d1786239",
   "source": "RTP Desporto",
   "published": "2026-12-17T19:02:14+00:00",
   "summary": "  \n      O Benfica deu a volta ao marcador na segunda parte e venceu o Tondela por 3-1, garantindo o apuramento para os quartos de final da Taça de Portugal, no Estádio da Luz. ",
@@ -14686,9 +14686,10 @@
   "start": null,
   "end": null,
   "location": "",
-  "score": 7,
+  "score": 9,
   "reasons": [
-   "Grandes eventos: final"
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
   ],
   "where_to_watch": [],
   "id": "cdddff75e29f2a93b71a",
@@ -14730,7 +14731,7 @@
  },
  {
   "title": "Cada golo da 15.ª ronda da I Liga futebol vale 1.000 euros a instituição solidária",
-  "url": "https://www.rtp.pt/noticias/1a-liga/cada-golo-da-15a-ronda-da-i-liga-futebol-vale-1-000-euros-a-instituicao-solidaria_d1786268",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/cada-golo-da-15a-ronda-da-i-liga-futebol-vale-1-000-euros-a-instituicao-solidaria_d1786268",
   "source": "RTP Desporto",
   "published": "2026-12-17T20:51:42+00:00",
   "summary": "  \n      Cada golo marcado na 15.ª jornada da I Liga portuguesa de futebol vai valer 1.000 euros a uma instituição de solidariedade social, em forma de “presentes de Natal”, anunciou hoje a Fundação do Futebol. ",
@@ -14775,5 +14776,448 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-18T02:29:05+00:00"
+ },
+ {
+  "title": "'Because I want to race' - Lotte Kopecky’s Tour Down Under debut set to break training camp monotony as Belgian superstar gets ready for a busy spring",
+  "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/because-i-want-to-race-lotte-kopeckys-tour-down-under-debut-set-to-break-training-camp-monotony-as-belgian-superstar-gets-ready-for-a-busy-spring/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T05:56:25+00:00",
+  "summary": "\n                             The 2023 and 2024 World Champion announces her early season race calendar across the road and track \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Lotte Kopecky"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "828f2dfa4f72182ebac3",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "\"Eu daria boas-vindas a Paul Seixas\" Jonas Vingegaard fala sobre possível contratação do francês e Lease a Bike se pronuncia - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeTd0ZFNfb3h5R21aT3BselUyaEo1eFFieVFKSWxGUXU0ZzBvS2x6b2tQb2Z5LTdpTENqcGJfYnlvVlc0eGlUR0F0RmtQS2loWkxiWWhKRGFyYk9ITl93SE9zMTdDTFB2OXMwVl9WZFhteG9PbVVLRDNNTDVVdmQxM1RVX0M5WDNoQ05yNUhQV1lmZS1OMEZBQ2o5WFBiY1UwUGJ0LXZuZWZkdWZrdTVrRy12OHhSa0hqbldoX0NKLW52UVhnVmk5ZHBKb0dOUXduVzVETThwNmZId2JxdXVjc0hvaGVNb3Q3?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-18T08:00:00+00:00",
+  "summary": " \"Eu daria boas-vindas a Paul Seixas\" Jonas Vingegaard fala sobre possível contratação do francês e Lease a Bike se pronuncia    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Jonas Vingegaard",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "c26808160d418e04e977",
+  "atletas": [
+   "Jonas Vingegaard"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Sporting a favor de centralização que “respeite a importância dos três grandes”",
+  "url": "https://www.rtp.pt/noticias/sporting/sporting-a-favor-de-centralizacao-que-respeite-a-importancia-dos-tres-grandes_d1786354",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T08:37:26+00:00",
+  "summary": "  \n      O presidente do Sporting, Frederico Varandas, reiterou na quinta-feira a posição favorável do clube relativamente à centralização dos direitos televisivos do futebol português, com a “ressalva” de “respeitar a importância dos 'três grandes'”. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "b768d5bce50a569a5c46",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Frederico Varandas alega existir propaganda para fazer regressar \"bipolarização\"",
+  "url": "https://www.rtp.pt/noticias/sporting/frederico-varandas-alega-existir-propaganda-para-fazer-regressar-bipolarizacao_d1786356",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T08:42:15+00:00",
+  "summary": "  \n      O presidente do Sporting, Frederico Varandas, alegou na quinta-feira a existência de “propaganda” visando regressar a tempos de “bipolarização do futebol português” entre os seus dois rivais, Benfica e FC Porto, que garante que não irão repetir-se. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "a16dbab2b5e03c6f14d3",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Liga responde às 10 questões do Benfica sobre centralização audiovisual",
+  "url": "https://www.rtp.pt/noticias/benfica/liga-responde-as-10-questoes-do-benfica-sobre-centralizacao-audiovisual_d1786357",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T08:45:28+00:00",
+  "summary": "  \n      A Liga Portuguesa de Futebol Profissional (LPFP) respondeu às 10 questões colocadas pelo Benfica sobre a centralização dos direitos audiovisuais das I e II Ligas, disse hoje fonte oficial do organismo, um dia antes do prazo estipulado pelo clube. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "92c890988dec1ac9f1dd",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Mundiais atletismo. Isaac Nader corre a final dos 1.500 metros - RTP",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMW41NElwUUM2VkQ2ZXVFeG9QUzRPRTNyR0xDUVViS2hCaDVDRWxvYkpqMUp5YWFoQmF2OGNYem0xcmF5MnlqN0g4RWE2UGQ5dl9sclhMZlFadUlvc0F6NU1xRy00bGJ0NUxIaFQyclJVMEoxcjRwSVFMemZoa3dPMzNFTDhVQzVWaGwyUXdabnhZQTNSWkxLVXRQRUxITGlFcnJkQVdDWENFdTJkTXRPbnBUSWRlTXVt?oc=5",
+  "source": "Atletismo watchlist",
+  "published": "2026-12-18T08:45:47+00:00",
+  "summary": " Mundiais atletismo. Isaac Nader corre a final dos 1.500 metros    RTP ",
+  "sport": "atletismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 15,
+  "reasons": [
+   "Atletismo e corrida — referências: Isaac Nader",
+   "Grandes eventos: final",
+   "Modalidade olímpica: atletismo"
+  ],
+  "where_to_watch": [],
+  "id": "ef48d39761400bf43fc1",
+  "atletas": [
+   "Isaac Nader"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "atletismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Real Madrid nos 'oitavos' da Taça de Espanha, Athletic Bilbau goleia Granada",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/real-madrid-nos-oitavos-da-taca-de-espanha-athletic-bilbau-goleia-granada_d1786358",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T08:48:43+00:00",
+  "summary": "  \n      O Real Madrid, de José Mourinho, avançou hoje para os oitavos de final da Taça de Espanha de futebol, ao vencer por 3-1 o Real Ávila, do quarto escalão, enquanto o Athletic Bilbau goleou o Granada por 6-0. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "ba10e560f3e98455ab1c",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Marco Silva assume arranque em falso, mas defende vitória justa",
+  "url": "https://www.rtp.pt/noticias/desporto/marco-silva-assume-arranque-em-falso-mas-defende-vitoria-justa_v1786361",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T09:01:48+00:00",
+  "summary": "  \n       ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: arco"
+  ],
+  "where_to_watch": [],
+  "id": "18ba6c554fbc73034590",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Prestianni celebra reviravolta do Benfica",
+  "url": "https://www.rtp.pt/noticias/desporto/prestianni-celebra-reviravolta-do-benfica_v1786362",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T09:10:48+00:00",
+  "summary": "  \n      O apuramento do Benfica frente ao Tondela não apagou o aviso deixado após o apito final.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "a37fd72cfcfc318d5cd4",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "'I want to do everything' – Introducing Oda Aune Gissinger, the powerful Norwegian teenager about to join the WorldTour",
+  "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-want-to-do-everything-introducing-oda-aune-gissinger-the-powerful-norwegian-teenager-about-to-join-the-worldtour/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T09:23:15+00:00",
+  "summary": "\n                             19-year-old joins Uno-X Mobility in 2027, with big ambitions for the Classics and time trialling \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Ciclismo — grandes provas: WorldTour"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "c4f1d52b96585f0b8a03",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "WorldTour"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Números e Curiosidades – Jornada 15",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/numeros-e-curiosidades-jornada-15_d1786373",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T09:36:52+00:00",
+  "summary": "  \n      Todas as semanas o mundo do futebol nacional, da I Liga, reserva-nos algumas curiosidades e estatísticas interessantes. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "167f532750abf828694e",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "'That’s going to be the future in cycling' – Jonas Vingegaard is strength training for the first time as a pro, but can the gym close the gap to Tadej Pogačar?",
+  "url": "https://www.cyclingnews.com/pro-cycling/training-camps/thats-going-to-be-the-future-in-cycling-jonas-vingegaard-is-strength-training-for-the-first-time-as-a-pro-but-can-the-gym-close-the-gap-to-tadej-pogacar/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T09:45:06+00:00",
+  "summary": "\n                             'I think the stronger you can get, the better a cyclist you are, actually. More power, hopefully, or better efficiency' \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar, Jonas Vingegaard"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "ef75f81b16bd45ef89e3",
+  "atletas": [
+   "Tadej Pogačar",
+   "Jonas Vingegaard"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Valor de 200 ME por direitos televisivos \"dificilmente\" será atingido, alega especialista",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/valor-de-200-me-por-direitos-televisivos-dificilmente-sera-atingido-alega-especialista_d1786378",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T09:47:32+00:00",
+  "summary": "  \n      A centralização por fases pode ser o modelo mais apropriado para vender os direitos audiovisuais do futebol profissional em Portugal, num processo que dificilmente atingirá os 200 milhões de euros (ME) na globalidade, considera o gestor Francisco Lampreia. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "cb2d018a88bb0a3f6ad2",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Líder FC Porto e perseguidor Benfica com deslocações difíceis antes do Natal",
+  "url": "https://www.rtp.pt/noticias/benfica/lider-fc-porto-e-perseguidor-benfica-com-deslocacoes-dificeis-antes-do-natal_d1786381",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T09:55:36+00:00",
+  "summary": "  \n      O líder FC Porto e o perseguidor Benfica têm deslocações teoricamente complicadas nos redutos de Famalicão e Rio Ave, na segunda-feira, para a 15.ª jornada da I Liga portuguesa de futebol, que antecede o período natalício. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "c074685e807f68e94c0d",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "CR1000: Ronaldo a quatro golos dos 1.000 na antecâmara da Supertaça saudita",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/cr1000-ronaldo-a-quatro-golos-dos-1-000-na-antecamara-da-supertaca-saudita_d1786382",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T10:12:43+00:00",
+  "summary": "  \n      A generalidade das publicações desportivas ‘alinharam-se’ e colocam Cristiano Ronaldo com 991 golos na carreira, mas, nas contas da agência Lusa, o futebolista português está a apenas quatro dos 1.000. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "830048ed0532508371d1",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Judocas Catarina Costa e Miguel Gago perdem na estreia no Masters de Dushanbe",
+  "url": "https://www.rtp.pt/noticias/judo/judocas-catarina-costa-e-miguel-gago-perdem-na-estreia-no-masters-de-dushanbe_d1786389",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T10:29:14+00:00",
+  "summary": "  \n      Os judocas portugueses Catarina Costa (-48 kg) e Miguel Gago (-66 kg) perderam hoje nos combates de estreia no Masters, competição que encerra o circuito mundial de 2026 da modalidade. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: judo"
+  ],
+  "where_to_watch": [],
+  "id": "c88611675e73dac24c0c",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Campeonato do Mundo"
+  ],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "Quatro clubes da II Liga falharam demonstração de cumprimento salarial",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/quatro-clubes-da-ii-liga-falharam-demonstracao-de-cumprimento-salarial_d1786391",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T11:00:56+00:00",
+  "summary": "  \n      O Vizela, o Leixões, o Portimonense e a União de Leiria, da II Liga, falharam a demonstração de cumprimento salarial nos meses de setembro, outubro e novembro, anunciou a Liga Portuguesa de Futebol Profissional (LPFP). ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "3d2f26ef1a133f08312c",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T16:21:54+00:00"
  }
 ]
