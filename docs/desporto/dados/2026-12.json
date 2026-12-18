@@ -14972,21 +14972,24 @@
   "url": "https://www.rtp.pt/noticias/desporto/marco-silva-assume-arranque-em-falso-mas-defende-vitoria-justa_v1786361",
   "source": "RTP Desporto",
   "published": "2026-12-18T09:01:48+00:00",
-  "summary": "  \n       ",
+  "summary": "  \n      O Benfica afastou o Tondela por 3-1 e carimbou o passaporte para os quartos-de-final da Taça de Portugal. \n ",
   "sport": "geral",
   "kind": "news",
   "start": null,
   "end": null,
   "location": "",
-  "score": 2,
+  "score": 9,
   "reasons": [
+   "Grandes eventos: final",
    "Modalidade olímpica: arco"
   ],
   "where_to_watch": [],
   "id": "18ba6c554fbc73034590",
   "atletas": [],
   "clubes": [],
-  "competicoes": [],
+  "competicoes": [
+   "Taça de Portugal"
+  ],
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-18T16:21:54+00:00"
@@ -15219,5 +15222,481 @@
   "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-12-18T16:21:54+00:00"
+ },
+ {
+  "title": "'I wouldn't sacrifice so much if I didn't think winning was possible' – Matteo Jorgenson on his Giro d'Italia leadership 'gift' and how he plans to 'transform' himself into a Grand Tour contender",
+  "url": "https://www.cyclingnews.com/pro-cycling/training-camps/whether-i-can-do-it-or-not-remains-to-be-seen-but-thats-whats-special-about-it-matteo-jorgenson-steps-into-the-unknown-as-lease-a-bikes-giro-d-italia-leader/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T12:30:45+00:00",
+  "summary": "\n                             US racer talks stepping up to Grand Tour leadership, the specialised preparation that lies ahead, and learning from the best as he bids for the maglia rosa next May \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Ciclismo — grandes provas: Giro d'Italia"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "76ec830ab2c73fd2adf6",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Giro d'Italia"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "Tadej Pogačar aims for record sixth Tour de France title and Paris-Roubaix, Isaac del Toro takes on Giro d'Italia as UAE Team Emirates-XRG unveil main goals for 2027",
+  "url": "https://www.cyclingnews.com/pro-cycling/training-camps/tadej-pogacar-aims-for-record-sixth-tour-de-france-title-isaac-del-toro-takes-on-giro-d-italia-as-uae-team-emirates-xrg-unveil-2027-rider-programmes/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T13:34:07+00:00",
+  "summary": "\n                             Former world champion set for another battle with Jonas Vingegaard and Remco Evenepoel next July, with Roubaix and the Worlds also on his hit list \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 13,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar, Jonas Vingegaard",
+   "Ciclismo — grandes provas: Tour de France, Giro d'Italia, Paris-Roubaix"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "8f999373319cec6fc9f5",
+  "atletas": [
+   "Tadej Pogačar",
+   "Jonas Vingegaard",
+   "Remco Evenepoel"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Tour de France",
+   "Giro d'Italia",
+   "Paris-Roubaix"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "LC feminina. Benfica defronta Manchester City no play-off de acesso aos ‘quartos’",
+  "url": "https://www.rtp.pt/noticias/benfica/lc-feminina-benfica-defronta-manchester-city-no-play-off-de-acesso-aos-quartos_d1786477",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T13:43:44+00:00",
+  "summary": "  \n      O Benfica vai defrontar o Manchester City no play-off de acesso aos quartos de final da Liga dos Campeões feminina de futebol, ditou o sorteio realizado hoje em Nyon, na Suíça. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "19dd86ad68a9ca1e0f74",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Liga dos Campeões"
+  ],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "Fisioterapeuta António Gaspar deixa a seleção em ruptura com a FPF",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/fisioterapeuta-antonio-gaspar-deixa-a-selecao-em-ruptura-com-a-fpf_d1786479",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T13:44:42+00:00",
+  "summary": "  \n      O fisioterapeuta António Gaspar anunciou hoje a decisão de deixar a seleção nacional, ao fim de 26 anos, recusando-se a aceitar condutas da Federação Portuguesa de Futebol (FPF) que “contrariam os valores que o organismo deve representar”. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "cf546308b4559328c67a",
+  "atletas": [],
+  "clubes": [
+   "Portugal (selecções)"
+  ],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "Rui Silva | Sporting CP | Liga dos Campeões | Futebol Internacional | Desporto | RTP Notícias - RTP",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0NBYl96ZWM0eWxMRDFlMW5fZmZvdl96QnlOdlVTbF9LdXBid0VaeE80d1FUOXpVZE0talgwcDFVMlMyNE1Rb3lKNm1ZRzZIalVVVlZNUVNKcllNVEp4YUFVNldvRmYyVnhyaS1mTkFVdFhZdTBnTndVeXFFaUlTNlFB?oc=5",
+  "source": "Sporting — todas as modalidades",
+  "published": "2026-12-18T13:58:58+00:00",
+  "summary": " Rui Silva | Sporting CP | Liga dos Campeões | Futebol Internacional | Desporto | RTP Notícias    RTP ",
+  "sport": "Sporting",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting CP, Sporting",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada",
+   "DAZN — confirmar"
+  ],
+  "id": "ade3dc3371e3421fe357",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [
+   "Liga dos Campeões"
+  ],
+  "modalidade": "sporting",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "\"Tadej Pogacar está totalmente recuperado\" UAE Emirates atualiza situação do esloveno no Media Day da equipe - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcjMwUk9PRVcza1BMeGNoZ213enFDaHM5UTFPWWNscWk2OWF3TDdZcWpsOGtfOGUyUE9PbnNuV1c2aHBOQlY4SExqZ0ZleE56RVk3NE5RMG1YY2tqeGhTQU9xNHFST2tVNWh0ejBvbmtvdDNDX3htbHFFMjh4RlljbnJ1Wm1Hbzl0LU5pNVZFU2JwVUZuWHhENUFBQnV5dkw4b0h4QkxFUTlidXFxal9QdWtGbUpUQ3hzdm0ycE5iQUlqbk1vVUVsU2dKdVpaVkRNbFhN?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-18T14:10:00+00:00",
+  "summary": " \"Tadej Pogacar está totalmente recuperado\" UAE Emirates atualiza situação do esloveno no Media Day da equipe    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "010a602002eb66426949",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "'The injury is behind me, my legs are there - I just need to do the thing now' -Neilson Powless aiming for 2027 comeback",
+  "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/the-injury-is-behind-me-my-legs-are-there-i-just-need-to-do-the-thing-now-neilson-powless-aiming-for-2027-comeback/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T14:56:20+00:00",
+  "summary": "\n                             EF Education-EasyPost racer talks 2027 season start in Australia and mentoring neo-pros on WorldTour's youngest team \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Ciclismo — grandes provas: WorldTour"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "46ca2991cd0e524cff9a",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "WorldTour"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "João Almeida ao lado de Pogacar no Tour e como líder na Vuelta - Record",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTUJTRVh5Yi1kTmotZGthU2tJSV9JRDJnTUViMVlFemlDSlBiV2VoSTVyRmJyN3hWOG9vcjV5NHZZeVA0SmtiX0VxS0t2ZHd2Z0ZZaE5BcHJaOTNMSnoxaWtqUC1qc1k0TUJjRVR2bnhmMkMwc3psMjZlQWVDcTVMMHRmTkQxOTZmYWwtc2xtUEh3OUZfWEFBdVBNSTZUZlFjd0RwUlJrX3ZNbkdXUmI5ODJUZXNOc0JLXzhKTU5wNE1fUURoVnN0SnFsNNIBrgFBVV95cUxPNlphOEZELXhVMThjaG9WX1JnYkZDbHAtRXBCaXhXNDQ2UXZmclJKOFVrSzVoM1NXRHprRzMwa1cweG9Cb2pqNmpXbnpxYldfY2F3UXB3dWFjMkFHLXJ6T2F5b3B6RnJYaDcxelVvaXA3R1p0TDRuUTF4THdvcUZmUTA3ODJNM3FNRFVvWUZZZ2RWRWlYQ0Z3MlhfcGw0dU9PbVhCNEV0NzBpdmpYa0E?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-18T15:49:20+00:00",
+  "summary": " João Almeida ao lado de Pogacar no Tour e como líder na Vuelta    Record ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Pogacar, João Almeida"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "a2d026c749a5c47d4e98",
+  "atletas": [
+   "Tadej Pogačar",
+   "João Almeida"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "Picnic PostNL yet to file appeal with CAS as ProTeam registration deadline passes",
+  "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-yet-to-file-appeal-with-cas-as-proteam-registration-deadline-passes/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T15:54:44+00:00",
+  "summary": "\n                             Team stated their intention to appeal the loss of their WorldTour licence, but arbiter confirms no appeal has arrived yet \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Ciclismo — grandes provas: WorldTour"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "cb8b8c7e69ea5b666689",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "WorldTour"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "Ciclismo: João Almeida ao lado de Pogacar na Volta a França de 2027 - TVI",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDVOSWJfenRlZlBxNVpHbVBkMFVhUlg5WVU4S19MZHdYZjlnUkNCSlF1d0d5NmVFVVhrLTk5Z3VBTDliemVjNXFTVHBwOWZ6ZTJVMjB2S0hXZXlvR1BHLU1SSVFDZmIzanh3OUY2WXFUb2RnUGZEZXhrbGRONmhUTDhGWDRiV01uZmZGVVF2Yk5Jak5JVnEtVTE3TTRrazEyNEJoSmZxM1FOaXhGWGptU2hfUDk1MGs?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-18T16:30:18+00:00",
+  "summary": " Ciclismo: João Almeida ao lado de Pogacar na Volta a França de 2027    TVI ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Pogacar, João Almeida",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "6c19d65946af72dc2a27",
+  "atletas": [
+   "Tadej Pogačar",
+   "João Almeida"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Tour de France"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "'Irritated and angry' -  Frank's notes reveal player welfare worries",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-18T16:35:49+00:00",
+  "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "83ce0e32ddc82cfd2aa6",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "Tadej Pogacar vai à Volta à França com a companhia de João Almeida",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/tadej-pogacar-vai-a-volta-a-franca-com-a-companhia-de-joao-almeida_d1786537",
+  "source": "RTP Desporto",
+  "published": "2026-12-18T16:47:28+00:00",
+  "summary": "  \n      O ciclista esloveno Tadej Pogacar mantém a Volta a França como principal objetivo para a próxima temporada, com o português João Almeida a ser um dos ‘escudeiros’ do líder da UAE Emirates no Tour. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar, João Almeida"
+  ],
+  "where_to_watch": [],
+  "id": "29898728f4b4360c44be",
+  "atletas": [
+   "Tadej Pogačar",
+   "João Almeida"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Tour de France"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "Tadej Pogacar vai à Volta à França com a companhia de João Almeida - RTP",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNUxWZDVzRnJiUXlhNzNqbzlfc2tlT1gtaVQwaVhyNkhmSm9sV2prc0JBRkZnUmhQMUZ3VnAwS25nY1BqMW1zZVR2VU1yTGlfV2dJTDc3bzNMNGJzYmx2WGRieWgyZlBTQ20zVGQ1eFRtblpIVTd3ZVI2Q2RXdE5pYzNKWUZwT3JQdXgxLVRjRUt2Zld2MnU3NVN0R0NvM2JUT05DTkwxTHBtTWRrSHFHRTlR?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-18T16:47:28+00:00",
+  "summary": " Tadej Pogacar vai à Volta à França com a companhia de João Almeida    RTP ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar, João Almeida"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "ad5c37a6511ee554cefc",
+  "atletas": [
+   "Tadej Pogačar",
+   "João Almeida"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Tour de France"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "How to watch Mathieu van der Poel and Wout van Aert's cyclo-cross return at the UCI Cyclo-cross World Cup: Live streams and TV Channels",
+  "url": "https://www.cyclingnews.com/cycling-culture/streaming/watch-mathieu-van-der-poel-and-wout-van-aerts-cyclo-cross-return-uci-cyclo-cross-world-cup-live-streams-tv-channels/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T17:00:00+00:00",
+  "summary": "\n                             All the streaming details you need to watch the UCI Cyclo-cross World Cup from anywhere in the world for free with live streams, TV channels and schedule provided. \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Mathieu van der Poel, Wout van Aert"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "fa0f848266a71ef7698c",
+  "atletas": [
+   "Mathieu van der Poel",
+   "Wout van Aert"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Taça do Mundo"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "Paul Seixas welcome at UAE 'if he's going to be a good boy' says Tadej Pogačar",
+  "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/paul-seixas-welcome-at-uae-if-hes-going-to-be-a-good-boy-says-tadej-pogacar/",
+  "source": "Cyclingnews",
+  "published": "2026-12-18T17:08:45+00:00",
+  "summary": "\n                             Slovenian says Seixas would have to 'go through initiation' if he were to join the team, but says 'we will all welcome him' \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "99f9ffc815f2d7107fcd",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
+ },
+ {
+  "title": "João Almeida quer esquecer 2026: «Quando ficas para trás é impossível recuperar... vais sempre a reboque» - Record",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMklRbEFfdXZaNDdWRU1tTUhHTnlqaGdkZ181Y3dLazdZR0FHcWpiRFJlLTZBMUFiTldYZ2ZjUFRUc0lHLWt3eWxWZDJkQWN5Ni12bHFCQ1R0NFVveXFnUUh1eHEzSi0wd3VLN1Y1ZnRYWlZoMHRXS1B0c1NRX1FjcUY4bmowWnBmdUlxbFFHYnE3SC1TS0pSVk9aUlZNazZVMnNEdkpNYXN6dHlaZF91M2p6ekpxUDI3MWpPT3hDdVJHTXgtMzVKUGpQTjNzdGppb0dfRmtpX0xMcWxYN2Vn0gHfAUFVX3lxTE4ySVFsQV91dlo0N1ZFTW1NSEdOeWpoZ2RnXzVjd0trN1lHQUdxamJEUmUtNkExQWJOV1hnZmNQVFRzSUcta3d5bFZkMmRBY3k2LXZscUJDVHQ0VW95cWdRSHV4cTNKLTB3dUs3VjVmdFhaVmgwdFdLUHRzU1FfUWNxRjhuajBacGZ1SXFsUUdicTdILVNLSlJWT1pSVk1rNlUyc0R2Sk1hc3p0eVpkX3Uzanp6SnFQMjcxak9PeEN1UkdNeC0zNUpQalBOM3N0amlvR19Ga2lfTExxbFg3ZWc?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-18T17:19:01+00:00",
+  "summary": " João Almeida quer esquecer 2026: «Quando ficas para trás é impossível recuperar... vais sempre a reboque»    Record ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: João Almeida"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "2d1a18899ff98833b00f",
+  "atletas": [
+   "João Almeida"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-18T20:39:31+00:00"
  }
 ]
