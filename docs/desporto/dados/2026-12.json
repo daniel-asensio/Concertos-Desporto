@@ -16673,30 +16673,6 @@
   "arquivado_em": "2026-12-19T18:34:45+00:00"
  },
  {
-  "title": "Greaves last woman standing as Chisnall beats Ashton",
-  "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "published": "2026-12-19T16:55:25+00:00",
-  "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-  "sport": "geral",
-  "kind": "news",
-  "start": null,
-  "end": null,
-  "location": "",
-  "score": 7,
-  "reasons": [
-   "Grandes eventos: final"
-  ],
-  "where_to_watch": [],
-  "id": "17935afdf810232beee3",
-  "atletas": [],
-  "clubes": [],
-  "competicoes": [],
-  "modalidade": "geral",
-  "local": "",
-  "arquivado_em": "2026-12-19T18:34:45+00:00"
- },
- {
   "title": "Mau tempo obriga ao adiamento da 8ª São Silvestre do Seixal",
   "url": "https://www.rtp.pt/noticias/atletismo/mau-tempo-obriga-ao-adiamento-da-8a-sao-silvestre-do-seixal_d1786781",
   "source": "RTP Desporto",
@@ -16900,6 +16876,30 @@
   "arquivado_em": "2026-12-19T22:19:04+00:00"
  },
  {
+  "title": "I Liga. Arouca-Casa Pia",
+  "url": "https://www.rtp.pt/noticias/desporto/i-liga-arouca-casa-pia_e1786767",
+  "source": "RTP Desporto",
+  "published": "2026-12-19T19:42:22+00:00",
+  "summary": "  \n      O Arouca desceu hoje ao sexto lugar da I Liga portuguesa de futebol, ao empatar 1-1 na receção ao Casa Pia, em jogo da 15.ª jornada, no qual os golos foram apontados de penálti. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "dc8ff7b0b412c66a0da3",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-20T01:08:56+00:00"
+ },
+ {
   "title": "AC Milan cede empate diante do Como e pode perder terceiro lugar em Itália",
   "url": "https://www.rtp.pt/noticias/futebol-internacional/ac-milan-cede-empate-diante-do-como-e-pode-perder-terceiro-lugar-em-italia_d1786794",
   "source": "RTP Desporto",
@@ -17018,5 +17018,104 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-19T22:19:04+00:00"
+ },
+ {
+  "title": "Francisco Conceição marca para a Juventus e 'afunda' a Roma em Itália",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/francisco-conceicao-marca-para-a-juventus-e-afunda-a-roma-em-italia_d1786826",
+  "source": "RTP Desporto",
+  "published": "2026-12-19T22:05:22+00:00",
+  "summary": "  \n      Francisco Conceição marcou hoje para a Juventus no triunfo por 3-0 na visita à Roma, que, com a terceira derrota consecutiva, ficou mais longe da luta pelo título de futebol italiano, à 16.ª jornada. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: luta, arco, futebol"
+  ],
+  "where_to_watch": [],
+  "id": "71eb9da9071d98f5097f",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-20T01:08:56+00:00"
+ },
+ {
+  "title": "Liga anuncia plano imediato e rigoroso de recuperação do relvado do estádio de Leiria",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/liga-anuncia-plano-imediato-e-rigoroso-de-recuperacao-do-relvado-do-estadio-de-leiria_d1786827",
+  "source": "RTP Desporto",
+  "published": "2026-12-19T22:07:18+00:00",
+  "summary": "  \n      A Liga de futebol anunciou hoje \"um plano imediato e rigoroso\" de recuperação do relvado do estádio de Leiria, que será palco da Taça da Liga, e adiou um jogo do segundo escalão previsto para terça-feira. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "1ffdc1c18cf97262749d",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-20T01:08:56+00:00"
+ },
+ {
+  "title": "India's Kumar extends record return for Asian darts",
+  "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-19T22:21:09+00:00",
+  "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "0d8903efe91ad1b1f2a8",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Campeonato do Mundo"
+  ],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-19T18:34:45+00:00"
+ },
+ {
+  "title": "Paris Saint-Germain goleia Milizac e está nos 16 avos de final da Taça de França",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/paris-saint-germain-goleia-milizac-e-esta-nos-16-avos-de-final-da-taca-de-franca_d1786831",
+  "source": "RTP Desporto",
+  "published": "2026-12-19T22:35:11+00:00",
+  "summary": "  \n      O Paris Saint-Germain, recordista de conquistas, qualificou-se hoje para os 16 avos de final da Taça de França de futebol, ao golear fora o Saint-Pierre Milizac (6-0), do quinto escalão, num jogo disputado em Brest. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "a62a0d03194fb2e41d2a",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-20T01:08:56+00:00"
  }
 ]
