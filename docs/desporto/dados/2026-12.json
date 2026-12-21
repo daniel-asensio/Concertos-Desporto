@@ -17404,7 +17404,7 @@
  },
  {
   "title": "Marco Silva assegura \"zero pensamento\" no dérbi antes do Rio Ave",
-  "url": "https://www.rtp.pt/noticias/1a-liga/marco-silva-assegura-zero-pensamento-no-derbi-antes-do-rio-ave_d1786920",
+  "url": "https://www.rtp.pt/noticias/benfica/marco-silva-assegura-zero-pensamento-no-derbi-antes-do-rio-ave_d1786920",
   "source": "RTP Desporto",
   "published": "2026-12-20T15:04:56+00:00",
   "summary": "  \n        ",
@@ -17428,7 +17428,7 @@
  },
  {
   "title": "Farioli quer manter maioria do plantel do FC Porto no mercado de janeiro",
-  "url": "https://www.rtp.pt/noticias/futebol-nacional/farioli-quer-manter-maioria-do-plantel-do-fc-porto-no-mercado-de-janeiro_d1786921",
+  "url": "https://www.rtp.pt/noticias/fc-porto/farioli-quer-manter-maioria-do-plantel-do-fc-porto-no-mercado-de-janeiro_d1786921",
   "source": "RTP Desporto",
   "published": "2026-12-20T15:07:48+00:00",
   "summary": "  \n      Vila Nova de Gaia, Porto, 20 dez 2026 (Lusa) -- O treinador do FC Porto, Francesco Farioli, manifestou hoje o desejo de manter a maioria do plantel no mercado de transferências de janeiro, admitindo a possível saída de futebolistas menos utilizados. ",
@@ -17476,7 +17476,7 @@
  },
  {
   "title": "Ricardo Silva quer Famalicão fiel às suas ideias frente ao líder FC Porto",
-  "url": "https://www.rtp.pt/noticias/1a-liga/ricardo-silva-quer-famalicao-fiel-as-suas-ideias-frente-ao-lider-fc-porto_d1786925",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/ricardo-silva-quer-famalicao-fiel-as-suas-ideias-frente-ao-lider-fc-porto_d1786925",
   "source": "RTP Desporto",
   "published": "2026-12-20T15:18:17+00:00",
   "summary": "  \n      O treinador do Famalicão, Ricardo Silva, afirmou hoje que a formação minhota irá ser fiel às suas ideias para procurar impor a primeira derrota ao FC Porto na I Liga portuguesa de futebol, na 15.ª jornada. ",
@@ -18146,7 +18146,7 @@
  },
  {
   "title": "Benfica faz 'dobradinha' nos nacionais de piscina curta",
-  "url": "https://www.rtp.pt/noticias/natacao/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991",
+  "url": "https://www.rtp.pt/noticias/benfica/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991",
   "source": "RTP Desporto",
   "published": "2026-12-20T22:14:20+00:00",
   "summary": "  \n      O Benfica sagrou-se hoje campeão português de piscina curta, tanto em masculinos como em femininos, repetindo em Albufeira, o êxito que havia alcançado na época passada e em 2024. ",
@@ -18155,10 +18155,9 @@
   "start": null,
   "end": null,
   "location": "",
-  "score": 10,
+  "score": 8,
   "reasons": [
-   "Portugal: campeão português",
-   "Modalidade olímpica: natação"
+   "Portugal: campeão português"
   ],
   "where_to_watch": [],
   "id": "19356cb6b4430ce179c2",
@@ -18194,5 +18193,29 @@
   "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-12-21T02:19:56+00:00"
+ },
+ {
+  "title": "New Zealand pull off last-gasp win over Australia",
+  "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-21T09:18:37+00:00",
+  "summary": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "881f8f2fbd5bfae4116a",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-21T19:13:00+00:00"
  }
 ]
