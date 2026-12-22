@@ -12141,30 +12141,6 @@
   "arquivado_em": "2026-12-16T06:38:50+00:00"
  },
  {
-  "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Sport",
-  "published": "2026-12-15T14:48:37+00:00",
-  "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
-  "sport": "geral",
-  "kind": "news",
-  "start": null,
-  "end": null,
-  "location": "",
-  "score": 7,
-  "reasons": [
-   "Grandes eventos: final"
-  ],
-  "where_to_watch": [],
-  "id": "bc4941009a705527cdc6",
-  "atletas": [],
-  "clubes": [],
-  "competicoes": [],
-  "modalidade": "geral",
-  "local": "",
-  "arquivado_em": "2026-12-16T06:38:50+00:00"
- },
- {
   "title": "Quinn Simmons left out of Lidl-Trek’s cobbled Classics plans as Tour of Flanders leadership request is denied",
   "url": "https://www.cyclingnews.com/pro-cycling/training-camps/quinn-simmons-left-out-of-lidl-treks-cobbled-classics-plans-as-tour-of-flanders-leadership-request-is-denied/",
   "source": "Cyclingnews",
@@ -18642,7 +18618,7 @@
   "url": "https://www.rtp.pt/noticias/futebol-internacional/neymar-prolonga-contrato-com-santos-ate-ao-fim-de-2027_d1787196",
   "source": "RTP Desporto",
   "published": "2026-12-22T07:48:16+00:00",
-  "summary": "  \n       ",
+  "summary": "  \n      O avançado internacional brasileiro Neymar, de 34 anos, prolongou o seu contrato com o Santos até ao fim de 2027, anunciou hoje o clube paulista, que vai regressar à Taça Libertadores de futebol.\n ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -18657,13 +18633,13 @@
   "atletas": [],
   "clubes": [],
   "competicoes": [],
-  "modalidade": "geral",
+  "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-12-22T09:09:54+00:00"
  },
  {
   "title": "Sporting recebe lanterna-vermelha Estoril Praia antes de visitar rival",
-  "url": "https://www.rtp.pt/noticias/1a-liga/sporting-recebe-lanterna-vermelha-estoril-praia-antes-de-visitar-rival_d1787215",
+  "url": "https://www.rtp.pt/noticias/sporting/sporting-recebe-lanterna-vermelha-estoril-praia-antes-de-visitar-rival_d1787215",
   "source": "RTP Desporto",
   "published": "2026-12-22T08:05:58+00:00",
   "summary": "  \n      O Sporting recebe esta terça-feira o Estoril Praia, 18.º e último classificado da I Liga portuguesa de futebol, no encerramento da 15.ª jornada, antes de visitar o rival Benfica, na próxima ronda.\n ",
@@ -18689,5 +18665,198 @@
   "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-12-22T09:09:54+00:00"
+ },
+ {
+  "title": "Man City appeal hearing concludes - this is what happens now",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-22T10:39:11+00:00",
+  "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "f9e4e19f1c382a9393d8",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-16T06:38:50+00:00"
+ },
+ {
+  "title": "Leaked police report sheds light on Tadej Pogačar's transgressions while setting Coll de Rates climbing record",
+  "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/leaked-police-report-sheds-light-on-tadej-pogacars-transgressions-while-setting-coll-de-rates-climbing-record/",
+  "source": "Cyclingnews",
+  "published": "2026-12-22T11:27:42+00:00",
+  "summary": "\n                             Slovenian rode in the wrong lane and ignored instructions from police officers \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Tadej Pogačar, Pogacar"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "a0bfa82da8a94240352e",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-22T16:57:43+00:00"
+ },
+ {
+  "title": "Jonas Vingegaard perde um dos seus principais gregários no Tour de France \"toda oportunidade vem com um sacrifício\", assista o vídeo - Giro do ciclismo",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSkNzNXhLMUVDdHY2V2cyYmN3RGNsOW1wb2dpOFJRVV9aQ3RxcjE2dVFJSGFBam1Bcnh4dVdMZ3lQYTE1UXh5Sjh6QTN4UVFLZXdyNFlFOGNrTkVmczRxU1M2YkVEODY5Z21BMHVma1R5aC16aUZfQUZ0M2xlUFo0RkloTm1FcXJmY0Q2VDM1SzdvTERHWFVzSUhYODZIVnltVUNNWnc5T0VXVk15dDBObzQ4X3A3YXNwNVZmLWplbXNQVnlYbHp6cGc2MGYtS3Z3NXBLR0UyZHFzRENJajF3ZFlYRUNyb0VmMnVGelVHR0ZqQQ?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-22T12:29:53+00:00",
+  "summary": " Jonas Vingegaard perde um dos seus principais gregários no Tour de France \"toda oportunidade vem com um sacrifício\", assista o vídeo    Giro do ciclismo ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 15,
+  "reasons": [
+   "Ciclismo — referências: Jonas Vingegaard",
+   "Ciclismo — grandes provas: Tour de France",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "8fc40de656a4441b71ea",
+  "atletas": [
+   "Jonas Vingegaard"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Tour de France"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-22T16:57:43+00:00"
+ },
+ {
+  "title": "X2O Trofee Hofstade: Lucinda Brand grabs first win in over a month after tight battle in the sand with Alvarado and Bakker",
+  "url": "https://www.cyclingnews.com/races/x2o-trofee-hofstade-plage-cross-2026/elite-women/results/",
+  "source": "Cyclingnews",
+  "published": "2026-12-22T13:40:05+00:00",
+  "summary": "\n                             World champion pushed on on final lap to distance her rivals \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "4749ee5bb8aba8c8c0d4",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-22T16:57:43+00:00"
+ },
+ {
+  "title": "Supremo espanhol confirma condenação de Rubiales",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/supremo-espanhol-confirma-condenacao-de-rubiales_d1787287",
+  "source": "RTP Desporto",
+  "published": "2026-12-22T13:58:40+00:00",
+  "summary": "  \n      O Tribunal Supremo de Espanha confirmou a condenação do antigo presidente da federação espanhola de futebol Luis Rubiales por agressão sexual por causa do beijo não consentido à jogadora Jennifer Hermoso.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: remo, futebol"
+  ],
+  "where_to_watch": [],
+  "id": "bdb5883c38f2da7f9a19",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-22T16:57:43+00:00"
+ },
+ {
+  "title": "Magicshine Monteer 8000S Galaxy V2.0 review: Fantastic winter trail illumination",
+  "url": "https://www.cyclingnews.com/cycling-kit-accessories/magicshine-monteer-8000s-galaxy-v2-review/",
+  "source": "Cyclingnews",
+  "published": "2026-12-22T14:04:23+00:00",
+  "summary": "\n                             8,000 lumens might sound excessive to some, but trust me, it's an absolute blast in the woods! The only let down is the remote, which could be much better \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: remo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "07d2cef5a340f115caa2",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-22T16:57:43+00:00"
+ },
+ {
+  "title": "Edo Bosch deixa o Sporting",
+  "url": "https://www.rtp.pt/noticias/hoquei/edo-bosch-deixa-o-sporting_d1787304",
+  "source": "RTP Desporto",
+  "published": "2026-12-22T14:56:53+00:00",
+  "summary": "  \n      O espanhol Edo Bosch deixou o comando técnico da equipa de hóquei em patins do Sporting, anunciou hoje o atual sexto classificado do campeonato nacional.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: hóquei"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "c1e05eec308172cfee29",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "hóquei",
+  "local": "",
+  "arquivado_em": "2026-12-22T16:57:43+00:00"
  }
 ]
