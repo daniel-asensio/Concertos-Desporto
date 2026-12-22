@@ -18005,7 +18005,7 @@
   "url": "https://www.rtp.pt/noticias/futebol-internacional/lider-arsenal-vence-e-deixa-manchester-united-no-ultimo-lugar-da-liga-inglesa_d1786961",
   "source": "RTP Desporto",
   "published": "2026-12-20T20:03:30+00:00",
-  "summary": "  \n      O campeão Arsenal manteve hoje distâncias na liderança isolada da Liga inglesa de futebol, ao vencer na receção ao Manchester United (3-2), no clássico da 16.ª jornada, confirmando a queda do rival Manchester United para o último lugar. ",
+  "summary": "  \n      O campeão Arsenal manteve distâncias na liderança isolada da Liga inglesa de futebol, ao vencer na receção ao Manchester United (3-2), no clássico da 16.ª jornada, confirmando a queda do rival Manchester United para o último lugar. ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -18077,7 +18077,7 @@
   "url": "https://www.rtp.pt/noticias/atletismo/rui-pinto-e-mariana-machado-reforcam-dominio-na-sao-silvestre-do-porto_d1786980",
   "source": "RTP Desporto",
   "published": "2026-12-20T21:05:22+00:00",
-  "summary": "  \n      Rui Pinto e Mariana Machado venceram hoje, pela terceira e quarta vezes consecutivas, respetivamente, a São Silvestre do Porto, cuja 32.ª edição registou 18 mil inscrições entre a corrida e a caminhada. ",
+  "summary": "  \n      Rui Pinto e Mariana Machado venceram pela terceira e quarta vezes consecutivas, respetivamente, a São Silvestre do Porto, cuja 32.ª edição registou 18 mil inscrições entre a corrida e a caminhada. ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -18145,6 +18145,33 @@
   "arquivado_em": "2026-12-21T02:19:56+00:00"
  },
  {
+  "title": "Benfica faz \"dobradinha\" nos nacionais de piscina curta",
+  "url": "https://www.rtp.pt/noticias/natacao/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991",
+  "source": "RTP Desporto",
+  "published": "2026-12-20T22:14:20+00:00",
+  "summary": "  \n      O Benfica sagrou-se campeão português de piscina curta, tanto em masculinos como em femininos, repetindo em Albufeira, o êxito que havia alcançado na época passada e em 2024. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Portugal: campeão português",
+   "Modalidade olímpica: natação"
+  ],
+  "where_to_watch": [],
+  "id": "049f78654ad258e73a28",
+  "atletas": [],
+  "clubes": [
+   "Portugal (selecções)"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
   "title": "Benfica faz 'dobradinha' nos nacionais de piscina curta",
   "url": "https://www.rtp.pt/noticias/benfica/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991",
   "source": "RTP Desporto",
@@ -18198,7 +18225,7 @@
   "title": "New Zealand pull off last-gasp win over Australia",
   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss",
   "source": "BBC Sport",
-  "published": "2026-12-21T09:18:37+00:00",
+  "published": "2026-12-21T09:41:04+00:00",
   "summary": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
   "sport": "geral",
   "kind": "news",
@@ -18217,5 +18244,248 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-21T19:13:00+00:00"
+ },
+ {
+  "title": "De volta à academia após quase oito anos: Vingegaard muda seu método de treinamento para vencer Pogačar - brujulabike.com",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVZscndrRmFOb1JCSEVIV3IyV3J5MTVSVUtwTm1memI0OEdsUGV0aEVWVF9OdkZNN0ZhNzEzM3BVbWxVb203T2pydlRjb19wWHB3QmRNRndBSTZ4MU8wNG42Y1Q5ajRNQU5zbG5DY1ZldGxSaGxVNW9CNmlhYXM3cFAweEhhbHBWeWVXek1aTVZTLXh3aFFNSXRVUUJLT1d2dUkwajc0WS1Xd2NjMGVia1I3dklTbjc2dXRn?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-21T10:00:00+00:00",
+  "summary": " De volta à academia após quase oito anos: Vingegaard muda seu método de treinamento para vencer Pogačar    brujulabike.com ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Pogacar"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "e6dc83801841ebffc9c9",
+  "atletas": [
+   "Tadej Pogačar",
+   "Jonas Vingegaard"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
+  "title": "Cacace could be Ireland's greatest - Frampton",
+  "url": "https://www.bbc.co.uk/sport/boxing/articles/cqn77lrm0evno?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-21T10:21:54+00:00",
+  "summary": "Former two-weight world champion Carl Frampton believes Anthony Cacace is one win away from being known as Ireland's greatest ever men's boxer. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: boxe"
+  ],
+  "where_to_watch": [],
+  "id": "6c645baacae1a2e1e423",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
+  "title": "Wout van Aert adds an extra Cyclo-cross World Cup to his calendar – and it's one that Mathieu van der Poel isn't racing",
+  "url": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-adds-an-extra-cyclo-cross-world-cup-to-his-calendar-and-its-one-that-mathieu-van-der-poel-isnt-racing/",
+  "source": "Cyclingnews",
+  "published": "2026-12-21T13:22:07+00:00",
+  "summary": "\n                             Belgian will race in Namur on December 27, in a potential bid to grab a win in a Van der Poel-free race \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 6,
+  "reasons": [
+   "Ciclismo — referências: Mathieu van der Poel, Wout van Aert"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "9f1195754fd7f29d6554",
+  "atletas": [
+   "Mathieu van der Poel",
+   "Wout van Aert"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Taça do Mundo"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
+  "title": "Nuno Santos termina carreira de forma inesperada aos 31 anos",
+  "url": "https://www.rtp.pt/noticias/sporting/nuno-santos-termina-carreira-de-forma-inesperada-aos-31-anos_d1787091",
+  "source": "RTP Desporto",
+  "published": "2026-12-21T14:02:53+00:00",
+  "summary": "  \n      O futebolista Nuno Santos terminou a carreira com apenas 31 anos depois de ter vivido vários problemas físicos nas últimas temporadas, anunciou o seu clube, o Sporting, com um vídeo publicado nas redes sociais. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "3daf180943a61580b809",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
+  "title": "Sporting recebe Estoril. Maxi Araújo de fora devido a castigo",
+  "url": "https://www.rtp.pt/noticias/1a-liga/sporting-recebe-estoril-maxi-araujo-de-fora-devido-a-castigo_v1787107",
+  "source": "RTP Desporto",
+  "published": "2026-12-21T14:06:48+00:00",
+  "summary": "  \n      O Sporting recebe terça-feira o Estoril e Maxi Araújo está de baixa forçada. O defesa uruguaio vai cumprir um jogo de suspensão. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "3d94339bce463f39dc94",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
+  "title": "Nuno Santos anuncia final de carreira aos 31 anos",
+  "url": "https://www.rtp.pt/noticias/desporto/nuno-santos-anuncia-final-de-carreira-aos-31-anos_v1787109",
+  "source": "RTP Desporto",
+  "published": "2026-12-21T14:09:47+00:00",
+  "summary": "  \n      Nuno Santos anunciou hoje e de forma surpreendente o final da carreira. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "132a4b70bf7423885272",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
+  "title": "Parcours Strade GT wheelset review: Testing the brand's VibraCORE anti vibration technology",
+  "url": "https://www.cyclingnews.com/cycling-tech-components/wheels-tyres/parcours-strade-gt-wheelset-review/",
+  "source": "Cyclingnews",
+  "published": "2026-12-21T15:52:14+00:00",
+  "summary": "\n                             Parcours aims to cut out a layer of vibration at source \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: arco"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "fd45d1489f90e0ae716c",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
+  "title": "Grandes atuam em casa nos quartos da Taça de Portugal",
+  "url": "https://www.rtp.pt/noticias/taca-de-portugal/grandes-atuam-em-casa-nos-quartos-da-taca-de-portugal_d1787126",
+  "source": "RTP Desporto",
+  "published": "2026-12-21T16:35:48+00:00",
+  "summary": "  \n      Os três `grandes` vão atuar na condição de visitados nos quartos de final da Taça de Portugal em futebol, ditou hoje o sorteio realizado na Cidade do Futebol. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: final",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "2ca13be56ed7f1d6bdaf",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Taça de Portugal"
+  ],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
+ },
+ {
+  "title": "Roberto Martínez é o novo selecionador dos Estados Unidos",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/roberto-martinez-e-o-novo-selecionador-dos-estados-unidos_d1787131",
+  "source": "RTP Desporto",
+  "published": "2026-12-21T16:39:58+00:00",
+  "summary": "  \n      O espanhol Roberto Martínez, antigo selecionador de Portugal, vai comandar os Estados Unidos, tendo assinado contrato até julho de 2030, anunciou hoje a federação norte-americana de futebol (US Soccer), em comunicado. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "a569d24726aa46aef03f",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-22T01:36:59+00:00"
  }
 ]
