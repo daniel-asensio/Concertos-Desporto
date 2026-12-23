@@ -18913,6 +18913,35 @@
   "arquivado_em": "2026-12-22T22:09:58+00:00"
  },
  {
+  "title": "Sporting vence Estoril com reviravolta",
+  "url": "https://www.rtp.pt/noticias/desporto/sporting-vence-estoril-com-reviravolta_e1787333",
+  "source": "RTP Desporto",
+  "published": "2026-12-22T18:46:07+00:00",
+  "summary": "  \n      O Sporting venceu o Estoril no Estádio de Alvalade, por 3-1, depois de ter estado a perder ao intervalo, em jogo de encerramento da jornada 15 da I Liga portuguesa de futebol.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "7886ac6d8909b2aad4e2",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-23T02:35:34+00:00"
+ },
+ {
   "title": "Nuno Santos homenageado em Alvalade antes do Sporting-Estoril Praia",
   "url": "https://www.rtp.pt/noticias/futebol-nacional/nuno-santos-homenageado-em-alvalade-antes-do-sporting-estoril-praia_d1787361",
   "source": "RTP Desporto",
@@ -18966,5 +18995,59 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-22T22:09:58+00:00"
+ },
+ {
+  "title": "Lazio reconquista Supertaça de Itália sete anos depois ao vencer Inter Milão",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/lazio-reconquista-supertaca-de-italia-sete-anos-depois-ao-vencer-inter-milao_d1787371",
+  "source": "RTP Desporto",
+  "published": "2026-12-22T22:32:48+00:00",
+  "summary": "  \n      A Lazio, líder isolada do escalão principal, reconquistou hoje a Supertaça italiana de futebol sete anos depois, ao vencer o Inter Milão (2-1), campeão e detentor da Taça, na 39.ª edição, com dois golos do dinamarquês Gustav Isaksen.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "40c0d378b13017abf0eb",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-23T02:35:34+00:00"
+ },
+ {
+  "title": "Giro do Ciclismo: surpresa no barro belga, polêmica com Pogacar na Espanha e o recesso no Brasil - GF Esporte",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORGlTOVlzNlJyeFNlX3BHNHg4YjVuMnJzenVGbTFKbmFuVmxST1BFcGxOQ0RRaVRMZDB3X0lDSnlnZnBEYWtOM3pNQkEydXp6d3BEWHg4Wkhzc0tSNmpuVjRBRFJVRmxLOFhfVHJYM0F6cl9sMWEwV1AzNkpsVFo0VG15clhCNFhYWFc2MVQ5ZzhYVjVsamlZckNVclhJc2JnRnJfY3BTQmo2MkM2SDlmYlRTR0xLejIxNDBXQ25yYjhBLWZTaWpmZE9GYUpnX01SYkdQaWxBdFRab3dLMDA3ZTVfZw?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-23T00:29:21+00:00",
+  "summary": " Giro do Ciclismo: surpresa no barro belga, polêmica com Pogacar na Espanha e o recesso no Brasil    GF Esporte ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Pogacar",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "953adee474cff2a6c1ae",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-23T02:35:34+00:00"
  }
 ]
