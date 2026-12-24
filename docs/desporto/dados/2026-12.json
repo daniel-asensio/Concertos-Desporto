@@ -19690,6 +19690,57 @@
   "arquivado_em": "2026-12-24T18:56:42+00:00"
  },
  {
+  "title": "“O escalador puro está desaparecendo do ciclismo”: Adam Yates reflete sobre as vítimas de um esporte cada vez mais veloz - brujulabike.com",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYkZDemIyR0FRN3FUaEdja2pEWm5XbkstZ3VmdHd4Nk40Y2xnQmNxVFlDRGNOUjJ6aTVkbFc2SDBaSEU3UDVLRTNPRk9ZLVcydjlGTmZ5TVZ1a1czYW01cUtSc0l6ZEJpaDZOODNTdF85RWtyQlZRVzFlaWVxVTZ0NmhUbTdVVktnMWhxMDAxTnlkcDRrMEVnTDdLSGd2Uk9jVGdNQ3NQQTRrdlJ4c0M1UU12NUk5TmdOeEtCTE9JU1J3U2JO?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-24T14:29:00+00:00",
+  "summary": " “O escalador puro está desaparecendo do ciclismo”: Adam Yates reflete sobre as vítimas de um esporte cada vez mais veloz    brujulabike.com ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "a5c7b91bba9032f934d9",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-24T23:36:01+00:00"
+ },
+ {
+  "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-24T15:38:55+00:00",
+  "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: final"
+  ],
+  "where_to_watch": [],
+  "id": "e008ed8fa19cd723e177",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-24T23:36:01+00:00"
+ },
+ {
   "title": "Tottenham anuncia saída de Richarlison para o Trabzonspor",
   "url": "https://www.rtp.pt/noticias/futebol-internacional/tottenham-anuncia-saida-de-richarlison-para-o-trabzonspor_d1787647",
   "source": "RTP Desporto",
@@ -19715,7 +19766,7 @@
  },
  {
   "title": "Neemias Queta brilha com duplo-duplo na vitória dos Celtics",
-  "url": "https://www.rtp.pt/noticias/basquetebol/neemias-queta-brilha-com-duplo-duplo-na-vitoria-dos-celtics_d1787650",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/neemias-queta-brilha-com-duplo-duplo-na-vitoria-dos-celtics_d1787650",
   "source": "RTP Desporto",
   "published": "2026-12-24T16:22:19+00:00",
   "summary": "  \n      Depois de falhar o último compromisso por problemas físicos, Neemias Queta voltou ao cinco inicial dos Boston Celtics com um duplo-duplo de 17 pontos e 16 ressaltos, ajudando a equipa a bater os Portland Trail Blazers por 107-104, após prolongamento. ",
@@ -19724,10 +19775,9 @@
   "start": null,
   "end": null,
   "location": "",
-  "score": 7,
+  "score": 5,
   "reasons": [
-   "Basquetebol — referências: Neemias Queta",
-   "Modalidade olímpica: basquetebol"
+   "Basquetebol — referências: Neemias Queta"
   ],
   "where_to_watch": [],
   "id": "5dd5ec72c0cbbf471d6a",
@@ -19739,5 +19789,29 @@
   "modalidade": "basquetebol",
   "local": "",
   "arquivado_em": "2026-12-24T18:56:42+00:00"
+ },
+ {
+  "title": "Tiago Luís Pereira, bronze no triplo nos Mundiais indoor, reforça FC Barcelona",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
+  "source": "RTP Desporto",
+  "published": "2026-12-24T18:37:38+00:00",
+  "summary": "  \n      Tiago Luís Pereira, medalha de bronze no triplo salto nos Mundiais em pista curta de 2024, foi hoje anunciado como reforço da equipa de atletismo do FC Barcelona. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: atletismo"
+  ],
+  "where_to_watch": [],
+  "id": "949042a27b8c91a6d11b",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "atletismo",
+  "local": "",
+  "arquivado_em": "2026-12-24T23:36:01+00:00"
  }
 ]
