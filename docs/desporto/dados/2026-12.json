@@ -19766,7 +19766,7 @@
  },
  {
   "title": "Neemias Queta brilha com duplo-duplo na vitória dos Celtics",
-  "url": "https://www.rtp.pt/noticias/basquetebol/neemias-queta-brilha-com-duplo-duplo-na-vitoria-dos-celtics_d1787650",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/neemias-queta-brilha-com-duplo-duplo-na-vitoria-dos-celtics_d1787650",
   "source": "RTP Desporto",
   "published": "2026-12-24T16:22:19+00:00",
   "summary": "  \n      Depois de falhar o último compromisso por problemas físicos, Neemias Queta voltou ao cinco inicial dos Boston Celtics com um duplo-duplo de 17 pontos e 16 ressaltos, ajudando a equipa a bater os Portland Trail Blazers por 107-104, após prolongamento. ",
@@ -19775,10 +19775,9 @@
   "start": null,
   "end": null,
   "location": "",
-  "score": 7,
+  "score": 5,
   "reasons": [
-   "Basquetebol — referências: Neemias Queta",
-   "Modalidade olímpica: basquetebol"
+   "Basquetebol — referências: Neemias Queta"
   ],
   "where_to_watch": [],
   "id": "5dd5ec72c0cbbf471d6a",
@@ -19793,7 +19792,7 @@
  },
  {
   "title": "Tiago Luís Pereira, bronze no triplo nos Mundiais indoor, reforça FC Barcelona",
-  "url": "https://www.rtp.pt/noticias/atletismo/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
+  "url": "https://www.rtp.pt/noticias/outras-modalidades/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
   "source": "RTP Desporto",
   "published": "2026-12-24T18:37:38+00:00",
   "summary": "  \n      Tiago Luís Pereira, medalha de bronze no triplo salto nos Mundiais em pista curta de 2024, foi hoje anunciado como reforço da equipa de atletismo do FC Barcelona. ",
@@ -19842,5 +19841,61 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-25T06:27:20+00:00"
+ },
+ {
+  "title": "Os calendários evidenciam um dos grandes problemas do ciclismo: quando os melhores ciclistas do mundo vão se enfrentar em 2027? - brujulabike.com",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU2dtRklCblhnN3FTY0JwWkRRX0hYeHNlcEQ2cW5hMS1NUFE3aU5pSGZ3cHJ6ZGRJS3JZa2dlNmxfR2ROSTM0TjQzZ0tDMG1FclZEUjFwb1FkeXdNSGN5VF9kbEpjejZOa2hHbWZtRzRLdzdxektkaS1tNHk0OHBhT1Rub2ZxLTR1RThMZzFKYVBSdnpDQXA3RVotRlNNQUlKZjBmX282eDR1Q0xjZUFIU3ZRRkw2bTZETWJua0NIQWFrdEh0QUFTM3FCZmJVeF9abTdscEtjWF9FLWV4YWhURkxfQQ?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-25T07:13:00+00:00",
+  "summary": " Os calendários evidenciam um dos grandes problemas do ciclismo: quando os melhores ciclistas do mundo vão se enfrentar em 2027?    brujulabike.com ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "963080efb60ddb16a844",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-25T14:53:47+00:00"
+ },
+ {
+  "title": "The best photos of 2026 – The Cyclingnews team select the images that defined this season",
+  "url": "https://www.cyclingnews.com/pro-cycling/the-best-photos-of-2026-the-cyclingnews-team-select-the-images-that-defined-this-season/",
+  "source": "Cyclingnews",
+  "published": "2026-12-25T08:00:00+00:00",
+  "summary": "\n                             From the emotions of Paris-Roubaix to the barren moonscape of Mont Ventoux, here are some of our favourite photos of 2026 \n                                                                                                            ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Ciclismo — grandes provas: Paris-Roubaix"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "2896414994041aad1b1d",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Paris-Roubaix"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-25T14:53:47+00:00"
  }
 ]
