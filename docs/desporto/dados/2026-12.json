@@ -19766,7 +19766,7 @@
  },
  {
   "title": "Neemias Queta brilha com duplo-duplo na vitória dos Celtics",
-  "url": "https://www.rtp.pt/noticias/outras-modalidades/neemias-queta-brilha-com-duplo-duplo-na-vitoria-dos-celtics_d1787650",
+  "url": "https://www.rtp.pt/noticias/basquetebol/neemias-queta-brilha-com-duplo-duplo-na-vitoria-dos-celtics_d1787650",
   "source": "RTP Desporto",
   "published": "2026-12-24T16:22:19+00:00",
   "summary": "  \n      Depois de falhar o último compromisso por problemas físicos, Neemias Queta voltou ao cinco inicial dos Boston Celtics com um duplo-duplo de 17 pontos e 16 ressaltos, ajudando a equipa a bater os Portland Trail Blazers por 107-104, após prolongamento. ",
@@ -19775,9 +19775,10 @@
   "start": null,
   "end": null,
   "location": "",
-  "score": 5,
+  "score": 7,
   "reasons": [
-   "Basquetebol — referências: Neemias Queta"
+   "Basquetebol — referências: Neemias Queta",
+   "Modalidade olímpica: basquetebol"
   ],
   "where_to_watch": [],
   "id": "5dd5ec72c0cbbf471d6a",
@@ -19792,7 +19793,7 @@
  },
  {
   "title": "Tiago Luís Pereira, bronze no triplo nos Mundiais indoor, reforça FC Barcelona",
-  "url": "https://www.rtp.pt/noticias/outras-modalidades/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
+  "url": "https://www.rtp.pt/noticias/atletismo/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
   "source": "RTP Desporto",
   "published": "2026-12-24T18:37:38+00:00",
   "summary": "  \n      Tiago Luís Pereira, medalha de bronze no triplo salto nos Mundiais em pista curta de 2024, foi hoje anunciado como reforço da equipa de atletismo do FC Barcelona. ",
@@ -19813,5 +19814,33 @@
   "modalidade": "atletismo",
   "local": "",
   "arquivado_em": "2026-12-24T23:36:01+00:00"
+ },
+ {
+  "title": "Porto, Benfica e Sporting deixam mensagens de boas festas",
+  "url": "https://www.rtp.pt/noticias/desporto/porto-benfica-e-sporting-deixam-mensagens-de-boas-festas_v1787677",
+  "source": "RTP Desporto",
+  "published": "2026-12-24T21:46:49+00:00",
+  "summary": "  \n      Porto, Benfica e Sporting utilizaram as redes sociais para desejar boas festas aos sócios e adeptos. Uma época em que os clubes aproveitam também para fazer ações solidárias.  ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "b8e1e727bdbf6c2b23bc",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-25T06:27:20+00:00"
  }
 ]
