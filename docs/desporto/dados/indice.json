@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-26T14:58:29+00:00",
- "total": 3826,
+ "actualizado": "2026-12-26T19:28:42+00:00",
+ "total": 3828,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 752
+  "2026-12": 754
  },
  "atletas": {
-  "Tadej Pogačar": 336,
-  "Iúri Leitão": 127,
+  "Tadej Pogačar": 337,
+  "Iúri Leitão": 128,
   "João Almeida": 69,
   "Remco Evenepoel": 56,
   "Jonas Vingegaard": 52,
@@ -72,7 +72,7 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1258,
+  "ciclismo": 1260,
   "futebol": 989,
   "geral": 961,
   "automobilismo": 91,
@@ -111,7 +111,7 @@
   "RTP Desporto": 1918,
   "Cyclingnews": 736,
   "BBC Sport": 626,
-  "Ciclismo watchlist": 448,
+  "Ciclismo watchlist": 450,
   "Portugal olímpico": 48,
   "Sporting — todas as modalidades": 30,
   "Atletismo watchlist": 20
