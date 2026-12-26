@@ -281,7 +281,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2026/02/Primeira-infancia-ARTISTA-PLASTICO-POR-UM-DIA-MACcreditoJafuno.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -809,7 +809,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-13",
     "tentativas_enriquecimento": 1
@@ -963,7 +963,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ney-matogrosso-porto-18144",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -985,7 +985,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-11",
     "tentativas_enriquecimento": 1
@@ -1051,7 +1051,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 1
@@ -1139,7 +1139,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/os-quatro-e-meia-porto-17715",
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -1161,7 +1161,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-18",
     "tentativas_enriquecimento": 3
@@ -1227,7 +1227,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -1844,7 +1844,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -2262,7 +2262,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/acid-mothers-temple-porto-17816",
     "imagem": null,
     "primeira_vez": "2026-12-08",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-08",
     "tentativas_enriquecimento": 1
@@ -2438,7 +2438,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ricardo-ribeiro-porto-12191",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -2570,7 +2570,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -2680,7 +2680,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-03",
     "tentativas_enriquecimento": 3
@@ -2790,7 +2790,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-30",
     "tentativas_enriquecimento": 1
@@ -2900,7 +2900,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/capitao-fausto-porto-17106",
     "imagem": null,
     "primeira_vez": "2026-10-27",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-27",
     "tentativas_enriquecimento": 1
@@ -2967,7 +2967,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -2989,7 +2989,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/toy-porto-13880",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -3033,7 +3033,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-26",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-26",
     "tentativas_enriquecimento": 1
@@ -3099,7 +3099,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-06",
     "tentativas_enriquecimento": 3
@@ -3187,7 +3187,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/kadebostany-porto-15685",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -3297,7 +3297,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -3495,7 +3495,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/editors-30-anos-da-compact-records-povoa-de-varzim-18201",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -3605,7 +3605,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0
@@ -3803,7 +3803,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -4003,7 +4003,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-13",
     "tentativas_enriquecimento": 1
@@ -4575,7 +4575,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -4663,7 +4663,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -4751,7 +4751,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-03",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-18",
     "tentativas_enriquecimento": 3
@@ -5280,7 +5280,7 @@
     "imagem": null,
     "primeira_vez": "2026-10-26",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
     "titulo_original": "Ensaio Geral Solidário 10 Dez 2026 20:00 A Bela Adormecida"
@@ -5390,7 +5390,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ana-carla-maza-porto-18150",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -5478,7 +5478,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/girls-96-porto-17767",
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-05",
     "tentativas_enriquecimento": 1
@@ -5544,7 +5544,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-10",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-10",
     "tentativas_enriquecimento": 1
@@ -5632,7 +5632,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -5676,7 +5676,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/yuri-da-cunha-porto-17977",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -5698,7 +5698,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -5764,7 +5764,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-03",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-05",
     "tentativas_enriquecimento": 3
@@ -5808,7 +5808,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -5852,7 +5852,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -5941,7 +5941,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-28",
     "tentativas_enriquecimento": 1
@@ -6095,7 +6095,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/milhanas-porto-17164",
     "imagem": null,
     "primeira_vez": "2026-10-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-31",
     "tentativas_enriquecimento": 1
@@ -6206,7 +6206,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-15",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-15",
     "tentativas_enriquecimento": 1
@@ -6382,7 +6382,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/alcest-porto-16313",
     "imagem": null,
     "primeira_vez": "2026-09-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-13",
     "tentativas_enriquecimento": 1
@@ -6492,7 +6492,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -6712,7 +6712,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/pikika-porto-17992",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -6734,7 +6734,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 3
@@ -6954,7 +6954,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/great-straits-porto-14757",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -7020,7 +7020,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-05",
     "tentativas_enriquecimento": 1
@@ -7218,7 +7218,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -7240,7 +7240,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -7306,7 +7306,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/tiago-bettencourt-toranja-porto-14969",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -7570,7 +7570,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-23",
     "tentativas_enriquecimento": 1
@@ -7636,7 +7636,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -7659,7 +7659,7 @@
     "imagem": null,
     "primeira_vez": "2026-09-09",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-09-18",
     "tentativas_enriquecimento": 3
   },
@@ -7922,7 +7922,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-22",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -8077,7 +8077,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-23",
     "tentativas_enriquecimento": 3
@@ -8099,7 +8099,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/grupo-compay-segundo-porto-17082",
     "imagem": null,
     "primeira_vez": "2026-10-24",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-24",
     "tentativas_enriquecimento": 1
@@ -8429,7 +8429,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/j-mystery-porto-18118",
     "imagem": null,
     "primeira_vez": "2026-12-20",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-20",
     "tentativas_enriquecimento": 1
@@ -8473,7 +8473,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -8539,7 +8539,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/traitrs-porto-17290",
     "imagem": null,
     "primeira_vez": "2026-11-08",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-08",
     "tentativas_enriquecimento": 1
@@ -8584,7 +8584,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2025/11/Neil-Beloufa.-Algospeak1_MACCCB2026creditoTiago-Casanova.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -8737,7 +8737,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -8759,7 +8759,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -8781,7 +8781,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-03",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-03",
     "tentativas_enriquecimento": 1
@@ -8825,7 +8825,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/royal-film-concert-orchestra-porto-16241",
     "imagem": null,
     "primeira_vez": "2026-09-09",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-09",
     "tentativas_enriquecimento": 1
@@ -8869,7 +8869,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -8957,7 +8957,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/pedro-abrunhosa-porto-18073",
     "imagem": null,
     "primeira_vez": "2026-12-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-19",
     "tentativas_enriquecimento": 1
@@ -8979,7 +8979,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/rodrigo-y-gabriela-porto-14364",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-08-31",
     "tentativas_enriquecimento": 1
@@ -9067,7 +9067,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -9287,7 +9287,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/i-abba-dream-porto-18115",
     "imagem": null,
     "primeira_vez": "2026-12-20",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-20",
     "tentativas_enriquecimento": 1
@@ -9419,7 +9419,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/filipe-sambado-porto-17843",
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -9551,7 +9551,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -9772,7 +9772,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/luis-trigacheiro-porto-17359",
     "imagem": null,
     "primeira_vez": "2026-11-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-13",
     "tentativas_enriquecimento": 1
@@ -10058,7 +10058,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -10080,7 +10080,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-25",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-25",
     "tentativas_enriquecimento": 1
@@ -10102,7 +10102,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-13",
     "tentativas_enriquecimento": 1
@@ -10213,7 +10213,7 @@
     "imagem": null,
     "primeira_vez": "2026-10-30",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-10-30",
     "tentativas_enriquecimento": 1
   },
@@ -10325,6 +10325,28 @@
     "ultima_vez": "2026-11-26",
     "ativo": false,
     "enriquecido_em": "2026-11-26",
+    "tentativas_enriquecimento": 1
+  },
+  "2892e59c36a238ebf2f3772f": {
+    "id": "2892e59c36a238ebf2f3772f",
+    "titulo": "Melhores concertos de 2026: o colosso Benjamin Clementine cantou a esperança em Paredes de Coura",
+    "link": "https://expresso.pt/blitz/musica/ao-vivo/2026-12-25-melhores-concertos-de-2026-o-colosso-benjamin-clementine-cantou-a-esperanca-em-paredes-de-coura-cacb33db/",
+    "fonte": "BLITZ Agenda",
+    "kind": "Agenda nacional",
+    "artista": "Melhores concertos de",
+    "categoria": "música",
+    "data": null,
+    "hora": null,
+    "data_texto": null,
+    "sala": null,
+    "cidade": null,
+    "distrito": null,
+    "bilhetes": null,
+    "imagem": null,
+    "primeira_vez": "2026-12-26",
+    "ultima_vez": "2026-12-26",
+    "ativo": true,
+    "enriquecido_em": null,
     "tentativas_enriquecimento": 1
   },
   "28969c4cbeeb2372fbd9c4f4": {
@@ -10454,7 +10476,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-18",
     "tentativas_enriquecimento": 1
@@ -10784,7 +10806,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -10894,7 +10916,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -10916,7 +10938,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ryley-walker-porto-17414",
     "imagem": null,
     "primeira_vez": "2026-11-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-18",
     "tentativas_enriquecimento": 1
@@ -11268,7 +11290,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -11422,7 +11444,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -11444,7 +11466,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -11466,7 +11488,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 3
@@ -11819,7 +11841,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/sheherazaad-porto-16127",
     "imagem": null,
     "primeira_vez": "2026-09-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-04",
     "tentativas_enriquecimento": 1
@@ -11929,7 +11951,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 3
@@ -12083,7 +12105,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/frankie-chavez-porto-18003",
     "imagem": null,
     "primeira_vez": "2026-12-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 1
@@ -12458,7 +12480,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/mafalda-veiga-porto-17267",
     "imagem": null,
     "primeira_vez": "2026-11-06",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-06",
     "tentativas_enriquecimento": 1
@@ -12612,7 +12634,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -12700,7 +12722,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -12766,7 +12788,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-11",
     "tentativas_enriquecimento": 1
@@ -13580,7 +13602,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/omar-souleyman-porto-18139",
     "imagem": null,
     "primeira_vez": "2026-12-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 1
@@ -13756,7 +13778,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -13778,7 +13800,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 3
@@ -13999,7 +14021,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2023/10/ExpoDeriva_31MulheresPub8834_ritacarmo.jpg",
     "primeira_vez": "2026-12-08",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-08",
     "tentativas_enriquecimento": 1
   },
@@ -14328,7 +14350,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -14416,7 +14438,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 1
@@ -14504,7 +14526,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-21",
     "tentativas_enriquecimento": 1
@@ -14570,7 +14592,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -14813,7 +14835,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -14901,7 +14923,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/manhas-da-comercial-porto-18143",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -15033,7 +15055,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-13",
     "tentativas_enriquecimento": 3
@@ -15341,7 +15363,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-03",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 3
@@ -15759,7 +15781,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -15781,7 +15803,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 3
@@ -16133,7 +16155,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -16221,7 +16243,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-25",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-25",
     "tentativas_enriquecimento": 1
@@ -16376,7 +16398,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -16486,7 +16508,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-11",
     "tentativas_enriquecimento": 1
@@ -16509,7 +16531,7 @@
     "imagem": null,
     "primeira_vez": "2026-11-30",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-11-30",
     "tentativas_enriquecimento": 1
   },
@@ -16552,7 +16574,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -16596,7 +16618,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/cock-robin-porto-15281",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -16816,7 +16838,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 3
@@ -16838,7 +16860,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/guga-porto-14035",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -16948,7 +16970,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -17388,7 +17410,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/xana-toc-toc-porto-17860",
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -17432,7 +17454,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/baleia-baleia-baleia-porto-17550",
     "imagem": null,
     "primeira_vez": "2026-11-25",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-25",
     "tentativas_enriquecimento": 1
@@ -17454,7 +17476,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/hesse-kassel-porto-17342",
     "imagem": null,
     "primeira_vez": "2026-11-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-13",
     "tentativas_enriquecimento": 1
@@ -17586,7 +17608,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -17675,7 +17697,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -17785,7 +17807,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/tiago-nacarato-porto-12967",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -17895,7 +17917,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/the-watch-porto-14346",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -17939,7 +17961,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 3
@@ -18181,7 +18203,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-28",
     "tentativas_enriquecimento": 1
@@ -18357,7 +18379,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/fidju-kitxora-to-trips-scuru-fitchadu-porto-17914",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -18687,7 +18709,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/sean-riley-the-slowriders-porto-14080",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -18798,7 +18820,7 @@
     "imagem": null,
     "primeira_vez": "2026-10-18",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-10-18",
     "tentativas_enriquecimento": 1
   },
@@ -18929,7 +18951,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-23",
     "tentativas_enriquecimento": 1
@@ -19171,7 +19193,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 3
@@ -19259,7 +19281,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-05",
     "tentativas_enriquecimento": 1
@@ -19325,7 +19347,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-08",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-09",
     "tentativas_enriquecimento": 3
@@ -19413,7 +19435,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/carlao-porto-16723",
     "imagem": null,
     "primeira_vez": "2026-10-01",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-01",
     "tentativas_enriquecimento": 1
@@ -19501,7 +19523,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 1
@@ -19655,7 +19677,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-24",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-24",
     "tentativas_enriquecimento": 1
@@ -20029,7 +20051,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-12",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-12",
     "tentativas_enriquecimento": 1
@@ -20645,7 +20667,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -20667,7 +20689,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -20755,7 +20777,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/diles-que-no-me-maten-porto-17252",
     "imagem": null,
     "primeira_vez": "2026-11-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-05",
     "tentativas_enriquecimento": 1
@@ -20799,7 +20821,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -20931,7 +20953,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -21019,7 +21041,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/elba-ramalho-porto-14896",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -21041,7 +21063,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/calema-porto-17716",
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -21175,8 +21197,8 @@
     "primeira_vez": "2026-12-24",
     "ultima_vez": "2026-12-25",
     "ativo": true,
-    "enriquecido_em": "2026-12-25",
-    "tentativas_enriquecimento": 2
+    "enriquecido_em": "2026-12-26",
+    "tentativas_enriquecimento": 3
   },
   "531f26120360db9b0dc51771": {
     "id": "531f26120360db9b0dc51771",
@@ -21305,7 +21327,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/barbara-tinoco-porto-17490",
     "imagem": null,
     "primeira_vez": "2026-11-22",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-22",
     "tentativas_enriquecimento": 1
@@ -21569,7 +21591,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/fresno-porto-15598",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -21591,7 +21613,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/vanessa-da-mata-lisboa-18146",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -21613,7 +21635,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/holocausto-canibal-porto-16691",
     "imagem": null,
     "primeira_vez": "2026-09-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-30",
     "tentativas_enriquecimento": 1
@@ -21791,7 +21813,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-12",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-15",
     "tentativas_enriquecimento": 3
@@ -21923,7 +21945,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-19",
     "tentativas_enriquecimento": 1
@@ -21945,7 +21967,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/benjamin-clementine-porto-17951",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -22011,7 +22033,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/quim-roscas-zeca-estacionancio-porto-17394",
     "imagem": null,
     "primeira_vez": "2026-11-15",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-15",
     "tentativas_enriquecimento": 1
@@ -22187,7 +22209,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/strauss-festival-orchestra-lisboa-16111",
     "imagem": null,
     "primeira_vez": "2026-12-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 1
@@ -22495,7 +22517,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -22517,7 +22539,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/raquel-tavares-porto-18040",
     "imagem": null,
     "primeira_vez": "2026-12-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 1
@@ -22671,7 +22693,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/salvador-sobral-porto-15124",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -22693,7 +22715,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-04",
     "tentativas_enriquecimento": 1
@@ -22715,7 +22737,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -22760,7 +22782,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2023/10/segundocicloservicoeducativoprogramavincular.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -22869,7 +22891,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -23024,7 +23046,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ava-rasti-porto-18085",
     "imagem": null,
     "primeira_vez": "2026-12-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-19",
     "tentativas_enriquecimento": 1
@@ -23200,7 +23222,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-01",
     "tentativas_enriquecimento": 1
@@ -23222,7 +23244,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -23376,7 +23398,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -23486,7 +23508,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -23707,7 +23729,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/carolina-deslandes-albufeira-17545",
     "imagem": null,
     "primeira_vez": "2026-12-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 1
@@ -24367,7 +24389,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-22",
     "tentativas_enriquecimento": 3
@@ -24499,7 +24521,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/the-pineapple-thief-porto-16264",
     "imagem": null,
     "primeira_vez": "2026-09-10",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-10",
     "tentativas_enriquecimento": 1
@@ -24543,7 +24565,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/shabaka-arsenal-mikebe-hhy-porto-17742",
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -24565,7 +24587,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -24653,7 +24675,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-25",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-25",
     "tentativas_enriquecimento": 1
@@ -24675,7 +24697,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-10",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-12",
     "tentativas_enriquecimento": 3
@@ -24741,7 +24763,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -24961,7 +24983,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -25049,7 +25071,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-20",
     "tentativas_enriquecimento": 3
@@ -25137,7 +25159,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -25159,7 +25181,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/il-volo-porto-10068",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-02",
     "tentativas_enriquecimento": 1
@@ -25225,7 +25247,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -25445,7 +25467,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -25489,7 +25511,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -25687,7 +25709,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/linda-martini-porto-17078",
     "imagem": null,
     "primeira_vez": "2026-10-24",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-24",
     "tentativas_enriquecimento": 1
@@ -25798,7 +25820,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2023/10/terceirocicloservicoeducativoprogramvinculardestaque.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -25907,7 +25929,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/cristina-branco-porto-17530",
     "imagem": null,
     "primeira_vez": "2026-11-22",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-22",
     "tentativas_enriquecimento": 1
@@ -25973,7 +25995,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/sergio-godinho-lisboa-18142",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -26281,7 +26303,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/joep-beving-porto-16439",
     "imagem": null,
     "primeira_vez": "2026-09-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-18",
     "tentativas_enriquecimento": 1
@@ -26413,7 +26435,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/drying-rack-porto-18101",
     "imagem": null,
     "primeira_vez": "2026-12-20",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-20",
     "tentativas_enriquecimento": 1
@@ -26523,7 +26545,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 1
@@ -26567,7 +26589,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -26677,7 +26699,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-02",
     "tentativas_enriquecimento": 1
@@ -26743,7 +26765,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/dominguinho-porto-14051",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-02",
     "tentativas_enriquecimento": 1
@@ -26787,7 +26809,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -26809,7 +26831,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-06",
     "tentativas_enriquecimento": 3
@@ -27029,7 +27051,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/resistencia-porto-11320",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-02",
     "tentativas_enriquecimento": 1
@@ -27425,7 +27447,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -27557,7 +27579,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/os-tubaroes-lisboa-18147",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -27601,7 +27623,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/paul-lay-trio-porto-17956",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -27667,7 +27689,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/calema-albufeira-17546",
     "imagem": null,
     "primeira_vez": "2026-12-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 1
@@ -27689,7 +27711,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-02",
     "tentativas_enriquecimento": 1
@@ -27711,7 +27733,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 1
@@ -27843,7 +27865,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/cara-de-espelho-porto-16406",
     "imagem": null,
     "primeira_vez": "2026-09-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-18",
     "tentativas_enriquecimento": 1
@@ -28217,7 +28239,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -28525,7 +28547,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/tony-ann-porto-17731",
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -28723,7 +28745,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/gui-aly-porto-17260",
     "imagem": null,
     "primeira_vez": "2026-11-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-05",
     "tentativas_enriquecimento": 1
@@ -28878,7 +28900,7 @@
     "imagem": "https://www.superbockarena.pt/wp-content/uploads/2026/08/pocahontas-porto-bol-1080x1920-1.jpg",
     "primeira_vez": "2026-10-29",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-10-29",
     "tentativas_enriquecimento": 1
   },
@@ -29229,7 +29251,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-30",
     "tentativas_enriquecimento": 1
@@ -29295,7 +29317,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/lisbon-film-orchestra-porto-15444",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-02",
     "tentativas_enriquecimento": 1
@@ -29471,7 +29493,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ak-chamel-porto-17707",
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -29627,7 +29649,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-01",
     "tentativas_enriquecimento": 3
@@ -29649,7 +29671,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ana-carolina-porto-13545",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-02",
     "tentativas_enriquecimento": 1
@@ -29716,7 +29738,7 @@
     "imagem": null,
     "primeira_vez": "2026-09-22",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-09-24",
     "tentativas_enriquecimento": 3
   },
@@ -29803,7 +29825,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/kula-shaker-porto-17282",
     "imagem": null,
     "primeira_vez": "2026-11-08",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-08",
     "tentativas_enriquecimento": 1
@@ -30133,7 +30155,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -30331,7 +30353,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/agir-paulo-de-carvalho-porto-15312",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-03",
     "tentativas_enriquecimento": 1
@@ -30375,7 +30397,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/nao-ha-2-sem-3-porto-17638",
     "imagem": null,
     "primeira_vez": "2026-11-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-28",
     "tentativas_enriquecimento": 1
@@ -30793,7 +30815,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-03",
     "tentativas_enriquecimento": 1
@@ -30881,7 +30903,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-01",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-03",
     "tentativas_enriquecimento": 3
@@ -31167,7 +31189,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -31652,7 +31674,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/hermanos-gutierrez-porto-17985",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -31762,7 +31784,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-03",
     "tentativas_enriquecimento": 1
@@ -31828,7 +31850,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -31850,7 +31872,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -31894,7 +31916,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -32071,7 +32093,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2026/01/Museu-em-partilhamuseumacccb-2.jpg",
     "primeira_vez": "2026-11-15",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-11-16",
     "tentativas_enriquecimento": 2
   },
@@ -32136,7 +32158,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-28",
     "tentativas_enriquecimento": 1
@@ -32158,7 +32180,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/napa-porto-17762",
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-05",
     "tentativas_enriquecimento": 1
@@ -32202,7 +32224,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/treze-raios-porto-17572",
     "imagem": null,
     "primeira_vez": "2026-11-26",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-26",
     "tentativas_enriquecimento": 1
@@ -32246,7 +32268,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-02",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -32357,7 +32379,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -32445,7 +32467,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 3
@@ -32775,7 +32797,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/gabriel-ferrandini-porto-17892",
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -32863,7 +32885,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/antonio-zambujo-miguel-araujo-porto-14236",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-03",
     "tentativas_enriquecimento": 1
@@ -32929,7 +32951,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/steve-hackett-porto-16401",
     "imagem": null,
     "primeira_vez": "2026-09-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-18",
     "tentativas_enriquecimento": 1
@@ -33039,7 +33061,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/antonio-zambujo-miguel-araujo-porto-14237",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-03",
     "tentativas_enriquecimento": 1
@@ -33061,7 +33083,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -33281,7 +33303,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/rotting-christ-porto-17412",
     "imagem": null,
     "primeira_vez": "2026-11-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-18",
     "tentativas_enriquecimento": 1
@@ -33303,7 +33325,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/damien-jurado-alela-diane-porto-17784",
     "imagem": null,
     "primeira_vez": "2026-12-07",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-07",
     "tentativas_enriquecimento": 1
@@ -33677,7 +33699,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -33941,7 +33963,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -34095,7 +34117,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-07",
     "tentativas_enriquecimento": 3
@@ -34117,7 +34139,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-03",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-21",
     "tentativas_enriquecimento": 3
@@ -34139,7 +34161,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/web-porto-14082",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-04",
     "tentativas_enriquecimento": 1
@@ -34205,7 +34227,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -34250,7 +34272,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 1
@@ -34514,7 +34536,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -34580,7 +34602,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-21",
     "tentativas_enriquecimento": 3
@@ -34624,7 +34646,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-05",
     "tentativas_enriquecimento": 1
@@ -35108,7 +35130,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-04",
     "tentativas_enriquecimento": 1
@@ -35284,7 +35306,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/mono-porto-16025",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-04",
     "tentativas_enriquecimento": 1
@@ -35328,7 +35350,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-05",
     "tentativas_enriquecimento": 1
@@ -35394,7 +35416,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -36054,7 +36076,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -36143,7 +36165,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2024/10/ServicoEducativo2888_ritacarmo-1-e1730983416520.jpg",
     "primeira_vez": "2026-12-08",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-08",
     "tentativas_enriquecimento": 1
   },
@@ -36869,7 +36891,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2025/03/Antonio-JorgeSilvaUma-Deriva-Atlantida-L-CCB-4K.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -36978,7 +37000,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -37022,7 +37044,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/vanessa-da-mata-porto-18153",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -37066,7 +37088,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -37088,7 +37110,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-25",
     "tentativas_enriquecimento": 3
@@ -37550,7 +37572,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 1
@@ -37726,7 +37748,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-08",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-09",
     "tentativas_enriquecimento": 3
@@ -37770,7 +37792,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-07",
     "tentativas_enriquecimento": 3
@@ -37858,7 +37880,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-25",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-25",
     "tentativas_enriquecimento": 1
@@ -37968,7 +37990,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -38166,7 +38188,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-20",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -38189,7 +38211,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -38630,7 +38652,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-21",
     "tentativas_enriquecimento": 3
@@ -38652,7 +38674,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/the-calling-porto-16760",
     "imagem": null,
     "primeira_vez": "2026-10-03",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-03",
     "tentativas_enriquecimento": 1
@@ -38784,7 +38806,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-27",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-29",
     "tentativas_enriquecimento": 3
@@ -38872,7 +38894,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -38960,7 +38982,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/fernando-daniel-porto-17013",
     "imagem": null,
     "primeira_vez": "2026-10-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-21",
     "tentativas_enriquecimento": 1
@@ -39070,7 +39092,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -39378,7 +39400,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -39972,7 +39994,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-29",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-02",
     "tentativas_enriquecimento": 3
@@ -40016,7 +40038,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -40105,7 +40127,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2025/11/FranciscaCarvalho.KuoroiAlCora3MACCCB2026creditoTiago-Casanova.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -40302,7 +40324,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -40390,7 +40412,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -40478,7 +40500,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-30",
     "tentativas_enriquecimento": 1
@@ -40500,7 +40522,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -40874,7 +40896,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 3
@@ -41248,7 +41270,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-06",
     "tentativas_enriquecimento": 3
@@ -41292,7 +41314,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-22",
     "tentativas_enriquecimento": 3
@@ -41336,7 +41358,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-02",
     "tentativas_enriquecimento": 3
@@ -41468,7 +41490,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-30",
     "tentativas_enriquecimento": 1
@@ -41798,7 +41820,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-05",
     "tentativas_enriquecimento": 1
@@ -41842,7 +41864,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -42128,7 +42150,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -42151,7 +42173,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-02",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-05",
     "tentativas_enriquecimento": 1,
@@ -42922,7 +42944,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-30",
     "tentativas_enriquecimento": 3
@@ -42944,7 +42966,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/dj-symphonic-porto-16242",
     "imagem": null,
     "primeira_vez": "2026-09-09",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-09",
     "tentativas_enriquecimento": 1
@@ -43120,7 +43142,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-26",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-26",
     "tentativas_enriquecimento": 1
@@ -43142,7 +43164,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/plutonio-aveiro-17717",
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -43407,7 +43429,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -43891,7 +43913,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-08",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-10",
     "tentativas_enriquecimento": 3
@@ -43957,7 +43979,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-08",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-09",
     "tentativas_enriquecimento": 3
@@ -43979,7 +44001,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -44046,7 +44068,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2025/11/AngelaFerreira.HereIStand1_MACCCB2026creditoTiagoCasanova.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -44398,7 +44420,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/a-place-to-bury-strangers-porto-18176",
     "imagem": null,
     "primeira_vez": "2026-12-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-23",
     "tentativas_enriquecimento": 1
@@ -44706,7 +44728,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -44772,7 +44794,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ute-lemper-porto-17081",
     "imagem": null,
     "primeira_vez": "2026-10-24",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-24",
     "tentativas_enriquecimento": 1
@@ -44816,7 +44838,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/dos-rosa-porto-17908",
     "imagem": null,
     "primeira_vez": "2026-12-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-13",
     "tentativas_enriquecimento": 1
@@ -44970,7 +44992,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-19",
     "tentativas_enriquecimento": 1
@@ -45036,7 +45058,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-03",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -45059,7 +45081,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/tindersticks-porto-17141",
     "imagem": null,
     "primeira_vez": "2026-10-29",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-29",
     "tentativas_enriquecimento": 1
@@ -45125,7 +45147,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-19",
     "tentativas_enriquecimento": 1
@@ -45235,7 +45257,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -45456,7 +45478,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2023/10/PreescolarServicoEducativo3663_ritacarmo.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -45499,7 +45521,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/oswaldo-montenegro-porto-16611",
     "imagem": null,
     "primeira_vez": "2026-09-25",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-25",
     "tentativas_enriquecimento": 1
@@ -45521,7 +45543,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/siloe-porto-14992",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-06",
     "tentativas_enriquecimento": 1
@@ -45543,7 +45565,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-09",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-09",
     "tentativas_enriquecimento": 1
@@ -45697,7 +45719,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -45829,7 +45851,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/gisela-joao-porto-17771",
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-05",
     "tentativas_enriquecimento": 1
@@ -45895,7 +45917,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-27",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-29",
     "tentativas_enriquecimento": 3
@@ -45917,7 +45939,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/luis-represas-50-anos-porto-13526",
     "imagem": null,
     "primeira_vez": "2026-09-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-13",
     "tentativas_enriquecimento": 1
@@ -46027,7 +46049,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-06",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-06",
     "tentativas_enriquecimento": 1
@@ -46181,7 +46203,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-07",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -46446,7 +46468,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/suzi-quatro-porto-17990",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -46688,7 +46710,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -46842,7 +46864,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-22",
     "tentativas_enriquecimento": 3
@@ -47040,7 +47062,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/manhas-da-comercial-porto-18075",
     "imagem": null,
     "primeira_vez": "2026-12-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-19",
     "tentativas_enriquecimento": 1
@@ -47084,7 +47106,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -47106,7 +47128,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/traz-os-monstros-porto-17996",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -47789,7 +47811,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ze-amaro-porto-14106",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-07",
     "tentativas_enriquecimento": 1
@@ -47877,7 +47899,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-03",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-22",
     "tentativas_enriquecimento": 3
@@ -48009,7 +48031,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-23",
     "tentativas_enriquecimento": 1
@@ -48515,7 +48537,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/eu-clides-porto-17613",
     "imagem": null,
     "primeira_vez": "2026-11-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-28",
     "tentativas_enriquecimento": 1
@@ -48669,7 +48691,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -48713,7 +48735,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -48757,7 +48779,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-07",
     "tentativas_enriquecimento": 1
@@ -48999,7 +49021,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/barbara-beats-porto-17588",
     "imagem": null,
     "primeira_vez": "2026-11-27",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-27",
     "tentativas_enriquecimento": 1
@@ -49065,7 +49087,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ana-lua-caiano-porto-14298",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-07",
     "tentativas_enriquecimento": 1
@@ -49263,7 +49285,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -49285,7 +49307,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-15",
     "tentativas_enriquecimento": 3
@@ -49329,7 +49351,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/orquestra-filarmonia-das-beiras-porto-17362",
     "imagem": null,
     "primeira_vez": "2026-11-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-13",
     "tentativas_enriquecimento": 1
@@ -49571,7 +49593,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/nouvelle-vague-porto-15508",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-08",
     "tentativas_enriquecimento": 1
@@ -49923,7 +49945,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-08",
     "tentativas_enriquecimento": 1,
@@ -50013,7 +50035,7 @@
     "imagem": null,
     "primeira_vez": "2026-10-23",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-10-23",
     "tentativas_enriquecimento": 1
   },
@@ -50144,7 +50166,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-22",
     "tentativas_enriquecimento": 3
@@ -50188,7 +50210,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/benjamin-clementine-porto-17601",
     "imagem": null,
     "primeira_vez": "2026-11-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-28",
     "tentativas_enriquecimento": 1
@@ -50254,7 +50276,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/diego-el-cigala-porto-16824",
     "imagem": null,
     "primeira_vez": "2026-10-07",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-07",
     "tentativas_enriquecimento": 1
@@ -50474,7 +50496,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/glockenwise-porto-18088",
     "imagem": null,
     "primeira_vez": "2026-12-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-19",
     "tentativas_enriquecimento": 1
@@ -50584,7 +50606,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -50672,7 +50694,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-26",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-26",
     "tentativas_enriquecimento": 1
@@ -51002,7 +51024,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/fatboy-slim-porto-18138",
     "imagem": null,
     "primeira_vez": "2026-12-20",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-20",
     "tentativas_enriquecimento": 1
@@ -51112,7 +51134,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/harry-waters-band-porto-17533",
     "imagem": null,
     "primeira_vez": "2026-11-24",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-24",
     "tentativas_enriquecimento": 1
@@ -51222,7 +51244,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/d-zrt-porto-15566",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-08",
     "tentativas_enriquecimento": 1
@@ -51244,7 +51266,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/andy-timmons-band-porto-18099",
     "imagem": null,
     "primeira_vez": "2026-12-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-19",
     "tentativas_enriquecimento": 1
@@ -51288,7 +51310,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/salvador-sobral-porto-17532",
     "imagem": null,
     "primeira_vez": "2026-11-24",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-24",
     "tentativas_enriquecimento": 1
@@ -51310,7 +51332,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-25",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-27",
     "tentativas_enriquecimento": 3
@@ -51706,7 +51728,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/dawuna-porto-18140",
     "imagem": null,
     "primeira_vez": "2026-12-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 1
@@ -51728,7 +51750,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/snarky-puppy-porto-16473",
     "imagem": null,
     "primeira_vez": "2026-09-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 1
@@ -51948,7 +51970,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -51971,7 +51993,7 @@
     "imagem": "https://www.superbockarena.pt/wp-content/uploads/2026/08/pocahontas-porto-bol-1080x1920-1.jpg",
     "primeira_vez": "2026-08-31",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-09-08",
     "tentativas_enriquecimento": 1
   },
@@ -52036,7 +52058,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/antonio-zambujo-miguel-araujo-porto-14239",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-08",
     "tentativas_enriquecimento": 1
@@ -52102,7 +52124,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-03",
     "tentativas_enriquecimento": 3
@@ -52301,7 +52323,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -52389,7 +52411,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-18",
     "tentativas_enriquecimento": 3
@@ -52411,7 +52433,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-22",
     "tentativas_enriquecimento": 3
@@ -52697,7 +52719,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/generation-abba-porto-17004",
     "imagem": null,
     "primeira_vez": "2026-10-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-21",
     "tentativas_enriquecimento": 1
@@ -52763,7 +52785,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -53005,7 +53027,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/elvira-porto-15168",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-08",
     "tentativas_enriquecimento": 1
@@ -53027,7 +53049,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-05",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-07",
     "tentativas_enriquecimento": 3
@@ -53247,7 +53269,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/obscura-porto-13323",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-08",
     "tentativas_enriquecimento": 1
@@ -53335,7 +53357,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/pedro-abrunhosa-porto-17694",
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -53357,7 +53379,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-22",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-22",
     "tentativas_enriquecimento": 1
@@ -53445,7 +53467,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/antonio-zambujo-miguel-araujo-porto-14240",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-08",
     "tentativas_enriquecimento": 1
@@ -53577,7 +53599,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/morad-porto-17858",
     "imagem": null,
     "primeira_vez": "2026-12-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
@@ -53643,7 +53665,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-22",
     "tentativas_enriquecimento": 3
@@ -53687,7 +53709,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/night-in-athens-porto-17140",
     "imagem": null,
     "primeira_vez": "2026-10-29",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-29",
     "tentativas_enriquecimento": 1
@@ -53753,7 +53775,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-11",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-22",
     "tentativas_enriquecimento": 3
@@ -53841,7 +53863,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 3
@@ -54039,7 +54061,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/pedro-abrunhosa-quarteira-17162",
     "imagem": null,
     "primeira_vez": "2026-12-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 1
@@ -54172,7 +54194,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-22",
     "tentativas_enriquecimento": 3
@@ -54261,7 +54283,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2026/07/Paraisohoje.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -54304,7 +54326,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/lisbon-film-orchestra-porto-17621",
     "imagem": null,
     "primeira_vez": "2026-11-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-28",
     "tentativas_enriquecimento": 1
@@ -54326,7 +54348,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-25",
     "tentativas_enriquecimento": 3
@@ -54370,7 +54392,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-23",
     "tentativas_enriquecimento": 1
@@ -54436,7 +54458,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -54590,7 +54612,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-09",
     "tentativas_enriquecimento": 1
@@ -54700,7 +54722,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-10",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-12",
     "tentativas_enriquecimento": 3
@@ -54788,7 +54810,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-24",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-24",
     "tentativas_enriquecimento": 1
@@ -54898,7 +54920,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -55250,7 +55272,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/mizzy-miles-lisboa-18134",
     "imagem": null,
     "primeira_vez": "2026-12-20",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-20",
     "tentativas_enriquecimento": 1
@@ -55382,7 +55404,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -55668,7 +55690,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-02",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-02",
     "tentativas_enriquecimento": 1
@@ -55712,7 +55734,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -55844,7 +55866,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -55866,7 +55888,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-10-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-30",
     "tentativas_enriquecimento": 1
@@ -56152,7 +56174,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -56196,7 +56218,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/slift-porto-13306",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-10",
     "tentativas_enriquecimento": 1
@@ -56461,7 +56483,7 @@
     "imagem": "https://www.ccb.pt/wp-content/uploads/2023/10/primeirociclo215-MAC-museu-abertocreditoJafuno.jpg",
     "primeira_vez": "2026-12-11",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-12-11",
     "tentativas_enriquecimento": 1
   },
@@ -56900,7 +56922,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/budda-power-blues-porto-16704",
     "imagem": null,
     "primeira_vez": "2026-10-01",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-01",
     "tentativas_enriquecimento": 1
@@ -56922,7 +56944,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/miguel-carmona-porto-16305",
     "imagem": null,
     "primeira_vez": "2026-09-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-13",
     "tentativas_enriquecimento": 1
@@ -56944,7 +56966,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -57450,7 +57472,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/karetus-figueira-da-foz-17498",
     "imagem": null,
     "primeira_vez": "2026-12-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-21",
     "tentativas_enriquecimento": 1
@@ -57780,7 +57802,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -58066,7 +58088,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/djeek-porto-17913",
     "imagem": null,
     "primeira_vez": "2026-12-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-13",
     "tentativas_enriquecimento": 1
@@ -58154,7 +58176,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/valter-lobo-porto-17912",
     "imagem": null,
     "primeira_vez": "2026-12-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-13",
     "tentativas_enriquecimento": 1
@@ -58352,7 +58374,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/bezegol-rude-bwoy-banda-guimaraes-17124",
     "imagem": null,
     "primeira_vez": "2026-12-15",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-15",
     "tentativas_enriquecimento": 1
@@ -58396,7 +58418,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -58418,7 +58440,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/delfins-porto-17429",
     "imagem": null,
     "primeira_vez": "2026-11-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-19",
     "tentativas_enriquecimento": 1
@@ -58660,7 +58682,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/jaca-porto-17386",
     "imagem": null,
     "primeira_vez": "2026-11-15",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-15",
     "tentativas_enriquecimento": 1
@@ -58858,7 +58880,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/the-legendary-tigerman-lisboa-17678",
     "imagem": null,
     "primeira_vez": "2026-12-15",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-15",
     "tentativas_enriquecimento": 1
@@ -58902,7 +58924,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/ry-x-porto-16472",
     "imagem": null,
     "primeira_vez": "2026-09-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 1
@@ -59122,7 +59144,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/yerai-cortes-porto-17804",
     "imagem": null,
     "primeira_vez": "2026-12-07",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-07",
     "tentativas_enriquecimento": 1
@@ -59232,7 +59254,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-29",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-29",
     "tentativas_enriquecimento": 1
@@ -59298,7 +59320,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/angelo-freire-porto-15542",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-11",
     "tentativas_enriquecimento": 1
@@ -59342,7 +59364,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -59364,7 +59386,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -59408,7 +59430,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-11",
     "tentativas_enriquecimento": 1
@@ -59518,7 +59540,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/joint-one-porto-16010",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-11",
     "tentativas_enriquecimento": 1
@@ -59540,7 +59562,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-22",
     "tentativas_enriquecimento": 3
@@ -59562,7 +59584,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/mouth-ulcers-porto-17957",
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-16",
     "tentativas_enriquecimento": 1
@@ -59584,7 +59606,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-17",
     "tentativas_enriquecimento": 1
@@ -59606,7 +59628,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/sanguijuelas-del-guadiana-porto-17246",
     "imagem": null,
     "primeira_vez": "2026-11-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-04",
     "tentativas_enriquecimento": 1
@@ -59628,7 +59650,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/the-mission-porto-16099",
     "imagem": null,
     "primeira_vez": "2026-09-02",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-11",
     "tentativas_enriquecimento": 1
@@ -59716,7 +59738,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
@@ -59936,7 +59958,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/nena-porto-12543",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-11",
     "tentativas_enriquecimento": 1
@@ -60134,7 +60156,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-06",
     "tentativas_enriquecimento": 3
@@ -60420,7 +60442,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-27",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-29",
     "tentativas_enriquecimento": 3
@@ -60508,7 +60530,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/uhf-porto-16478",
     "imagem": null,
     "primeira_vez": "2026-09-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 1
@@ -60596,7 +60618,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-30",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-30",
     "tentativas_enriquecimento": 1
@@ -60618,7 +60640,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-10",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-13",
     "tentativas_enriquecimento": 3
@@ -60728,7 +60750,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/antonio-zambujo-miguel-araujo-porto-14238",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-11",
     "tentativas_enriquecimento": 1
@@ -60816,7 +60838,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-18",
     "tentativas_enriquecimento": 1
@@ -60860,7 +60882,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": null,
     "tentativas_enriquecimento": 0,
@@ -60883,7 +60905,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/mark-lennon-porto-15293",
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-11",
     "tentativas_enriquecimento": 1
@@ -60993,7 +61015,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-09-19",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-19",
     "tentativas_enriquecimento": 1
@@ -61037,7 +61059,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/joana-gama-porto-18027",
     "imagem": null,
     "primeira_vez": "2026-12-17",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-17",
     "tentativas_enriquecimento": 1
@@ -61103,7 +61125,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/mariza-porto-16881",
     "imagem": null,
     "primeira_vez": "2026-10-13",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-10-13",
     "tentativas_enriquecimento": 1
@@ -61213,7 +61235,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/leo-middea-porto-16542",
     "imagem": null,
     "primeira_vez": "2026-09-23",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-23",
     "tentativas_enriquecimento": 1
@@ -61257,7 +61279,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/antonio-zambujo-miguel-araujo-porto-17727",
     "imagem": null,
     "primeira_vez": "2026-12-04",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-04",
     "tentativas_enriquecimento": 1
@@ -61456,7 +61478,7 @@
     "imagem": null,
     "primeira_vez": "2026-11-29",
     "ultima_vez": "2026-12-11",
-    "ativo": true,
+    "ativo": false,
     "enriquecido_em": "2026-11-29",
     "tentativas_enriquecimento": 1
   },
@@ -61939,7 +61961,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-18",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-20",
     "tentativas_enriquecimento": 3
@@ -62005,7 +62027,7 @@
     "bilhetes": "https://agendadopedro.pt/concertos/the-cat-empire-porto-17620",
     "imagem": null,
     "primeira_vez": "2026-11-28",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-28",
     "tentativas_enriquecimento": 1
@@ -62533,7 +62555,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-08-31",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-09-23",
     "tentativas_enriquecimento": 3
@@ -62995,7 +63017,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-12-16",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-12-18",
     "tentativas_enriquecimento": 3
@@ -63061,7 +63083,7 @@
     "bilhetes": null,
     "imagem": null,
     "primeira_vez": "2026-11-21",
-    "ultima_vez": "2026-12-25",
+    "ultima_vez": "2026-12-26",
     "ativo": true,
     "enriquecido_em": "2026-11-21",
     "tentativas_enriquecimento": 1
