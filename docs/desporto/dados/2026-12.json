@@ -20799,7 +20799,7 @@
   "url": "https://www.rtp.pt/noticias/desporto/farioli-devemos-pensar-em-nos-e-no-nosso-jogo_v1787949",
   "source": "RTP Desporto",
   "published": "2026-12-27T22:29:51+00:00",
-  "summary": "  \n      Francesco Farioli diz que o foco está no jogo de segunda-feira no Dragão com o Nacional. Desvaloriza, para já, o derbi de terça-feira entre o Benfica e o Sporting. ",
+  "summary": "  \n      Francesco Farioli diz que o foco está no jogo de segunda-feira no Dragão com o Nacional. Desvaloriza, para já, o derbi de terça-feira entre o Benfica e o Sporting.\n ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -20819,5 +20819,117 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-28T02:56:22+00:00"
+ },
+ {
+  "title": "How bowling pins are helping Jenkins' Olympic dream",
+  "url": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-28T04:39:29+00:00",
+  "summary": "World record holder Mike Jenkins is aiming to become the first British Para-athlete to compete at an Olympic Games in athletics.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 7,
+  "reasons": [
+   "Grandes eventos: Olympic Games"
+  ],
+  "where_to_watch": [],
+  "id": "c42e219c8bd9787e8d92",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Jogos Olímpicos"
+  ],
+  "modalidade": "atletismo",
+  "local": "",
+  "arquivado_em": "2026-12-28T11:53:01+00:00"
+ },
+ {
+  "title": "«Vencer por Portugal tem um sabor diferente» - Diário de Aveiro",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2FTWnMzWWtNc085T2dWR1NLd08tZko1VEZveVdqZlBiZVVnMllpQXZ4eV9ySVBhcEpPUUFERUFDTTZ5eTZzZGpDem9TY3EzVXFraVA1Rk5xR1VWakVNNFlqaW5YTFJpamo1bWpZeXBUY1ozQ2Fab3NETUlGT2tXd1BibE1sV0MtOWc?oc=5",
+  "source": "Portugal olímpico",
+  "published": "2026-12-28T06:35:00+00:00",
+  "summary": " «Vencer por Portugal tem um sabor diferente»    Diário de Aveiro ",
+  "sport": "Portugal",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Portugal: por Portugal"
+  ],
+  "where_to_watch": [],
+  "id": "2e2b847045764241e75b",
+  "atletas": [],
+  "clubes": [
+   "Portugal (selecções)"
+  ],
+  "competicoes": [],
+  "modalidade": "portugal",
+  "local": "",
+  "arquivado_em": "2026-12-28T11:53:01+00:00"
+ },
+ {
+  "title": "Notícia triste que também abalou Pogacar: morreu, aos 94 anos, uma lenda do ciclismo mundial - A Bola",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTGtVMEFqdXB4VEFva2ZsZFhDRnp5dE9uY2ljUHJkSkp0OERCbFk3bXlhYXJ1QlFOSFNzZVU0SUZ0RmtSUEFQY3JaeWtOa25hb0l0NkMzWUxRcEhKMWt3eV92MmJfaTBvTjhxYTBWOU1SQXFteGFqOHg2YjBJVUJrYlZjS3owdlNvQ1FvTzE4b1RHbG5JZ0R2SExGRXNsV2xSb0tQd0dGQkdudy0yZldGMnhBbGhWbzdqUVJYZ2d3bFFnR2dMVVR1MVFiaG4xMFJDQUQzeXFn?oc=5",
+  "source": "Ciclismo watchlist",
+  "published": "2026-12-28T07:50:00+00:00",
+  "summary": " Notícia triste que também abalou Pogacar: morreu, aos 94 anos, uma lenda do ciclismo mundial    A Bola ",
+  "sport": "ciclismo",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 8,
+  "reasons": [
+   "Ciclismo — referências: Pogacar",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [
+   "Eurosport / Max",
+   "RTP — algumas provas"
+  ],
+  "id": "2b55ff40d0a57b16d2a8",
+  "atletas": [
+   "Tadej Pogačar"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-28T11:53:01+00:00"
+ },
+ {
+  "title": "Ambição olímpica. Iúri Leitão quer repetir medalhas para Portugal",
+  "url": "https://www.rtp.pt/noticias/desporto/ambicao-olimpica-iuri-leitao-quer-repetir-medalhas-para-portugal_v1788017",
+  "source": "RTP Desporto",
+  "published": "2026-12-28T08:40:48+00:00",
+  "summary": "  \n      Iúri Leitão já está a pensar nos próximos Jogos Olímpicos. O campeão olímpico de ciclismo de pista conhece bem o sabor da vitória e quer voltar a conquistar medalhas para Portugal. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 15,
+  "reasons": [
+   "Ciclismo — referências: Iúri Leitão",
+   "Grandes eventos: Jogos Olímpicos",
+   "Modalidade olímpica: ciclismo"
+  ],
+  "where_to_watch": [],
+  "id": "70464e3f126c8aa22750",
+  "atletas": [
+   "Iúri Leitão"
+  ],
+  "clubes": [],
+  "competicoes": [
+   "Jogos Olímpicos"
+  ],
+  "modalidade": "ciclismo",
+  "local": "",
+  "arquivado_em": "2026-12-28T11:53:01+00:00"
  }
 ]
