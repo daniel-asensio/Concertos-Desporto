@@ -20557,7 +20557,7 @@
  },
  {
   "title": "Farioli quer recuperar \"bons hábitos\" defensivos frente ao Nacional",
-  "url": "https://www.rtp.pt/noticias/futebol-nacional/farioli-quer-recuperar-bons-habitos-defensivos-frente-ao-nacional_d1787913",
+  "url": "https://www.rtp.pt/noticias/fc-porto/farioli-quer-recuperar-bons-habitos-defensivos-frente-ao-nacional_d1787913",
   "source": "RTP Desporto",
   "published": "2026-12-27T15:14:54+00:00",
   "summary": "  \n      O treinador do FC Porto, Francesco Farioli, manifestou domingo o desejo de recuperar os \"bons hábitos\" defensivos dos campeões nacionais, na antevisão à receção ao Nacional, da 16.ª jornada da I Liga de futebol. ",
@@ -20769,5 +20769,55 @@
   "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-12-27T22:57:52+00:00"
+ },
+ {
+  "title": "Arsenal empata e deixa o City ficar mais perto em Inglaterra",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/arsenal-empata-e-deixa-o-city-ficar-mais-perto-em-inglaterra_d1787946",
+  "source": "RTP Desporto",
+  "published": "2026-12-27T22:05:10+00:00",
+  "summary": "  \n      O líder Arsenal permitiu domingo ao Manchester City, segundo classificado, encurtar distância no topo da Liga inglesa de futebol, após empatar no campo do vizinho Crystal Palace (1-1), no fecho da 17.ª jornada, a ronda do ‘Boxing Day’. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "d06240ec1962fe83660c",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-28T02:56:22+00:00"
+ },
+ {
+  "title": "Farioli: \"Devemos pensar em nós e no nosso jogo\"",
+  "url": "https://www.rtp.pt/noticias/desporto/farioli-devemos-pensar-em-nos-e-no-nosso-jogo_v1787949",
+  "source": "RTP Desporto",
+  "published": "2026-12-27T22:29:51+00:00",
+  "summary": "  \n      Francesco Farioli diz que o foco está no jogo de segunda-feira no Dragão com o Nacional. Desvaloriza, para já, o derbi de terça-feira entre o Benfica e o Sporting. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting"
+  ],
+  "where_to_watch": [],
+  "id": "9f390c9f5b1f8ba130a1",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-28T02:56:22+00:00"
  }
 ]
