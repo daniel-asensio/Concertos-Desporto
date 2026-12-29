@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-28T22:43:00+00:00",
- "total": 3879,
+ "actualizado": "2026-12-29T04:42:39+00:00",
+ "total": 3886,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 805
+  "2026-12": 812
  },
  "atletas": {
-  "Tadej Pogačar": 345,
+  "Tadej Pogačar": 348,
   "Iúri Leitão": 129,
   "João Almeida": 69,
   "Remco Evenepoel": 57,
@@ -38,7 +38,7 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 350,
+  "Sporting CP": 354,
   "Portugal (selecções)": 222
  },
  "competicoes": {
@@ -72,9 +72,9 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1276,
+  "ciclismo": 1279,
   "futebol": 1003,
-  "geral": 976,
+  "geral": 980,
   "automobilismo": 91,
   "atletismo": 63,
   "basquetebol": 50,
@@ -108,10 +108,10 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1944,
+  "RTP Desporto": 1948,
   "Cyclingnews": 744,
   "BBC Sport": 635,
-  "Ciclismo watchlist": 457,
+  "Ciclismo watchlist": 460,
   "Portugal olímpico": 49,
   "Sporting — todas as modalidades": 30,
   "Atletismo watchlist": 20
