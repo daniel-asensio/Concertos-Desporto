@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-29T13:42:29+00:00",
- "total": 3889,
+ "actualizado": "2026-12-29T21:19:59+00:00",
+ "total": 3900,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 815
+  "2026-12": 826
  },
  "atletas": {
-  "Tadej Pogačar": 349,
+  "Tadej Pogačar": 350,
   "Iúri Leitão": 129,
   "João Almeida": 69,
   "Remco Evenepoel": 57,
   "Jonas Vingegaard": 52,
-  "Wout van Aert": 50,
-  "Max Verstappen": 39,
+  "Wout van Aert": 51,
+  "Max Verstappen": 40,
   "Demi Vollering": 36,
   "Mathieu van der Poel": 27,
   "Lewis Hamilton": 23,
@@ -38,7 +38,7 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 355,
+  "Sporting CP": 358,
   "Portugal (selecções)": 222
  },
  "competicoes": {
@@ -46,14 +46,14 @@
   "Liga dos Campeões": 175,
   "Vuelta a España": 163,
   "Tour de France": 117,
-  "Taça do Mundo": 94,
+  "Taça do Mundo": 95,
   "Campeonato da Europa": 85,
   "WorldTour": 77,
   "Taça de Portugal": 76,
-  "Liga Europa": 55,
+  "Liga Europa": 56,
   "Il Lombardia": 41,
-  "Fórmula 1": 34,
-  "Jogos Olímpicos": 33,
+  "Fórmula 1": 35,
+  "Jogos Olímpicos": 34,
   "Giro d'Italia": 24,
   "NBA": 23,
   "Paris-Roubaix": 17,
@@ -72,18 +72,18 @@
   "Western States": 1
  },
  "modalidades": {
-  "ciclismo": 1280,
-  "futebol": 1004,
-  "geral": 980,
-  "automobilismo": 91,
+  "ciclismo": 1282,
+  "futebol": 1007,
+  "geral": 984,
+  "automobilismo": 92,
   "atletismo": 63,
   "basquetebol": 51,
   "portugal": 49,
   "hóquei": 48,
   "rugby": 46,
   "motociclismo": 34,
+  "sporting": 31,
   "judo": 30,
-  "sporting": 30,
   "andebol": 24,
   "surf": 24,
   "triatlo": 24,
@@ -108,12 +108,12 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1950,
-  "Cyclingnews": 745,
-  "BBC Sport": 635,
-  "Ciclismo watchlist": 460,
+  "RTP Desporto": 1957,
+  "Cyclingnews": 746,
+  "BBC Sport": 636,
+  "Ciclismo watchlist": 461,
   "Portugal olímpico": 49,
-  "Sporting — todas as modalidades": 30,
+  "Sporting — todas as modalidades": 31,
   "Atletismo watchlist": 20
  },
  "locais": {}
