@@ -22050,7 +22050,7 @@
   "url": "https://www.rtp.pt/noticias/desporto/policia-ferido-devido-a-rebentamento-de-petardo-antes-do-inicio-do-derbi_v1788467",
   "source": "RTP Desporto",
   "published": "2026-12-29T21:59:49+00:00",
-  "summary": "  \n      Um elemento da unidade de intervenção da PSP ficou ferido na sequência do rebentamento de um petardo antes do início do jogo entre o Benfica e o Sporting. ",
+  "summary": "  \n      Um elemento da unidade de intervenção da PSP ficou ferido na sequência do rebentamento de um petardo antes do início do jogo entre o Benfica e o Sporting.\n ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -22168,5 +22168,162 @@
   "modalidade": "automobilismo",
   "local": "",
   "arquivado_em": "2026-12-30T09:33:34+00:00"
+ },
+ {
+  "title": "Benfica-Sporting. Marco Silva e Paulo Fonseca com leituras distintas após o encontro",
+  "url": "https://www.rtp.pt/noticias/desporto/benfica-sporting-marco-silva-e-paulo-fonseca-com-leituras-distintas-apos-o-encontro_v1788533",
+  "source": "RTP Desporto",
+  "published": "2026-12-30T09:28:49+00:00",
+  "summary": "  \n      O Benfica venceu o dérbi da Luz por 3-1 frente ao Sporting e reduziu para três pontos a distância para o FC Porto. Já os leões ficam agora a 13 da liderança.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting, Leões",
+   "Modalidade olímpica: arco"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "b0f3c2075ae5beaa29f9",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-30T17:47:01+00:00"
+ },
+ {
+  "title": "Mackay leaves Hibs amid recruitment restructure",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-30T11:22:04+00:00",
+  "summary": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting"
+  ],
+  "where_to_watch": [],
+  "id": "54c66202fe131f688674",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-30T17:47:01+00:00"
+ },
+ {
+  "title": "Sporting director Freedman leaves role amid Premier League return links",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-30T11:47:56+00:00",
+  "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting"
+  ],
+  "where_to_watch": [
+   "Sport TV — confirmar jornada"
+  ],
+  "id": "08d6af893a744a066cbb",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-30T17:47:01+00:00"
+ },
+ {
+  "title": "12h30 Marco Silva o grande vencedor do derby",
+  "url": "https://www.rtp.pt/noticias/noticiario-desporto/12h30-marco-silva-o-grande-vencedor-do-derby_a1_1788608",
+  "source": "RTP Desporto",
+  "published": "2026-12-30T15:37:02+00:00",
+  "summary": "  \n       ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: arco"
+  ],
+  "where_to_watch": [],
+  "id": "5ac913c6b8300c170243",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-30T17:47:01+00:00"
+ },
+ {
+  "title": "Quatro mortos em acidente com lanchas em Búzios",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/quatro-mortos-em-acidente-com-lanchas-em-buzios_d1788609",
+  "source": "RTP Desporto",
+  "published": "2026-12-30T15:41:20+00:00",
+  "summary": "  \n      O corpo sem  vida do futebolista Diógenes, guarda-redes do Santos, foi hoje encontrado depois do acidente de barco que, na terça-feira, provocou mais três mortos, incluindo a sua mãe e o filho, perto do Rio de Janeiro, confirmou o clube.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: arco, futebol"
+  ],
+  "where_to_watch": [],
+  "id": "5159582d45d31beba22b",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "futebol",
+  "local": "",
+  "arquivado_em": "2026-12-30T17:47:01+00:00"
+ },
+ {
+  "title": "PSP efetua quatro detenções na operação de segurança do dérbi",
+  "url": "https://www.rtp.pt/noticias/1a-liga/psp-efetua-quatro-detencoes-na-operacao-de-seguranca-do-derbi_d1788610",
+  "source": "RTP Desporto",
+  "published": "2026-12-30T15:49:01+00:00",
+  "summary": "  \n      A Polícia de Segurança Pública concluiu a operação de segurança do dérbi entre Benfica e Sporting, da 16.ª jornada da I Liga, realizado na terça-feira, com quatro detenções, informou a força de segurança.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 10,
+  "reasons": [
+   "Sporting: Sporting"
+  ],
+  "where_to_watch": [],
+  "id": "208ada27eb7503ffbdf0",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-30T17:47:01+00:00"
  }
 ]
