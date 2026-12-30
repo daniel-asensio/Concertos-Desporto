@@ -21616,7 +21616,7 @@
  },
  {
   "title": "Benfica e Sporting defrontam-se na Luz no adeus a 2026",
-  "url": "https://www.rtp.pt/noticias/sporting/benfica-e-sporting-defrontam-se-na-luz-no-adeus-a-2026_d1788329",
+  "url": "https://www.rtp.pt/noticias/1a-liga/benfica-e-sporting-defrontam-se-na-luz-no-adeus-a-2026_d1788329",
   "source": "RTP Desporto",
   "published": "2026-12-29T09:30:37+00:00",
   "summary": "  \n      Benfica e Sporting despedem-se hoje de 2026 com o histórico dérbi lisboeta, partida da 16.ª jornada da I Liga de futebol em que os ‘encarnados’, segundos classificados, vão entrar em campo a seis pontos do líder FC Porto. ",
@@ -22142,5 +22142,31 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-30T01:58:17+00:00"
+ },
+ {
+  "title": "Desporto em 2026: o adeus dos ‘melhores do mundo’, as novas promessas e o dia em que Trubin marcou um golo",
+  "url": "https://www.rtp.pt/noticias/desporto/desporto-em-2026-o-adeus-dos-melhores-do-mundo-as-novas-promessas-e-o-dia-em-que-trubin-marcou-um-golo_es1787528",
+  "source": "RTP Desporto",
+  "published": "2026-12-30T06:55:42+00:00",
+  "summary": "  \n      No balanço do ano, Portugal caiu de pé no Mundial e lançou as bases para o futuro, mas já não conta com Cristiano Ronaldo, que encerrou um ciclo de mais de duas décadas. Fora das quatro linhas, uma nova lei e um golo de cabeça causaram furor, mas o mundo também celebrou o regresso do backflip ao gelo de Milão, numa Itália que voltou a sorrir para os títulos de Fórmula 1, sete décadas depois. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: arco"
+  ],
+  "where_to_watch": [],
+  "id": "b02d3214ed96956fd79b",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Fórmula 1"
+  ],
+  "modalidade": "automobilismo",
+  "local": "",
+  "arquivado_em": "2026-12-30T09:33:34+00:00"
  }
 ]
