@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-30T23:46:44+00:00",
- "total": 3922,
+ "actualizado": "2026-12-31T06:50:30+00:00",
+ "total": 3926,
  "meses": {
   "2026-08": 56,
   "2026-09": 1109,
   "2026-10": 1091,
   "2026-11": 818,
-  "2026-12": 848
+  "2026-12": 852
  },
  "atletas": {
   "Tadej Pogačar": 350,
@@ -19,8 +19,8 @@
   "Demi Vollering": 36,
   "Mathieu van der Poel": 27,
   "Lewis Hamilton": 23,
+  "Lando Norris": 21,
   "Miguel Oliveira": 21,
-  "Lando Norris": 20,
   "Neemias Queta": 18,
   "Charles Leclerc": 12,
   "Rui Costa": 12,
@@ -38,7 +38,7 @@
   "Patrícia Mamona": 1
  },
  "clubes": {
-  "Sporting CP": 366,
+  "Sporting CP": 367,
   "Portugal (selecções)": 222
  },
  "competicoes": {
@@ -74,10 +74,10 @@
  "modalidades": {
   "ciclismo": 1284,
   "futebol": 1011,
-  "geral": 997,
-  "automobilismo": 93,
+  "geral": 998,
+  "automobilismo": 94,
   "atletismo": 63,
-  "basquetebol": 51,
+  "basquetebol": 52,
   "portugal": 49,
   "hóquei": 48,
   "rugby": 46,
@@ -92,8 +92,8 @@
   "ginástica": 13,
   "boxe": 12,
   "canoagem": 11,
+  "curling": 6,
   "ténis de mesa": 6,
-  "curling": 5,
   "críquete": 4,
   "natação": 4,
   "remo": 4,
@@ -108,9 +108,9 @@
   "vela": 1
  },
  "fontes": {
-  "RTP Desporto": 1972,
+  "RTP Desporto": 1974,
   "Cyclingnews": 747,
-  "BBC Sport": 641,
+  "BBC Sport": 643,
   "Ciclismo watchlist": 461,
   "Portugal olímpico": 49,
   "Sporting — todas as modalidades": 32,

@@ -22355,7 +22355,7 @@
  },
  {
   "title": "PSP efetua quatro detenções na operação de segurança do dérbi",
-  "url": "https://www.rtp.pt/noticias/1a-liga/psp-efetua-quatro-detencoes-na-operacao-de-seguranca-do-derbi_d1788610",
+  "url": "https://www.rtp.pt/noticias/benfica/psp-efetua-quatro-detencoes-na-operacao-de-seguranca-do-derbi_d1788610",
   "source": "RTP Desporto",
   "published": "2026-12-30T15:49:01+00:00",
   "summary": "  \n      A Polícia de Segurança Pública concluiu a operação de segurança do dérbi entre Benfica e Sporting, da 16.ª jornada da I Liga, realizado na terça-feira, com quatro detenções, informou a força de segurança.\n ",
@@ -22489,7 +22489,7 @@
   "url": "https://www.rtp.pt/noticias/ciclismo/bruno-silva-arruma-a-bicicleta_d1788668",
   "source": "RTP Desporto",
   "published": "2026-12-30T21:49:44+00:00",
-  "summary": "  \n      O ciclista Bruno Silva, duas vezes ‘rei’ da montanha da Volta a Portugal, anunciou hoje o final da carreira após “24 anos a pedalar”, lamentando a retirada “precoce” depois da extinção da Tavfer-Ovos Matinados-Mortágua.\n ",
+  "summary": "  \n      O ciclista Bruno Silva, duas vezes ‘rei’ da montanha da Volta a Portugal, anunciou o final da carreira após “24 anos a pedalar”, lamentando a retirada “precoce” depois da extinção da Tavfer-Ovos Matinados-Mortágua.\n ",
   "sport": "geral",
   "kind": "news",
   "start": null,
@@ -22535,5 +22535,106 @@
   "modalidade": "geral",
   "local": "",
   "arquivado_em": "2026-12-30T23:46:44+00:00"
+ },
+ {
+  "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+  "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-30T22:31:28+00:00",
+  "summary": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 5,
+  "reasons": [
+   "Automobilismo — referências: Lando Norris"
+  ],
+  "where_to_watch": [],
+  "id": "ff786883226dfeaed0e0",
+  "atletas": [
+   "Lando Norris"
+  ],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "automobilismo",
+  "local": "",
+  "arquivado_em": "2026-12-31T06:50:30+00:00"
+ },
+ {
+  "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Sport",
+  "published": "2026-12-30T22:36:52+00:00",
+  "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: curling"
+  ],
+  "where_to_watch": [],
+  "id": "4a2f0d0971660466da70",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "curling",
+  "local": "",
+  "arquivado_em": "2026-12-31T06:50:30+00:00"
+ },
+ {
+  "title": "Inédita segunda vitória consecutiva na temporada para o Manchester United",
+  "url": "https://www.rtp.pt/noticias/futebol-internacional/inedita-segunda-vitoria-consecutiva-na-temporada-para-o-manchester-united_d1788678",
+  "source": "RTP Desporto",
+  "published": "2026-12-30T23:26:16+00:00",
+  "summary": "  \n      Bruno Fernandes marcou um dos golos e falhou um penálti na vitória do Manchester United sobre o Sunderland (2-0) para a Liga inglesa, resultado que afasta os 'red devils' da zona de descida de divisão.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: arco, futebol"
+  ],
+  "where_to_watch": [],
+  "id": "fd32dff44ac3b618da15",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2026-12-31T06:50:30+00:00"
+ },
+ {
+  "title": "Benfica sai vencedor do dérbi de basquetebol e iguala FC Porto no topo",
+  "url": "https://www.rtp.pt/noticias/basquetebol/benfica-sai-vencedor-do-derbi-de-basquetebol-e-iguala-fc-porto-no-topo_d1788680",
+  "source": "RTP Desporto",
+  "published": "2026-12-30T23:32:51+00:00",
+  "summary": "  \n      O Benfica venceu o Sporting 92-88, num dérbi equilibrado pela 12.ª jornada do campeonato nacional de basquetebol decidido nos minutos finais, voltando a colar-se ao FC Porto na liderança da prova.\n ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 12,
+  "reasons": [
+   "Sporting: Sporting",
+   "Modalidade olímpica: basquetebol"
+  ],
+  "where_to_watch": [],
+  "id": "f3765ca9a7e0b6b83d41",
+  "atletas": [],
+  "clubes": [
+   "Sporting CP"
+  ],
+  "competicoes": [],
+  "modalidade": "basquetebol",
+  "local": "",
+  "arquivado_em": "2026-12-31T06:50:30+00:00"
  }
 ]
