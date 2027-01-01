@@ -22793,5 +22793,59 @@
   "modalidade": "futebol",
   "local": "",
   "arquivado_em": "2026-12-31T21:57:29+00:00"
+ },
+ {
+  "title": "CNID lamenta atitude do FC Porto para com jornalistas da CMTV/NOW",
+  "url": "https://www.rtp.pt/noticias/futebol-nacional/cnid-lamenta-atitude-do-fc-porto-para-com-jornalistas-da-cmtvnow_d1788798",
+  "source": "RTP Desporto",
+  "published": "2026-12-31T19:43:11+00:00",
+  "summary": "  \n      O CNID - Associação dos Jornalistas de Desporto lamentou hoje a atitude do FC Porto em impedir há cerca de dois meses perguntas dos jornalistas da CMTV/NOW nas conferências de imprensa. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 2,
+  "reasons": [
+   "Modalidade olímpica: futebol"
+  ],
+  "where_to_watch": [],
+  "id": "5ed87d80dc35df034c72",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [],
+  "modalidade": "geral",
+  "local": "",
+  "arquivado_em": "2027-01-01T02:52:43+00:00"
+ },
+ {
+  "title": "Triatlo. Vasco Vilaça já pensa nos Jogos Olímpicos de 2028",
+  "url": "https://www.rtp.pt/noticias/desporto/triatlo-vasco-vilaca-ja-pensa-nos-jogos-olimpicos-de-2028_v1788825",
+  "source": "RTP Desporto",
+  "published": "2026-12-31T21:03:48+00:00",
+  "summary": "  \n      Vasco Vilaça sagrou-se este ano campeão do mundo de triatlo. O atleta quer revalidar o título mundial em 2027 e ser campeão olímpico em 2028. ",
+  "sport": "geral",
+  "kind": "news",
+  "start": null,
+  "end": null,
+  "location": "",
+  "score": 9,
+  "reasons": [
+   "Grandes eventos: Jogos Olímpicos",
+   "Modalidade olímpica: triatlo"
+  ],
+  "where_to_watch": [
+   "RTP",
+   "Eurosport / Max"
+  ],
+  "id": "2e3436fc2dc47ea17669",
+  "atletas": [],
+  "clubes": [],
+  "competicoes": [
+   "Jogos Olímpicos"
+  ],
+  "modalidade": "triatlo",
+  "local": "",
+  "arquivado_em": "2027-01-01T02:52:43+00:00"
  }
 ]
